@@ -154,6 +154,7 @@ export function MultiRoom({ code }: { code: string }) {
     setDraft('');
   }, [roundKey]);
 
+  const [soundOff, toggleSound] = useSoundPref(storedMuted());
   if (!ready) return null;
 
   async function joinAsNew(e: FormEvent): Promise<void> {
@@ -232,7 +233,6 @@ export function MultiRoom({ code }: { code: string }) {
   }
 
   const themeName = (id: string): string => THEME_NAMES[id]?.[lang] ?? id;
-  const [soundOff, toggleSound] = useSoundPref(storedMuted());
   const bar = (
     <GameBar
       icon="👥"
