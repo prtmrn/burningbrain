@@ -82,7 +82,7 @@ export function SummaryScreen({
                 {tierLabel !== null ? (
                   <TierBadge tier={tierLabel} points={r.score} />
                 ) : (
-                  <span aria-label={t('summary.missed.aria')}>⚪ 0 °C</span>
+                  <span aria-label={t('summary.missed.aria')}>0 °C</span>
                 )}
               </div>
               {sheet && (

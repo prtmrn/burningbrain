@@ -12,7 +12,7 @@ describe('messages', () => {
     }
   });
   it('remplace les variables', () => {
-    expect(translate('home.daily', 'en', { day: 4 })).toBe('▶ Daily game · Day 4');
+    expect(translate('home.daily', 'en', { day: 4 })).toBe('Daily game · Day 4');
     expect(translate('reset.next', 'es', { h: 6, m: 39 })).toBe('Próximo reinicio en 6 h 39 min.');
   });
   it('clé inconnue : la clé elle-même', () => {

@@ -29,7 +29,7 @@ export default function HomePage() {
   if (!kv)
     return (
       <main className="summary">
-        <h1>🔥 BoilingBrain</h1>
+        <h1>BoilingBrain</h1>
         <p className="muted">Le mercure monte…</p>
       </main>
     );
@@ -67,7 +67,7 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
         <div className="home-side">
         <section className="mode-cards">
           <article className="mode-card hot">
-            <h2>🔥 Boiling</h2>
+            <h2>Boiling</h2>
             <p>{t('home.boiling.desc')}</p>
             {hotStatus === 'played' ? (
               <button type="button" className="big" disabled data-testid="play-hot-disabled">
@@ -83,7 +83,7 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
             </Link>
           </article>
           <article className="mode-card brain">
-            <h2>🧠 Brain</h2>
+            <h2>Brain</h2>
             <p>{t('home.brain.desc')}</p>
             {brainStatus === 'played' ? (
               <button type="button" className="big" disabled data-testid="play-brain-disabled">

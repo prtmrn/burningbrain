@@ -58,7 +58,7 @@ export function GameSetupScreen({
       <GameBar icon={themeIcon} title={`${modeLabel} · ${themeLabel}`} subtitle={tr('setup.title')} />
       {mode === 'hot' ? <PixelWorld temp={0} ambient={false} /> : <Embers heat={0.2} />}
       <main className="summary panel-screen" data-testid="game-setup">
-        <h1>{mode === 'hot' ? '🔥' : '🧠'} {tr('setup.title')}</h1>
+        <h1>{tr('setup.title')}</h1>
         <p className="lead">{tr('setup.lead')}</p>
         <section className="setup-group">
           <h2>{tr('setup.rounds')}</h2>

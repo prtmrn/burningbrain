@@ -69,7 +69,7 @@ export default function MultiHome() {
 
   return (
     <>
-      <GameBar icon="👥" title={t('multi.title')} subtitle={t('multi.subtitle')} />
+      <GameBar icon="multi" title={t('multi.title')} subtitle={t('multi.subtitle')} />
       <Embers heat={0.3} />
       <main className="summary multi-wide" data-testid="multi-home">
         <h1>{t('multi.title')}</h1>

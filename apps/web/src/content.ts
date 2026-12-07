@@ -15,12 +15,13 @@ export const TIER_LABELS = tierLabelsJson as Record<TierId, string>;
 /** Icône de palier — règle dure : le palier n'est JAMAIS codé par la
  *  couleur seule (icône + label, accessibilité). */
 export const TIER_ICONS: Record<TierId, string> = {
-  t1: '💧', // Tiède
-  t2: '🍲', // Réchauffé (piège — « ça sent le réchauffé »)
-  t3: '🌶️', // Chaud
-  t4: '🔥', // Brûlant
-  t5: '✨', // Incandescent
-  t6: '💥', // Fusion
+  // Cercle de plus en plus plein : le niveau se lit par la forme, pas par la couleur
+  t1: '○',
+  t2: '◔',
+  t3: '◑',
+  t4: '◕',
+  t5: '●',
+  t6: '◆',
 };
 
 // ── Jalons thermiques (game-loop §C.2, D-09 provisoire) ──

@@ -37,7 +37,7 @@ export function GameBar({ icon, title, subtitle, right, soundOff, onToggleSound 
         </button>
       </div>
       <div className="game-bar-title">
-        {icon && <span aria-hidden="true">{icon}</span>}
+        {icon && <span className="theme-mark" aria-hidden="true" />}
         <strong>{title}</strong>
         {subtitle && <span className="game-bar-sub">{subtitle}</span>}
       </div>

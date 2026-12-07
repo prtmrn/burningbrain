@@ -235,7 +235,7 @@ export function MultiRoom({ code }: { code: string }) {
   const themeName = (id: string): string => THEME_NAMES[id]?.[lang] ?? id;
   const bar = (
     <GameBar
-      icon="👥"
+      icon="multi"
       title={t('multi.room', { code: C })}
       subtitle={state ? themeName(state.theme) : t('multi.online')}
       soundOff={soundOff}
@@ -471,7 +471,7 @@ export function MultiRoom({ code }: { code: string }) {
                           <button type="button" className="secondary" onClick={() => voteFlag(f.id, false)}>{t('multi.flag.refuse')}</button>
                         </>
                       )}
-                      {f.status === 'open' && (f.mine || f.myVote !== null) && <em>{t('multi.flag.open')} · ✔ {f.yes} ✖ {f.no}</em>}
+                      {f.status === 'open' && (f.mine || f.myVote !== null) && <em>{t('multi.flag.open')} · {f.yes} / {f.no}</em>}
                       {f.status === 'accepted' && <strong>{t('multi.flag.accepted')}</strong>}
                       {f.status === 'refused' && <em>{t('multi.flag.refused')}</em>}
                     </div>

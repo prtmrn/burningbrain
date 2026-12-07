@@ -49,17 +49,16 @@ export default function ThemesPage() {
               <div
                 key={t.id}
                 className={`theme-card${ready ? '' : ' disabled'}`}
-                style={{ borderColor: t.accent }}
                 data-testid={`theme-${t.id}`}
               >
-                <span className="theme-icon-big" aria-hidden="true">{t.icon}</span>
+                <span className="theme-mark big" aria-hidden="true" style={{ background: t.accent }} />
                 <strong>{tr(`theme.${t.id}`)}</strong>
                 <span className="muted">{tr(`theme.${t.id}.blurb`)}</span>
                 <span className="muted">{ready ? tr('themes.count', { n }) : available === null ? '…' : tr('themes.soon')}</span>
                 {ready && (
                   <span className="theme-actions">
                     <Link href={hotHref}><button type="button">{tr('mode.boiling')}</button></Link>
-                    <Link href={brainHref}><button type="button" className="secondary">🧠 {tr('mode.brain')}</button></Link>
+                    <Link href={brainHref}><button type="button" className="secondary">{tr('mode.brain')}</button></Link>
                   </span>
                 )}
               </div>
