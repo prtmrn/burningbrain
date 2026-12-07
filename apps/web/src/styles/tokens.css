@@ -31,9 +31,9 @@
 
   --radius: 4px;
   --tube-width: 36px;
-  --font-pixel: 'Jersey 10', 'VT323', monospace;
-  --font-logo: 'Press Start 2P', 'Jersey 10', monospace;
-  --font-body: 'Rubik', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-pixel: 'Bungee', 'Chakra Petch', system-ui, sans-serif; /* affichage : logo, titres, relevés en °C */
+  --font-logo: 'Bungee', 'Chakra Petch', system-ui, sans-serif;
+  --font-body: 'Chakra Petch', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 
 html.colorblind {
@@ -1062,13 +1062,24 @@ body::after { display: none; }
 .embers { display: none; }
 
 /* Typo : Rubik pour tout le texte, pixel pour le logo et les °C */
-h1, h2, button, .round-pill, .game-bar-title, .lead, .choice, .brain-meter-label,
-.field span, .multi-sub, .tagline, .setup-group h2, .ranking, .mp-ranking li, .brain-label {
+button, .round-pill, .game-bar-title, .lead, .choice, .brain-meter-label,
+.field span, .multi-sub, .tagline, .ranking, .mp-ranking li, .brain-label {
   font-family: var(--font-body);
   font-size-adjust: none;
   letter-spacing: 0;
-  font-weight: 500;
+  font-weight: 600;
 }
+/* Bungee : logo, titres et relevés en °C */
+h1, h2, .setup-group h2, .logo, .thermo-score, .total, .hud .score, .heat-bar-label, .countdown-num, .float-score {
+  font-family: var(--font-pixel);
+  font-size-adjust: none;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+h1 { font-size: clamp(1.5rem, 4vw, 2rem); line-height: 1.15; }
+h2, .setup-group h2, .mode-card h2 { font-size: 1.25rem; line-height: 1.2; }
+.countdown-num { font-size: 1.3rem; }
+.mp-ranking li { font-weight: 500; }
 .lead, .panel-screen .lead, .tagline, .game-bar-sub { color: var(--text-dim); }
 .ranking { font-variant-numeric: tabular-nums; }
 .ranking td { border-bottom: 1px solid var(--line); }
@@ -1121,7 +1132,6 @@ input[type='text'], .field input, .field select { background: #101012; border: 1
 .feedback.correction { border-color: var(--warn); }
 .feedback.accepted { border-color: var(--ok); }
 .feedback.duplicate { border-color: var(--line-strong); }
-.mode-card h2 { font-weight: 500; }
 .mode-card .big.secondary { border-color: var(--line-strong); }
 
 /* Pastilles : texte discret au lieu de gélules */
