@@ -9,17 +9,14 @@ type Entry = { fr: string; en: string; es: string };
 export const MESSAGES: Record<string, Entry> = {
   // Accueil
   'home.tagline': { fr: 'Le quiz qui fait bouillir ton cerveau.', en: 'The quiz that makes your brain boil.', es: 'El quiz que hace hervir tu cerebro.' },
-  'home.boiling.desc': { fr: 'Une seule réponse par question : plus elle est rare, plus ton cerveau brûle.', en: 'One answer per question: the rarer it is, the hotter your brain gets.', es: 'Una sola respuesta por pregunta: cuanto más rara, más arde tu cerebro.' },
-  'home.brain.desc': { fr: "Donne un maximum de réponses et remplis ton cerveau : 500 neurones, c'est gagné.", en: 'Give as many answers as you can and fill your brain: 500 neurons wins.', es: '¡Da el máximo de respuestas y llena tu cerebro: 500 neuronas y ganas!' },
-  'home.daily': { fr: 'Partie du jour · Jour {day}', en: 'Daily game · Day {day}', es: 'Partida del día · Día {day}' },
-  'home.daily.played': { fr: 'Partie du jour jouée', en: 'Daily game played', es: 'Partida del día jugada' },
-  'home.daily.mode': { fr: 'Jour {day} · {mode}', en: 'Day {day} · {mode}', es: 'Día {day} · {mode}' },
-  'home.classic.mode': { fr: 'Partie classique · {mode}', en: 'Classic game · {mode}', es: 'Partida clásica · {mode}' },
-  'home.classic': { fr: 'Partie Classique', en: 'Classic game', es: 'Partida clásica' },
-  'home.themes': { fr: 'Choisir un thème', en: 'Choose a theme', es: 'Elegir un tema' },
-  'home.multi': { fr: 'Multijoueur en ligne', en: 'Online multiplayer', es: 'Multijugador en línea' },
+  'home.boiling.desc': { fr: "Une réponse par question : la plus rare gagne.", en: "One answer per question: the rarest wins.", es: "Una respuesta por pregunta: gana la más rara." },
+  'home.brain.desc': { fr: "Un maximum de réponses pour remplir ton cerveau.", en: "As many answers as you can to fill your brain.", es: "El máximo de respuestas para llenar tu cerebro." },
+  'home.daily': { fr: "Partie du jour", en: "Daily game", es: "Partida del día" },
+  'home.classic': { fr: "Classique", en: "Classic", es: "Clásica" },
+  'home.themes': { fr: "Thèmes", en: "Themes", es: "Temas" },
+  'home.multi': { fr: "Jouer ensemble", en: "Play together", es: "Jugar juntos" },
   'streak.label': { fr: '{n} jour{s} de suite', en: '{n} day{s} in a row', es: '{n} día{s} seguido{s}' },
-  'reset.next': { fr: 'Prochain reset dans {h} h {m} min.', en: 'Next reset in {h} h {m} min.', es: 'Próximo reinicio en {h} h {m} min.' },
+  'reset.next': { fr: "Nouvelle partie dans {h} h {m} min", en: "New game in {h} h {m} min", es: "Nueva partida en {h} h {m} min" },
   // Barre de jeu
   'bar.nav': { fr: 'Navigation du jeu', en: 'Game navigation', es: 'Navegación del juego' },
   'bar.home': { fr: 'Accueil', en: 'Home', es: 'Inicio' },
@@ -282,7 +279,6 @@ export const MESSAGES: Record<string, Entry> = {
   'session.day': { fr: 'Jour {day}', en: 'Day {day}', es: 'Día {day}' },
   'loading': { fr: 'Le cerveau chauffe…', en: 'The brain is heating up…', es: 'El cerebro se calienta…' },
   // L'Infiltré
-  'home.infiltre': { fr: "L'Infiltré : entre amis, un seul téléphone", en: "The Infiltrator: with friends, one phone", es: "El Infiltrado: entre amigos, un solo móvil" },
   'inf.title': { fr: "L'Infiltré", en: "The Infiltrator", es: "El Infiltrado" },
   'inf.lead': { fr: "Tout le monde a le même mot, sauf un. Trouvez qui, en vous passant le téléphone.", en: "Everyone has the same word, except one. Find out who, passing the phone around.", es: "Todos tienen la misma palabra, menos uno. Descubrid quién, pasándoos el móvil." },
   'inf.rules': { fr: "Comment jouer", en: "How to play", es: "Cómo se juega" },
@@ -341,7 +337,6 @@ export const MESSAGES: Record<string, Entry> = {
   // Combien êtes-vous ?
   'count.title': { fr: "Combien êtes-vous ?", en: "How many of you are there?", es: "¿Cuántos sois?" },
   'count.ideal': { fr: "Idéal à {n}", en: "Ideal for {n}", es: "Ideal para {n}" },
-  'count.possible': { fr: "Possible à {n}", en: "Works for {n}", es: "Posible con {n}" },
   'count.onePhone': { fr: "un seul téléphone", en: "one phone", es: "un solo móvil" },
   'count.ownPhone': { fr: "chacun son téléphone", en: "a phone each", es: "un móvil cada uno" },
   'count.play': { fr: "Jouer", en: "Play", es: "Jugar" },
@@ -351,4 +346,12 @@ export const MESSAGES: Record<string, Entry> = {
   'game.multi-hot.desc': { fr: "Une seule réponse par question : la plus rare rapporte le plus.", en: "One answer per question: the rarest scores the most.", es: "Una sola respuesta por pregunta: la más rara puntúa más." },
   'game.multi-brain': { fr: "Brain en ligne", en: "Brain online", es: "Brain en línea" },
   'game.multi-brain.desc': { fr: "Un maximum de réponses avant la fin du temps.", en: "As many answers as you can before time runs out.", es: "El máximo de respuestas antes de que acabe el tiempo." },
+  'home.done': { fr: "Jouée", en: "Played", es: "Jugada" },
+  'home.themes.desc': { fr: "Cinéma, sport, histoire : joue sur ton sujet.", en: "Film, sport, history: play your subject.", es: "Cine, deporte, historia: juega con tu tema." },
+  'home.choose': { fr: "Choisir", en: "Choose", es: "Elegir" },
+  'home.solo': { fr: "Solo", en: "Solo", es: "Solo" },
+  'home.group': { fr: "À plusieurs", en: "With friends", es: "En grupo" },
+  'home.multi.desc': { fr: "En ligne ou sur un seul téléphone, de 2 à 12 joueurs.", en: "Online or on one phone, 2 to 12 players.", es: "En línea o en un solo móvil, de 2 a 12 jugadores." },
+  'hub.code': { fr: "Un code de salon ?", en: "Got a room code?", es: "¿Tienes un código?" },
+  'hub.settings': { fr: "Réglages : {rounds} questions, {time}", en: "Settings: {rounds} questions, {time}", es: "Ajustes: {rounds} preguntas, {time}" },
 };

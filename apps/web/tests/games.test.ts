@@ -1,6 +1,6 @@
-// Accueil — jeux conseillés selon le nombre de joueurs.
+// /multi — jeux conseillés selon le nombre de joueurs.
 import { describe, expect, it } from 'vitest';
-import { GROUP_GAMES, MAX_GROUP, recommend } from '../src/games';
+import { GROUP_GAMES, MAX_GROUP, MIN_GROUP, recommend } from '../src/games';
 import { MESSAGES } from '../src/i18n/messages';
 import { fitNames } from '../src/state/infiltre-store';
 
@@ -8,7 +8,7 @@ const ids = (n: number): string[] => recommend(n).map((r) => r.game.id);
 
 describe('recommend', () => {
   it('au moins un jeu pour chaque nombre proposé, toujours jouable à ce nombre', () => {
-    for (let n = 2; n <= MAX_GROUP; n++) {
+    for (let n = MIN_GROUP; n <= MAX_GROUP; n++) {
       const list = recommend(n);
       expect(list.length, `${n} joueurs`).toBeGreaterThan(0);
       for (const { game } of list) expect(n >= game.min && n <= game.max).toBe(true);
@@ -21,6 +21,7 @@ describe('recommend', () => {
     expect(ids(6)).toEqual(['infiltre', 'multi-hot', 'multi-brain']);
     expect(ids(12)).toEqual(['infiltre']);
     expect(recommend(4).map((r) => r.ideal)).toEqual([true, true, false]);
+    expect(recommend(null)).toHaveLength(GROUP_GAMES.length);
   });
 
   it('chaque jeu a son nom et sa description', () => {
