@@ -107,6 +107,9 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
           <Link href="/multi" data-testid="multi-link">
             <button type="button" className="big multi-big">{t('home.multi')}</button>
           </Link>
+          <Link href="/infiltre" data-testid="infiltre-link" className="wide">
+            <button type="button" className="big secondary multi-big">{t('home.infiltre')}</button>
+          </Link>
         </div>
         </div>
 
