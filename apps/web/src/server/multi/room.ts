@@ -5,6 +5,7 @@
 // Stockage : une clé méta (écrite une fois au départ), une table des joueurs
 // et une table des réponses (HSETNX → pas de double réponse en course).
 // ─────────────────────────────────────────────────────────────
+import { createHash } from 'node:crypto';
 import {
   MAX_ANSWER_LENGTH,
   TIER_POINTS,
@@ -92,6 +93,21 @@ function rand(): number {
   return a[0]! / 4294967296;
 }
 
+/**
+ * Identifiant public d'un joueur (ou d'un signalement). L'id d'origine sert de
+ * mot de passe pour jouer : il ne doit jamais partir vers les autres joueurs.
+ */
+export function publicId(id: string): string {
+  return createHash('sha256').update(id).digest('hex').slice(0, 12);
+}
+
+/** Écrit un champ s'il est absent ; la durée de vie se pose ici car la clé naît à la première écriture. */
+async function addOnce(kv: Kv, key: string, field: string, value: unknown): Promise<boolean> {
+  if ((await kv.cmd(['HSETNX', key, field, JSON.stringify(value)])) !== 1) return false;
+  await kv.cmd(['EXPIRE', key, ROOM_TTL_S]);
+  return true;
+}
+
 export async function getMeta(kv: Kv, code: string): Promise<RoomMeta | null> {
   return getJson<RoomMeta>(kv, metaKey(code.toUpperCase()));
 }
@@ -152,7 +168,6 @@ export async function createRoom(input: CreateInput): Promise<{ code: string; pl
   await setJson(kv, metaKey(code), meta);
   await kv.cmd(['HSET', playersKey(code), playerId, JSON.stringify({ id: playerId, name: cleanName(input.name), lang: input.lang })]);
   await kv.cmd(['EXPIRE', playersKey(code), ROOM_TTL_S]);
-  await kv.cmd(['EXPIRE', answersKey(code), ROOM_TTL_S]);
   return { code, playerId };
 }
 
@@ -171,6 +186,7 @@ export async function joinRoom(code: string, name: string, lang = 'fr'): Promise
   if (count >= MAX_PLAYERS) return { error: 'Salon complet (10 joueurs)' };
   const playerId = randomId();
   await kv.cmd(['HSET', playersKey(c), playerId, JSON.stringify({ id: playerId, name: cleanName(name), lang: lang === 'fr' || lang === 'en' || lang === 'es' ? lang : 'fr' })]);
+  snapshots.delete(c);
   return { playerId };
 }
 
@@ -199,6 +215,8 @@ export async function startRoom(code: string, playerId: string, origin: string):
   const seed = Math.floor(rand() * 4294967296);
   const promptIds = drawThemed(meta.theme, mode, pool, [], seed, cfg);
   await setJson(kv, metaKey(c), { ...meta, promptIds, startAt: Date.now() + COUNTDOWN_MS });
+  await kv.cmd(['EXPIRE', playersKey(c), ROOM_TTL_S]);
+  snapshots.delete(c);
   return { ok: true };
 }
 
@@ -255,8 +273,8 @@ export async function submitAnswer(
     score: TIER_POINTS[v.entry.tier],
     at: now,
   };
-  const stored = await kv.cmd(['HSETNX', answersKey(c), field, JSON.stringify(rec)]);
-  if (stored !== 1) return { kind: 'already' };
+  if (!(await addOnce(kv, answersKey(c), field, rec))) return { kind: 'already' };
+  snapshots.delete(c);
   return { kind: 'accept', answer: rec.answer, tier: rec.tier, score: rec.score };
 }
 
@@ -299,8 +317,8 @@ async function submitBrain(
   const doubled = meta.bonusUsedBy === playerId && meta.bonusUntil != null && now <= meta.bonusUntil;
   if (doubled) rec.score = rec.score * 2;
   const field = `${round}:${playerId}:${entry.answer}`;
-  const stored = await kv.cmd(['HSETNX', answersKey(c), field, JSON.stringify(rec)]);
-  if (stored !== 1) return { kind: 'duplicate' };
+  if (!(await addOnce(kv, answersKey(c), field, rec))) return { kind: 'duplicate' };
+  snapshots.delete(c);
   const total = all.filter((a) => a.playerId === playerId).reduce((acc, a) => acc + a.score, 0) + rec.score;
   // Durée illimitée : l'objectif est 100 % des points possibles du salon.
   const roomCeiling = meta.promptIds.reduce((a, id) => {
@@ -310,7 +328,9 @@ async function submitBrain(
   const goal = meta.roundSec === 0 ? roomCeiling : (meta.brainGoal ?? 500);
   if (total >= goal && !meta.goalFirstId) {
     // Le premier à l'objectif gagne le bonus x2 ; la partie continue jusqu'à la fin du temps.
-    await setJson(kv, metaKey(c), { ...meta, goalFirstId: playerId });
+    // Relecture juste avant d'écrire : un « passer » simultané a pu décaler le calendrier.
+    const fresh = await getMeta(kv, c);
+    if (fresh && !fresh.goalFirstId) await setJson(kv, metaKey(c), { ...fresh, goalFirstId: playerId });
   }
   return { kind: 'accept', answer: rec.answer, tier: rec.tier, score: rec.score, total };
 }
@@ -348,6 +368,7 @@ export async function activateBonus(code: string, playerId: string): Promise<{ o
   if (meta.bonusUsedBy) return { error: 'Bonus déjà utilisé' };
   const until = Date.now() + BONUS_MS;
   await setJson(kv, metaKey(c), { ...meta, bonusUsedBy: playerId, bonusUntil: until });
+  snapshots.delete(c);
   return { ok: true, until };
 }
 
@@ -380,23 +401,25 @@ export async function flagAnswer(code: string, playerId: string, input: string):
   if (!text) return { error: 'Réponse vide' };
   const id = `${phase.round}:${playerId}:${text.toLowerCase()}`;
   const rec: FlagRec = { id, round: phase.round, playerId, input: text, at: now, votes: {} };
-  const stored = await kv.cmd(['HSETNX', flagsKey(c), id, JSON.stringify(rec)]);
-  if (stored !== 1) return { error: 'Déjà signalée' };
-  return { ok: true, id };
+  if (!(await addOnce(kv, flagsKey(c), id, rec))) return { error: 'Déjà signalée' };
+  snapshots.delete(c);
+  return { ok: true, id: publicId(id) };
 }
 
-export async function voteFlag(code: string, playerId: string, id: string, accept: boolean): Promise<{ ok: true } | { error: string }> {
+export async function voteFlag(code: string, playerId: string, flagPublicId: string, accept: boolean): Promise<{ ok: true } | { error: string }> {
   const kv = getKv();
   const c = code.toUpperCase();
   const flags = await hgetallJson<FlagRec>(kv, flagsKey(c));
-  const flag = flags[id];
+  const flag = Object.values(flags).find((f) => publicId(f.id) === flagPublicId);
   if (!flag) return { error: 'Signalement introuvable' };
   if (flag.playerId === playerId) return { error: 'Tu ne peux pas voter sur ta propre réponse' };
   const players = await getPlayers(kv, c);
+  if (!players.some((p) => p.id === playerId)) return { error: 'Joueur introuvable' };
   const status = flagStatus(flag, players.length, Date.now());
   if (status !== 'open') return { error: 'Vote terminé' };
   flag.votes[playerId] = accept;
-  await kv.cmd(['HSET', flagsKey(c), id, JSON.stringify(flag)]);
+  await kv.cmd(['HSET', flagsKey(c), flag.id, JSON.stringify(flag)]);
+  snapshots.delete(c);
   return { ok: true };
 }
 
@@ -411,56 +434,91 @@ export function flagStatus(flag: FlagRec, playerCount: number, now: number): 'op
   return yes > no && yes >= 1 ? 'accepted' : 'refused';
 }
 
-/** Lit les signalements et crédite, une seule fois, ceux qui sont acceptés. */
-export async function resolveFlags(
+type ResolvedFlag = FlagRec & { status: 'open' | 'accepted' | 'refused'; name: string };
+
+/** Lit les signalements et crédite, une seule fois, ceux qui sont acceptés (ajoutés à `answers`). */
+async function resolveFlags(
   kv: Kv,
   code: string,
   meta: RoomMeta,
   players: PlayerRec[],
-  answers: AnswerRec[],
+  answers: Record<string, AnswerRec>,
   now: number,
-): Promise<(FlagRec & { status: 'open' | 'accepted' | 'refused'; name: string })[]> {
+): Promise<ResolvedFlag[]> {
   const flags = await hgetallJson<FlagRec>(kv, flagsKey(code));
-  const out: (FlagRec & { status: 'open' | 'accepted' | 'refused'; name: string })[] = [];
+  const out: ResolvedFlag[] = [];
   for (const flag of Object.values(flags)) {
     const status = flagStatus(flag, players.length, now);
-    if (status === 'accepted') {
-      const alreadyRound = answers.some((a) => a.playerId === flag.playerId && a.round === flag.round);
-      // Hot : une seule réponse par question ; Brain : la réponse signalée s'ajoute.
-      if (meta.mode !== 'brain' && alreadyRound) {
-        // déjà une réponse valide pour cette question : rien à créditer
-      } else {
-        const rec: AnswerRec = {
-          round: flag.round,
-          playerId: flag.playerId,
-          input: flag.input,
-          answer: flag.input,
-          tier: 't3',
-          score: FLAG_CREDIT,
-          at: flag.at,
-        };
-        await kv.cmd(['HSETNX', answersKey(code), `${flag.round}:${flag.playerId}:flag:${flag.id}`, JSON.stringify(rec)]);
-      }
+    // Hot : une seule réponse par question, donc le même champ qu'une réponse normale.
+    // Brain : la réponse signalée s'ajoute aux autres.
+    const field = meta.mode === 'brain' ? `${flag.round}:${flag.playerId}:flag:${flag.id}` : `${flag.round}:${flag.playerId}`;
+    if (status === 'accepted' && !answers[field]) {
+      const rec: AnswerRec = {
+        round: flag.round,
+        playerId: flag.playerId,
+        input: flag.input,
+        answer: flag.input,
+        tier: 't3',
+        score: FLAG_CREDIT,
+        at: flag.at,
+      };
+      if (await addOnce(kv, answersKey(code), field, rec)) answers[field] = rec;
     }
     out.push({ ...flag, status, name: players.find((p) => p.id === flag.playerId)?.name ?? '' });
   }
   return out.sort((a, b) => b.at - a.at);
 }
 
+// ── État commun du salon ──
+
+export interface RoomSnapshot {
+  meta: RoomMeta;
+  players: PlayerRec[];
+  answers: AnswerRec[];
+  flags: ResolvedFlag[];
+  /** Joueurs ayant passé la question en cours. */
+  passed: string[];
+}
+
+export const SNAPSHOT_MS = 900;
+// shortcut: cache par instance de serveur ; au-delà d'une instance chacune relit Redis, à revoir si le trafic grossit
+const snapshots = new Map<string, { until: number; data: Promise<RoomSnapshot | null> }>();
+
+/**
+ * Tout ce qu'il faut pour afficher un salon, partagé pendant 0,9 s entre les
+ * joueurs : dix écrans qui interrogent en même temps ne coûtent qu'une lecture.
+ */
+export function readRoom(code: string): Promise<RoomSnapshot | null> {
+  const c = code.toUpperCase();
+  const now = Date.now();
+  const hit = snapshots.get(c);
+  if (hit && hit.until > now) return hit.data;
+  if (snapshots.size > 500) snapshots.clear();
+  const data = loadRoom(c, now);
+  snapshots.set(c, { until: now + SNAPSHOT_MS, data });
+  data.catch(() => snapshots.delete(c)); // une panne de Redis ne reste pas en cache
+  return data;
+}
+
+async function loadRoom(c: string, now: number): Promise<RoomSnapshot | null> {
+  const kv = getKv();
+  const meta = await getMeta(kv, c);
+  if (!meta) return null;
+  const players = await getPlayers(kv, c);
+  if (meta.startAt === null) return { meta, players, answers: [], flags: [], passed: [] };
+  const phase = phaseAt(meta, now);
+  const answers = await hgetallJson<AnswerRec>(kv, answersKey(c));
+  const flags = await resolveFlags(kv, c, meta, players, answers, now);
+  const passed = phase.kind === 'answering' ? await getPassed(kv, c, phase.round) : [];
+  return { meta, players, answers: Object.values(answers), flags, passed };
+}
+
 // ── Passer une question ──
 const passesKey = (code: string, round: number): string => `mp:room:${code}:passes:${round}`;
 
-/** Nombre de joueurs ayant passé la manche et le statut du joueur demandé. */
-export async function passStatus(
-  kv: Kv,
-  code: string,
-  round: number,
-  playerId: string,
-): Promise<{ count: number; mine: boolean }> {
-  const c = code.toUpperCase();
-  const count = Number(await kv.cmd(['HLEN', passesKey(c, round)]));
-  const mine = (await kv.cmd(['HGET', passesKey(c, round), playerId])) === '1';
-  return { count, mine };
+/** Joueurs ayant passé la manche. */
+async function getPassed(kv: Kv, code: string, round: number): Promise<string[]> {
+  return Object.keys(await hgetallJson<number>(kv, passesKey(code, round)));
 }
 
 /**
@@ -483,11 +541,12 @@ export async function passRound(
   if (phase.kind !== 'answering' || now > phase.endsAt) return { error: 'Pas de question à passer' };
   await kv.cmd(['HSET', passesKey(c, phase.round), playerId, '1']);
   await kv.cmd(['EXPIRE', passesKey(c, phase.round), ROOM_TTL_S]);
-  const { count } = await passStatus(kv, c, phase.round, playerId);
+  const count = (await getPassed(kv, c, phase.round)).length;
   if (count >= players.length) {
     const len = meta.previewMs + meta.roundMs;
     await setJson(kv, metaKey(c), { ...meta, startAt: now - (phase.round + 1) * len });
   }
+  snapshots.delete(c);
   return { ok: true, passed: count, total: players.length };
 }
 
@@ -516,5 +575,6 @@ export async function replayRoom(code: string, playerId: string): Promise<{ ok: 
     bonusUsedBy: null,
     bonusUntil: null,
   });
+  snapshots.delete(c);
   return { ok: true };
 }

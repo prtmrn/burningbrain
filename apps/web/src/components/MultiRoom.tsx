@@ -6,10 +6,11 @@
 // celle du serveur (décalage mesuré à chaque réponse d'état). Chaque joueur
 // voit les questions et son interface dans sa propre langue.
 // ─────────────────────────────────────────────────────────────
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
 import { Embers } from './Embers';
 import { PixelWorld } from './PixelWorld';
+import { worldTemp } from '../pixelworld/stages';
 import { useSoundPref } from '../hooks/useSoundPref';
 import { createLocalStorageKV } from '../state/local-storage-kv';
 import { loadPrefs } from '../state/prefs-store';
@@ -37,6 +38,8 @@ interface RoomState {
   roundMs?: number;
   ceiling?: number | null;
   isHost: boolean;
+  /** Mon identifiant public dans ce salon. */
+  me: string | null;
   phase: Phase;
   players: { id: string; name: string }[];
   ranking: { playerId: string; name: string; score: number; answers: number }[];
@@ -52,7 +55,7 @@ interface RoomState {
   bonusUsedBy?: string | null;
   bonusUntil?: number | null;
   pass?: { count: number; mine: boolean } | null;
-  flags?: { id: string; round: number; playerId: string; name: string; input: string; status: 'open' | 'accepted' | 'refused'; yes: number; no: number; myVote: boolean | null; mine: boolean }[];
+  flags?: { id: string; round: number; name: string; input: string; status: 'open' | 'accepted' | 'refused'; yes: number; no: number; myVote: boolean | null; mine: boolean }[];
 }
 
 interface Verdict {
@@ -81,6 +84,15 @@ const THEME_NAMES: Record<string, Record<Lang, string>> = {
   'science-nature': { fr: 'Sciences & Nature', en: 'Science & Nature', es: 'Ciencia y Naturaleza' },
   'sports-leisure': { fr: 'Sports & Loisirs', en: 'Sports & Leisure', es: 'Deportes y Ocio' },
 };
+
+const POLL_MS: Record<Phase['kind'], number> = { lobby: 2000, countdown: 2500, preview: 3000, answering: 1500, done: 5000 };
+
+/** Délai avant la prochaine lecture : le rythme de la phase, sans dépasser son échéance. */
+function nextPollMs(s: RoomState): number {
+  const p = s.phase;
+  const end = p.kind === 'countdown' ? p.startsAt : p.kind === 'preview' || p.kind === 'answering' ? p.endsAt : Infinity;
+  return Math.max(250, Math.min(POLL_MS[p.kind], end - s.now + 50));
+}
 
 /** Préférence « son coupé » enregistrée (faux si le stockage est indisponible). */
 function storedMuted(): boolean {
@@ -111,32 +123,46 @@ export function MultiRoom({ code }: { code: string }) {
     setReady(true);
   }, [C]);
 
-  // Interrogation du serveur : une fois par seconde, tant qu'un joueur est identifié.
+  // Interrogation du serveur, tant qu'un joueur est identifié. `refresh` relit
+  // tout de suite après une action ; seule la lecture la plus récente compte.
+  const refresh = useRef<() => void>(() => {});
   useEffect(() => {
     if (!me) return;
-    let alive = true;
+    let latest = 0;
     let timer: ReturnType<typeof setTimeout> | undefined;
     const poll = async (): Promise<void> => {
+      const mine = ++latest;
+      clearTimeout(timer);
+      let wait = 2000;
       try {
-        const r = await fetch(`/api/multi/rooms/${C}?player=${encodeURIComponent(me.playerId)}`, { cache: 'no-store' });
-        const j = (await r.json()) as RoomState & { error?: string };
-        if (!alive) return;
-        if (!r.ok) {
-          setError(errorText(j.error, lang) ?? t('multi.not.found'));
-          return;
+        const r = await fetch(`/api/multi/rooms/${C}?player=${encodeURIComponent(me.playerId)}`, {
+          cache: 'no-store',
+          signal: AbortSignal.timeout(8000),
+        });
+        if (mine !== latest) return;
+        if (r.status === 404) {
+          setError(t('multi.not.found'));
+          return; // salon expiré : inutile d'insister
         }
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const j = (await r.json()) as RoomState;
+        if (mine !== latest) return;
         setState(j);
         setOffset(j.now - Date.now());
         setError(null);
+        wait = nextPollMs(j);
       } catch {
-        if (alive) setError(t('multi.connection.lost'));
+        if (mine !== latest) return;
+        setError(t('multi.connection.lost'));
       }
-      if (alive) timer = setTimeout(poll, 1000);
+      timer = setTimeout(poll, wait);
     };
+    refresh.current = () => void poll();
     void poll();
     return () => {
-      alive = false;
-      if (timer) clearTimeout(timer);
+      latest = -1;
+      clearTimeout(timer);
+      refresh.current = () => {};
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [C, me]);
@@ -157,79 +183,75 @@ export function MultiRoom({ code }: { code: string }) {
   const [soundOff, toggleSound] = useSoundPref(storedMuted());
   if (!ready) return null;
 
+  /** Envoie une action ; null si le serveur refuse ou si le réseau lâche (message affiché). */
+  async function postJson<T>(path: string, body: unknown): Promise<T | null> {
+    try {
+      const r = await fetch(`/api/multi/rooms/${C}/${path}`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(8000),
+      });
+      const j = (await r.json()) as T & { error?: string };
+      if (r.ok) {
+        refresh.current();
+        return j;
+      }
+      setError(errorText(j.error, lang) ?? t('multi.error.join'));
+    } catch {
+      setError(t('multi.connection.lost'));
+    }
+    return null;
+  }
+
   async function joinAsNew(e: FormEvent): Promise<void> {
     e.preventDefault();
-    const r = await fetch(`/api/multi/rooms/${C}/join`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ name: joinName, lang }),
-    });
-    const j = (await r.json()) as { playerId?: string; error?: string };
-    if (!r.ok || !j.playerId) {
-      setError(errorText(j.error, lang) ?? t('multi.error.join'));
-      return;
-    }
+    const j = await postJson<{ playerId: string }>('join', { name: joinName, lang });
+    if (!j) return;
     const rec = { playerId: j.playerId, name: joinName.trim() };
     saveMulti(C, rec);
+    setError(null);
     setMe(rec);
   }
 
   async function start(): Promise<void> {
-    if (!me) return;
-    const r = await fetch(`/api/multi/rooms/${C}/start`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ playerId: me.playerId }),
-    });
-    const j = (await r.json()) as { error?: string };
-    if (!r.ok) setError(errorText(j.error, lang) ?? t('multi.error.join'));
+    if (me) await postJson('start', { playerId: me.playerId });
   }
 
   async function submit(e: FormEvent): Promise<void> {
     e.preventDefault();
     if (!me || !state || state.phase.kind !== 'answering' || draft.trim() === '') return;
     const round = state.phase.round;
-    const r = await fetch(`/api/multi/rooms/${C}/answer`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ playerId: me.playerId, input: draft }),
-    });
-    const v = (await r.json()) as Omit<Verdict, 'round'>;
+    const v = await postJson<Omit<Verdict, 'round'>>('answer', { playerId: me.playerId, input: draft });
+    if (!v) return; // la saisie reste dans le champ : le joueur peut renvoyer
     setVerdict({ ...v, round });
     setLastRejected(v.kind === 'rejected' ? draft : null);
     if (v.kind === 'accept') setDraft('');
   }
 
-  async function postJson(url: string, body: unknown): Promise<boolean> {
-    const r = await fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
-    const j = (await r.json()) as { error?: string };
-    if (!r.ok) setError(errorText(j.error, lang) ?? j.error ?? t('multi.error.join'));
-    return r.ok;
-  }
-
   async function flagRejected(): Promise<void> {
     if (!me || !lastRejected) return;
-    if (await postJson(`/api/multi/rooms/${C}/flag`, { playerId: me.playerId, input: lastRejected })) setLastRejected(null);
+    if (await postJson('flag', { playerId: me.playerId, input: lastRejected })) setLastRejected(null);
   }
 
   async function voteFlag(id: string, accept: boolean): Promise<void> {
     if (!me) return;
-    await postJson(`/api/multi/rooms/${C}/flags/${encodeURIComponent(id)}/vote`, { playerId: me.playerId, accept });
+    await postJson(`flags/${encodeURIComponent(id)}/vote`, { playerId: me.playerId, accept });
   }
 
   async function passQuestion(): Promise<void> {
     if (!me) return;
-    await postJson(`/api/multi/rooms/${C}/pass`, { playerId: me.playerId });
+    await postJson('pass', { playerId: me.playerId });
   }
 
   async function replay(): Promise<void> {
     if (!me) return;
-    await postJson(`/api/multi/rooms/${C}/replay`, { playerId: me.playerId });
+    await postJson('replay', { playerId: me.playerId });
   }
 
   async function activateBonus(): Promise<void> {
     if (!me) return;
-    await postJson(`/api/multi/rooms/${C}/bonus`, { playerId: me.playerId });
+    await postJson('bonus', { playerId: me.playerId });
   }
 
   const themeName = (id: string): string => THEME_NAMES[id]?.[lang] ?? id;
@@ -288,7 +310,7 @@ export function MultiRoom({ code }: { code: string }) {
       {state.mode === 'brain' ? (
         <Embers heat={phase.kind === 'answering' ? 0.6 : 0.25} />
       ) : (
-        <PixelWorld temp={state.ranking.find((r) => r.playerId === me.playerId)?.score ?? 0} muted={soundOff} />
+        <PixelWorld temp={worldTemp(state.ranking.find((r) => r.playerId === state.me)?.score ?? 0, state.rounds)} muted={soundOff} />
       )}
       <main className="summary" data-testid="multi-room">
         {error && <p className="feedback rejected" role="alert">{error}</p>}
@@ -303,7 +325,7 @@ export function MultiRoom({ code }: { code: string }) {
             <h2>{t('multi.players', { n: state.players.length })}</h2>
             <ul className="found-list" data-testid="multi-players">
               {state.players.map((p) => (
-                <li key={p.id} className="sheet-chip">{p.name}{p.id === me.playerId ? t('multi.you') : ''}</li>
+                <li key={p.id} className="sheet-chip">{p.name}{p.id === state.me ? t('multi.you') : ''}</li>
               ))}
             </ul>
             {state.isHost ? (
@@ -384,7 +406,7 @@ export function MultiRoom({ code }: { code: string }) {
               <table className="ranking" data-testid="multi-live-ranking">
                 <tbody>
                   {state.ranking.map((row, i) => (
-                    <tr key={row.playerId} className={row.playerId === me.playerId ? 'me' : undefined}>
+                    <tr key={row.playerId} className={row.playerId === state.me ? 'me' : undefined}>
                       <td>{i + 1}</td>
                       <td>{row.name}</td>
                       <td>{brainUnlimited ? `${formatPercent(pctOfTotal(row.score), lang)} %` : `${row.score} ${t('brain.summary.stats.unit')}`}</td>
@@ -440,7 +462,7 @@ export function MultiRoom({ code }: { code: string }) {
                 <div className="skip-row"><button type="button" className="secondary" onClick={passQuestion} data-testid="multi-pass">{t('multi.pass')}</button></div>
               )
             )}
-            {verdict && verdict.round === state.current.round && VERDICT_KEY[verdict.kind] && (
+            {!mineFound && verdict && verdict.round === state.current.round && VERDICT_KEY[verdict.kind] && (
               <p className="feedback rejected" role="status">{t(VERDICT_KEY[verdict.kind]!)}</p>
             )}
           </section>
@@ -449,7 +471,7 @@ export function MultiRoom({ code }: { code: string }) {
         {(() => {
           const firstName = state.goalFirstId ? state.players.find((p) => p.id === state.goalFirstId)?.name ?? '' : '';
           const bonusLeft = state.bonusUntil ? Math.max(0, Math.ceil((state.bonusUntil - serverNow) / 1000)) : 0;
-          const bonusOpen = state.goalFirstId === me.playerId && !state.bonusUsedBy && phase.kind !== 'done' && phase.kind !== 'lobby';
+          const bonusOpen = state.goalFirstId === state.me && !state.bonusUsedBy && phase.kind !== 'done' && phase.kind !== 'lobby';
           return (
             <div className="multi-extras">
               {firstName && <p className="muted" data-testid="multi-first">{t('multi.first', { name: firstName })}</p>}
@@ -493,7 +515,7 @@ export function MultiRoom({ code }: { code: string }) {
             <table className="ranking" data-testid="multi-ranking">
               <tbody>
                 {state.ranking.map((row, i) => (
-                  <tr key={row.playerId} className={row.playerId === me.playerId ? 'me' : undefined}>
+                  <tr key={row.playerId} className={row.playerId === state.me ? 'me' : undefined}>
                     <td>{i + 1}</td>
                     <td>{row.name}</td>
                     <td>{brainUnlimited ? `${formatPercent(pctOfTotal(row.score), lang)} %` : `${row.score} °C`}</td>

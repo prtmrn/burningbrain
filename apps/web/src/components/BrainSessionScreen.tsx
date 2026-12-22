@@ -32,6 +32,7 @@ export interface BrainSessionScreenProps {
   muted?: boolean;
   config?: GameConfig;
   onExit(): void;
+  onReplay?(): void;
 }
 
 const TIER_ORDER: TierId[] = ['t6', 't5', 't4', 't3', 't2', 't1'];
@@ -46,6 +47,7 @@ export function BrainSessionScreen({
   muted = false,
   config = hotbrainConfig,
   onExit,
+  onReplay,
 }: BrainSessionScreenProps) {
   const [t, lang] = useT();
   const s = session.state as BrainDiveState | null;
@@ -130,6 +132,7 @@ export function BrainSessionScreen({
           <p>
             {t('intro.brain.body', { goal })}
           </p>
+          {!isUnlimitedRound(cfg.roundMs) && <p className="muted">{t('intro.clock')}</p>}
           <button type="button" className="big" autoFocus onClick={session.startSession} data-testid="start-button">
             {t('intro.brain.start')}
           </button>
@@ -195,18 +198,30 @@ export function BrainSessionScreen({
               </article>
             );
           })}
-          <p>
+          <footer className="end-actions">
+            {onReplay && (
+              <button
+                type="button"
+                onClick={() => {
+                  session.clearAndExit();
+                  onReplay();
+                }}
+                data-testid="replay-button"
+              >
+                {t(s.playKind === 'daily' ? 'home.classic' : 'summary.replay')}
+              </button>
+            )}
             <button
               type="button"
-              className="big"
+              className="secondary"
               onClick={() => {
                 session.clearAndExit();
                 onExit();
               }}
             >
-              Terminer
+              {t('summary.home')}
             </button>
-          </p>
+          </footer>
         </main>
       </>
     );

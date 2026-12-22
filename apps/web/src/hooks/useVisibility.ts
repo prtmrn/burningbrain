@@ -1,8 +1,11 @@
 // ─────────────────────────────────────────────────────────────
-// useVisibility.ts — visibilitychange → PAUSE/RESUME (F-07)
-// Onglet caché : gel total ; retour : décalage inconditionnel des deadlines.
+// useVisibility.ts — signale quand la page est cachée puis revient.
 // ─────────────────────────────────────────────────────────────
 import { useEffect } from 'react';
+
+export function isHidden(): boolean {
+  return document.visibilityState === 'hidden';
+}
 
 export function useVisibility(handlers: {
   onHidden(nowMono: number): void;
@@ -11,7 +14,7 @@ export function useVisibility(handlers: {
 }): void {
   useEffect(() => {
     const listener = (): void => {
-      if (document.visibilityState === 'hidden') handlers.onHidden(handlers.nowMono());
+      if (isHidden()) handlers.onHidden(handlers.nowMono());
       else handlers.onVisible(handlers.nowMono());
     };
     document.addEventListener('visibilitychange', listener);

@@ -118,6 +118,7 @@ function validateHotRound(x: unknown): x is HotRoundResult {
   const expected = tier === null ? 0 : TIER_POINTS[tier];
   if (r['score'] !== expected) return false; // réconciliation score ↔ palier
   if (tier === null && r['answer'] !== null) return false;
+  if (r['skipped'] !== undefined && typeof r['skipped'] !== 'boolean') return false;
   if (tier !== null && r['answer'] === null) return false;
   if (r['quip'] !== undefined && !isStr(r['quip'])) return false;
   return true;

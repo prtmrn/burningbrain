@@ -20,6 +20,7 @@ import {
   type SessionMeta,
 } from '@hotbrain/engine';
 import { hotbrainConfig } from '../src/config';
+import { T_FEEDBACK } from '../src/motion';
 import { keys } from '../src/state/keys';
 import { loadHistory } from '../src/state/history-store';
 import { useDiveSession } from '../src/hooks/useDiveSession';
@@ -124,8 +125,8 @@ describe('session hot daily (M3 — jouable)', () => {
 
     // Auto-avance T_FEEDBACK sans clic
     act(() => {
-      clock.advanceMono(2_500);
-      vi.advanceTimersByTime(2_600);
+      clock.advanceMono(T_FEEDBACK);
+      vi.advanceTimersByTime(T_FEEDBACK + 100);
     });
     expect(screen.getByTestId('preview')).toBeInTheDocument(); // round 2
   });
@@ -143,6 +144,43 @@ describe('session hot daily (M3 — jouable)', () => {
     act(() => submitCurrent(low.answer));
 
     expect(screen.getByTestId('feedback-reveal')).toHaveTextContent(best.answer);
+  });
+
+  it('page cachée : la question va à son terme, puis pause jusqu\'au retour', () => {
+    const visibility = vi.spyOn(document, 'visibilityState', 'get');
+    const show = (v: DocumentVisibilityState): void =>
+      act(() => {
+        visibility.mockReturnValue(v);
+        document.dispatchEvent(new Event('visibilitychange'));
+      });
+    render(<TestApp kv={kv} clock={clock} />);
+    fireEvent.click(screen.getByTestId('start-button'));
+    toAnswering(clock);
+
+    show('hidden');
+    expect(screen.getByTestId('answering')).toBeInTheDocument(); // le chrono tourne toujours
+    act(() => {
+      clock.advanceMono(120_000);
+      vi.advanceTimersByTime(20_000);
+    });
+    expect(screen.getByTestId('paused')).toBeInTheDocument(); // une seule question perdue
+
+    show('visible');
+    expect(screen.getByTestId('feedback')).toBeInTheDocument();
+    act(() => {
+      clock.advanceMono(T_FEEDBACK);
+      vi.advanceTimersByTime(T_FEEDBACK + 100);
+    });
+    expect(screen.getByTestId('preview')).toBeInTheDocument();
+    visibility.mockRestore();
+  });
+
+  it('question passée : dite « passée », pas « temps écoulé »', () => {
+    render(<TestApp kv={kv} clock={clock} />);
+    fireEvent.click(screen.getByTestId('start-button'));
+    toAnswering(clock);
+    fireEvent.click(screen.getByTestId('skip-question'));
+    expect(screen.getByTestId('miss-note')).toHaveTextContent(/passée|skipped/);
   });
 
   it('retry libre : refus bref non bloquant, deadline inchangée, acceptation ensuite', () => {

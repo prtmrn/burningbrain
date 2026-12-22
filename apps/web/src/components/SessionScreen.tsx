@@ -15,6 +15,7 @@ import { playFusion, playMiss, playTier } from '../sound';
 import { useSoundPref } from '../hooks/useSoundPref';
 import { GameBar } from './GameBar';
 import { PixelWorld } from './PixelWorld';
+import { maxHeat, worldTemp } from '../pixelworld/stages';
 import { useT } from '../i18n';
 import { HeatBar } from './HeatBar';
 import { Thermometer } from './Thermometer';
@@ -39,6 +40,8 @@ export interface SessionScreenProps {
   /** D-40 : réglages de la partie (rounds, temps). */
   config?: GameConfig;
   onExit(): void;
+  /** Rejouer : même partie classique, ou accès à la classique après celle du jour. */
+  onReplay?(): void;
 }
 
 function completionFromState(s: HotDiveState): HotCompletion {
@@ -67,6 +70,7 @@ export function SessionScreen({
   muted = false,
   config = hotbrainConfig,
   onExit,
+  onReplay,
 }: SessionScreenProps) {
   const [t] = useT();
   const s = session.state as HotDiveState | null;
@@ -74,6 +78,7 @@ export function SessionScreen({
   const resultCount = s?.results.length ?? 0;
   const lastTier = s?.results[resultCount - 1]?.tier ?? null;
   const heatScore = (s?.results ?? []).reduce((acc, r) => acc + r.score, 0);
+  const maxScore = maxHeat(config.modes.hot.rounds);
   const [soundOff, toggleSound] = useSoundPref(muted);
   // VAR : une contestation par partie
   const [varUsed, setVarUsed] = useState(false);
@@ -91,11 +96,11 @@ export function SessionScreen({
   // Fond qui se réchauffe avec le score (variable CSS sur la racine)
   useEffect(() => {
     const root = document.documentElement;
-    root.style.setProperty('--heat', String(Math.min(1, heatScore / 700)));
+    root.style.setProperty('--heat', String(Math.min(1, heatScore / maxScore)));
     return () => {
       root.style.removeProperty('--heat');
     };
-  }, [heatScore]);
+  }, [heatScore, maxScore]);
 
   // Son à chaque verdict de round (une fois par round)
   useEffect(() => {
@@ -155,6 +160,7 @@ export function SessionScreen({
           <p>
             {t('intro.boiling.body')}
           </p>
+          {!isUnlimitedRound(cfg.roundMs) && <p className="muted">{t('intro.clock')}</p>}
           <button type="button" className="big" autoFocus onClick={session.startSession} data-testid="start-button">
             {t('intro.boiling.start')}
           </button>
@@ -167,7 +173,7 @@ export function SessionScreen({
   if (phase === 'done') {
     return (
       <>
-        <PixelWorld temp={score} ambient={false} />
+        <PixelWorld temp={worldTemp(score, cfg.rounds)} ambient={false} />
         <SummaryScreen
           completion={completionFromState(s)}
           sheets={bank.sheets}
@@ -178,6 +184,15 @@ export function SessionScreen({
             session.clearAndExit(); // backlog M2 tranché : clear après synthèse vue
             onExit();
           }}
+          {...(onReplay
+            ? {
+                replayLabel: t(s.playKind === 'daily' ? 'home.classic' : 'summary.replay'),
+                onReplay: () => {
+                  session.clearAndExit();
+                  onReplay();
+                },
+              }
+            : {})}
         />
       </>
     );
@@ -241,13 +256,13 @@ export function SessionScreen({
         soundOff={soundOff}
         onToggleSound={toggleSound}
       />
-      <PixelWorld temp={score} muted={soundOff} />
+      <PixelWorld temp={worldTemp(score, cfg.rounds)} muted={soundOff} />
       <div
         className={`session${phase === 'feedback' && lastResult?.tier === 't6' ? ' fusion-flash' : ''}`}
         data-testid="session-root"
       >
         <div className="session-main">
-          <HeatBar score={score} max={700} />
+          <HeatBar score={score} max={maxScore} />
           <div className="hud">
             <span className="score" data-testid="hud-score">{score} °C</span>
           </div>
@@ -329,7 +344,7 @@ export function SessionScreen({
                 </>
               ) : (
                 <p data-testid="miss-note">
-                  {t('feedback.miss')}
+                  {t(lastResult.skipped ? 'feedback.skipped' : 'feedback.miss')}
                 </p>
               )}
               {varMsg && <p className="muted" role="status">{varMsg}</p>}
@@ -353,7 +368,7 @@ export function SessionScreen({
           )}
         </div>
 
-        <Thermometer score={score} max={700} milestones={MILESTONES.map((m, i) => ({ ...m, label: t(`ms.${i}`) }))} riseMs={riseMs} />
+        <Thermometer score={score} max={maxScore} milestones={MILESTONES.map((m, i) => ({ ...m, label: t(`ms.${i}`) })).filter((m) => m.temperature <= maxScore)} riseMs={riseMs} />
       </div>
     </>
   );

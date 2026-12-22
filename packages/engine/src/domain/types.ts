@@ -133,6 +133,7 @@ export interface HotRoundResult {
   tier: TierId | null;            // null = miss (0 pt)
   score: number;                  // 0..100
   quip?: string;
+  skipped?: boolean;              // le joueur a passé la question (sinon : temps écoulé)
   viaCorrection?: boolean;        // D-21 : acceptée par autocorrect (rawAnswer ≠ answer)
 }
 

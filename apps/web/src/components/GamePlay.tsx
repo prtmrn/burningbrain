@@ -202,9 +202,16 @@ function GamePlayClient({ theme, mode, kind }: { theme: ThemeInfo; mode: GameMod
 function SessionGate(props: { kv: EnumerableKV; bank: LoadedBank; theme: ThemeInfo; mode: GameMode; kind: PlayKindUI }) {
   const [, gateLang] = useT();
   const { kv, theme, mode, kind } = props;
+  const router = useRouter();
+  // Change à chaque « Rejouer » : remonte une session neuve avec les mêmes réglages.
+  const [run, setRun] = useState(0);
   // Réglages demandés à chaque entrée en partie classique (préremplis avec les derniers choix).
   const [setup, setSetup] = useState<GameSetup | null>(null);
-  if (kind === 'daily') return <Session {...props} config={hotbrainConfig} />;
+  if (kind === 'daily') {
+    return (
+      <Session {...props} config={hotbrainConfig} onReplay={() => router.push(mode === 'hot' ? '/boiling/play' : '/brain/play')} />
+    );
+  }
   if (!setup) {
     return (
       <GameSetupScreen
@@ -218,7 +225,18 @@ function SessionGate(props: { kv: EnumerableKV; bank: LoadedBank; theme: ThemeIn
       />
     );
   }
-  return <Session {...props} config={configFor(mode, setup)} difficulty={setup.difficulty} />;
+  return (
+    <Session
+      key={run}
+      {...props}
+      config={configFor(mode, setup)}
+      difficulty={setup.difficulty}
+      onReplay={() => {
+        forgetPlaySeed(kv, mode, theme.id);
+        setRun(run + 1);
+      }}
+    />
+  );
 }
 
 function Session({
@@ -229,6 +247,7 @@ function Session({
   kind,
   config,
   difficulty,
+  onReplay,
 }: {
   kv: EnumerableKV;
   bank: LoadedBank;
@@ -237,6 +256,7 @@ function Session({
   kind: PlayKindUI;
   config: GameConfig;
   difficulty?: DifficultyChoice | undefined;
+  onReplay(): void;
 }) {
   const [t, lang] = useT();
   const router = useRouter();
@@ -314,6 +334,7 @@ function Session({
       muted={prefs.muted}
       config={config}
       onExit={exit}
+      onReplay={onReplay}
     />
   ) : (
     <BrainSessionScreen
@@ -326,6 +347,7 @@ function Session({
       muted={prefs.muted}
       config={config}
       onExit={exit}
+      onReplay={onReplay}
     />
   );
 }

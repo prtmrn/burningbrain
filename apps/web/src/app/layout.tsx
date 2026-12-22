@@ -3,8 +3,17 @@ import type { ReactNode } from 'react';
 import '../styles/tokens.css';
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://boilingbrain.vercel.app'),
   title: 'BoilingBrain',
   description: 'Le quiz quotidien qui fait monter le mercure.',
+  openGraph: {
+    title: 'BoilingBrain',
+    description: 'Une question, une réponse : plus elle est rare, plus ton cerveau brûle.',
+    siteName: 'BoilingBrain',
+    locale: 'fr_FR',
+    type: 'website',
+  },
+  twitter: { card: 'summary_large_image' },
 };
 
 // Daltonien / basse-énergie appliqués AVANT hydratation (spec §A.6) :

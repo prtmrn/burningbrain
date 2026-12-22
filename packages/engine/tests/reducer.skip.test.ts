@@ -23,6 +23,14 @@ describe('reducer hot — passer la question', () => {
     expect(after.results).toHaveLength(1);
     expect(after.results[0]!.tier).toBeNull();
     expect(after.results[0]!.score).toBe(0);
+    expect(after.results[0]!.skipped).toBe(true);
+  });
+
+  it('un délai dépassé ne compte pas comme une question passée', () => {
+    const { R, s } = setup();
+    const after = R(s, { type: 'TICK', now: 60_000_000 });
+    expect(after.phase).toBe('feedback');
+    expect(after.results[0]!.skipped).toBeUndefined();
   });
 
   it('SKIP_ROUND hors saisie (aperçu) : ignoré', () => {

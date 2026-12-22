@@ -1,9 +1,19 @@
-// stages.ts — les dix paliers du décor Boiling (température = score en °C).
+// stages.ts — les dix paliers du décor Boiling (température = score en °C pour 7 questions).
 // 0 banquise · 30 montagne glacée · 60 fonte · 90 banquise presque fondue ·
 // 100 roche et feu · 180 os, volcan calme · 250 os calcinés · 350 crépitement ·
-// 450 éruption · 650 enfer.
+// 450 éruption · 550 enfer.
 
-export const STAGE_TEMPS = [0, 30, 60, 90, 100, 180, 250, 350, 450, 650] as const;
+export const STAGE_TEMPS = [0, 30, 60, 90, 100, 180, 250, 350, 450, 550] as const;
+
+/** Score maximal d'une partie Boiling : 100 °C par question. */
+export function maxHeat(rounds: number): number {
+  return Math.max(1, rounds) * 100;
+}
+
+/** Score ramené à une partie de 7 questions : une partie courte ou longue traverse les mêmes décors. */
+export function worldTemp(score: number, rounds: number): number {
+  return (score * 700) / maxHeat(rounds);
+}
 
 /** Indice du palier (0 → 9) pour une température en °C. */
 export function stageFor(temp: number): number {
@@ -14,7 +24,7 @@ export function stageFor(temp: number): number {
   return s;
 }
 
-/** Paliers qui déclenchent secousse + flash : 100 °C (le feu), 450 °C (l'éruption), 650 °C (l'enfer). */
+/** Paliers qui déclenchent secousse + flash : 100 °C (le feu), 450 °C (l'éruption), 550 °C (l'enfer). */
 export const BIG_STAGES: ReadonlySet<number> = new Set([4, 8, 9]);
 
 /** Couleur du flash selon le palier atteint. */

@@ -7,6 +7,7 @@
 // streak. Percentile : placeholder M3 (refdist livrée au volet contenu).
 // ─────────────────────────────────────────────────────────────
 import type { AnswerSheet, HotCompletion, TierId } from '@hotbrain/engine';
+import { worldTemp } from '../pixelworld/stages';
 import { TIER_ICONS, buildShareText, verdictFor } from '../content';
 import { useT, useLang } from '../i18n';
 import { TierBadge } from './TierBadge';
@@ -25,6 +26,8 @@ export interface SummaryScreenProps {
   /** Décision backlog M2 : appelé quand le joueur quitte la synthèse —
    *  efface le dive 'done' puis navigue. */
   onExit(): void;
+  replayLabel?: string;
+  onReplay?(): void;
 }
 
 export function SummaryScreen({
@@ -35,9 +38,11 @@ export function SummaryScreen({
   themeLabel,
   percentileText,
   onExit,
+  replayLabel,
+  onReplay,
 }: SummaryScreenProps) {
   const [t, lang] = useT();
-  const verdict = verdictFor(completion.score);
+  const verdict = verdictFor(worldTemp(completion.score, completion.results.length));
   const shareText = buildShareText(completion, {
     lang,
     dayLabel,
@@ -74,7 +79,9 @@ export function SummaryScreen({
                   <div className="muted">
                     {r.answer !== null
                       ? t('summary.yours', { answer: r.answer ?? '' })
-                      : r.rawAnswer
+                      : r.skipped
+                        ? t('summary.skipped')
+                        : r.rawAnswer
                         ? t('summary.timeout.raw', { raw: r.rawAnswer })
                         : t('summary.timeout')}
                   </div>
@@ -110,7 +117,12 @@ export function SummaryScreen({
         })}
       </section>
 
-      <footer style={{ display: 'flex', gap: '0.8rem', marginTop: '1.2rem' }}>
+      <footer className="end-actions">
+        {onReplay && (
+          <button type="button" onClick={onReplay} data-testid="replay-button">
+            {replayLabel}
+          </button>
+        )}
         <ShareButton text={shareText} />
         <button type="button" className="secondary" onClick={onExit} data-testid="exit-summary">
           {t('summary.home')}

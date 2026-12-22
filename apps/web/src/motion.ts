@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────────────────────
 
 /** Auto-avance du feedback hot si pas de FEEDBACK_ACK (ms). */
-export const T_FEEDBACK = 2_500;
+export const T_FEEDBACK = 5_000;
 
 /** Montée hot : durée = clamp(°C gagnés / 450 °C·s⁻¹, 600, 2 400) ms. */
 export function riseDurationMs(gainedC: number): number {

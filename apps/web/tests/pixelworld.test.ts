@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BIG_STAGES, STAGE_TEMPS, stageFor } from '../src/pixelworld/stages';
+import { BIG_STAGES, STAGE_TEMPS, stageFor, worldTemp } from '../src/pixelworld/stages';
 import { drawScene, hash, WORLD_H } from '../src/pixelworld/scene';
 import {
   ASH, BONES, PAL_ASH, PAL_BONES, PAL_PENGUIN, PAL_PENGUIN_HOT, PENGUIN_A, PENGUIN_B, PENGUIN_H, PENGUIN_HOT_A, PENGUIN_W,
@@ -7,19 +7,27 @@ import {
 
 describe('paliers du décor Boiling', () => {
   it('chaque seuil de température donne son palier', () => {
-    expect(STAGE_TEMPS).toEqual([0, 30, 60, 90, 100, 180, 250, 350, 450, 650]);
+    expect(STAGE_TEMPS).toEqual([0, 30, 60, 90, 100, 180, 250, 350, 450, 550]);
     STAGE_TEMPS.forEach((t, i) => expect(stageFor(t)).toBe(i));
     expect(stageFor(29)).toBe(0);
     expect(stageFor(59)).toBe(1);
     expect(stageFor(99)).toBe(3);
     expect(stageFor(179)).toBe(4);
-    expect(stageFor(649)).toBe(8);
+    expect(stageFor(549)).toBe(8);
     expect(stageFor(700)).toBe(9);
     expect(stageFor(-5)).toBe(0);
   });
 
-  it('secousse et flash : 100 °C, 450 °C et 650 °C', () => {
-    expect([...BIG_STAGES].sort((a, b) => a - b).map((s) => STAGE_TEMPS[s])).toEqual([100, 450, 650]);
+  it('une partie courte ou longue traverse les mêmes décors', () => {
+    for (const rounds of [3, 5, 7, 10]) {
+      expect(stageFor(worldTemp(0, rounds))).toBe(0);
+      expect(stageFor(worldTemp(rounds * 100, rounds))).toBe(9);
+    }
+    expect(worldTemp(412, 7)).toBe(412); // la partie du jour ne change pas
+  });
+
+  it('secousse et flash : 100 °C, 450 °C et 550 °C', () => {
+    expect([...BIG_STAGES].sort((a, b) => a - b).map((s) => STAGE_TEMPS[s])).toEqual([100, 450, 550]);
   });
 });
 

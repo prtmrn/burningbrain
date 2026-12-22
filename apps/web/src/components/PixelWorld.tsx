@@ -4,7 +4,7 @@
 // PixelWorld.tsx — décor plein écran de la partie Boiling : une banquise en
 // pixel art qui fond, puis un volcan, puis l'enfer, selon la température
 // (le score en °C). Dix paliers avec fondu ; secousse + flash aux paliers
-// 100 °C, 450 °C et 650 °C ; ambiance sonore synthétisée par palier.
+// 100 °C, 450 °C et 550 °C ; ambiance sonore synthétisée par palier.
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useRef, useState } from 'react';
 import { drawScene, WORLD_H } from '../pixelworld/scene';
@@ -16,7 +16,7 @@ const FADE_MS = 1100;
 const SHAKE_MS = 700;
 
 export interface PixelWorldProps {
-  /** Température en °C (= score de la partie). */
+  /** Température du décor, de 0 à 700 (voir worldTemp). */
   temp: number;
   /** Ambiance sonore (vent, feu, volcan). Coupée par `muted`. */
   ambient?: boolean;

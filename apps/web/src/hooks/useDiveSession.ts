@@ -4,8 +4,9 @@
 //   · créer/reprendre la session (resume après rechargement ; un dive
 //     d'une AUTRE date/mode est effacé — la daily du jour prime) ;
 //   · pomper TICK via l'horloge injectée (performance.now en prod) ;
-//   · auto-avance du feedback hot après T_FEEDBACK = 2 500 ms ;
-//   · visibilitychange → PAUSE/RESUME ;
+//   · auto-avance du feedback hot après T_FEEDBACK ;
+//   · page cachée : la question en cours va à son terme (sinon la pause sert
+//     à chercher la réponse), puis PAUSE avant la suivante ; retour → RESUME ;
 //   · clearAndExit() : décision backlog M2 — le dive en phase 'done' est
 //     effacé APRÈS la synthèse vue (la complétion est déjà persistée,
 //     la synthèse se relit depuis l'état tant que le dive existe).
@@ -24,7 +25,7 @@ import {
 } from '../state/session-store';
 import type { EnumerableKV } from '../state/local-storage-kv';
 import { T_FEEDBACK, UI_TICK_MS } from '../motion';
-import { useVisibility } from './useVisibility';
+import { isHidden, useVisibility } from './useVisibility';
 
 export interface DiveSessionDeps {
   kv: EnumerableKV;
@@ -93,6 +94,10 @@ export function useDiveSession(deps: DiveSessionDeps): DiveSession {
       if (!s || s.pausedAt !== undefined) return;
       if (s.phase === 'preview' || s.phase === 'answering' || s.phase === 'listing') {
         controller.dispatch({ type: 'TICK', now: t });
+        const next = controller.getState();
+        if (isHidden() && next && (next.phase === 'feedback' || next.roundIndex !== s.roundIndex)) {
+          controller.dispatch({ type: 'PAUSE', now: t });
+        }
       }
     }, tickMs);
     return () => clearInterval(id);
@@ -100,17 +105,20 @@ export function useDiveSession(deps: DiveSessionDeps): DiveSession {
 
   // ── Auto-avance du feedback hot après T_FEEDBACK ──
   const phase = controller.getState()?.phase;
+  const paused = controller.getState()?.pausedAt !== undefined;
   useEffect(() => {
-    if (phase !== 'feedback') return;
+    if (phase !== 'feedback' || paused) return;
     const id = setTimeout(() => {
       controller.dispatch({ type: 'FEEDBACK_ACK', now: clocks.nowMono() });
     }, T_FEEDBACK);
     return () => clearTimeout(id);
-  }, [controller, clocks, phase]);
+  }, [controller, clocks, phase, paused]);
 
   // ── Pause/reprise à la visibilité ──
   useVisibility({
-    onHidden: (t) => controller.dispatch({ type: 'PAUSE', now: t }),
+    onHidden: (t) => {
+      if (controller.getState()?.phase === 'feedback') controller.dispatch({ type: 'PAUSE', now: t });
+    },
     onVisible: (t) => controller.dispatch({ type: 'RESUME', now: t }),
     nowMono: clocks.nowMono,
   });

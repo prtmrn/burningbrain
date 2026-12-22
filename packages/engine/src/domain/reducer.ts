@@ -194,7 +194,7 @@ function hotReducer(s: HotDiveState, ev: GameEvent, ctx: ReducerContext): HotDiv
         }
         return s; // soumission tardive : conservée en draft, le timeout tranche
       }
-      if (ev.type === 'SKIP_ROUND') return revealHotMiss(s, ctx);
+      if (ev.type === 'SKIP_ROUND') return revealHotMiss(s, ctx, true);
       if (ev.type === 'TICK' && ev.now >= (s.answerEndsAt as number)) {
         return revealHotMiss(s, ctx);
       }
@@ -237,7 +237,7 @@ function revealHot(
   };
 }
 
-function revealHotMiss(s: HotDiveState, ctx: ReducerContext): HotDiveState {
+function revealHotMiss(s: HotDiveState, ctx: ReducerContext, skipped = false): HotDiveState {
   const prompt = ctx.prompt(s);
   const draft = s.draft?.trim() ?? '';
   const r: HotRoundResult = {
@@ -247,6 +247,7 @@ function revealHotMiss(s: HotDiveState, ctx: ReducerContext): HotDiveState {
     answer: null,
     tier: null,
     score: 0,
+    ...(skipped ? { skipped: true } : {}),
   };
   return { ...s, phase: 'feedback', results: [...s.results, r], correction: null };
 }
