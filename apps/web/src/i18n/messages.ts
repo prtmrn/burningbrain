@@ -338,4 +338,17 @@ export const MESSAGES: Record<string, Entry> = {
   'inf.change': { fr: "Changer les joueurs", en: "Change players", es: "Cambiar jugadores" },
   'inf.quit': { fr: "Arrêter la partie", en: "End the game", es: "Terminar la partida" },
   'inf.quit.confirm': { fr: "Arrêter cette partie ?", en: "End this game?", es: "¿Terminar esta partida?" },
+  // Combien êtes-vous ?
+  'count.title': { fr: "Combien êtes-vous ?", en: "How many of you are there?", es: "¿Cuántos sois?" },
+  'count.ideal': { fr: "Idéal à {n}", en: "Ideal for {n}", es: "Ideal para {n}" },
+  'count.possible': { fr: "Possible à {n}", en: "Works for {n}", es: "Posible con {n}" },
+  'count.onePhone': { fr: "un seul téléphone", en: "one phone", es: "un solo móvil" },
+  'count.ownPhone': { fr: "chacun son téléphone", en: "a phone each", es: "un móvil cada uno" },
+  'count.play': { fr: "Jouer", en: "Play", es: "Jugar" },
+  'game.infiltre': { fr: "L'Infiltré", en: "The Infiltrator", es: "El Infiltrado" },
+  'game.infiltre.desc': { fr: "Tout le monde a le même mot, sauf un. Démasquez-le.", en: "Everyone has the same word, except one. Unmask them.", es: "Todos tienen la misma palabra, menos uno. Desenmascaradlo." },
+  'game.multi-hot': { fr: "Boiling en ligne", en: "Boiling online", es: "Boiling en línea" },
+  'game.multi-hot.desc': { fr: "Une seule réponse par question : la plus rare rapporte le plus.", en: "One answer per question: the rarest scores the most.", es: "Una sola respuesta por pregunta: la más rara puntúa más." },
+  'game.multi-brain': { fr: "Brain en ligne", en: "Brain online", es: "Brain en línea" },
+  'game.multi-brain.desc': { fr: "Un maximum de réponses avant la fin du temps.", en: "As many answers as you can before time runs out.", es: "El máximo de respuestas antes de que acabe el tiempo." },
 };

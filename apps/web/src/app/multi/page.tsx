@@ -3,7 +3,7 @@
 // ─────────────────────────────────────────────────────────────
 // /multi — créer un salon (hôte) ou rejoindre un salon avec son code.
 // ─────────────────────────────────────────────────────────────
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { DIFFICULTY_OPTIONS } from '../../config';
 import type { DifficultyChoice } from '@hotbrain/engine';
 import { useRouter } from 'next/navigation';
@@ -29,6 +29,10 @@ export default function MultiHome() {
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  // Lien depuis l'accueil : /multi?mode=brain
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('mode') === 'brain') setMode('brain');
+  }, []);
 
   async function create(): Promise<void> {
     setBusy(true);

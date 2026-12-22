@@ -18,6 +18,7 @@ import { Embers } from '../components/Embers';
 import { resetLabel } from '../components/GamePlay';
 import { useT } from '../i18n';
 import { LanguageSwitch } from '../components/LanguageSwitch';
+import { GroupGames, PlayerCount, usePlayerCount } from '../components/PlayerCount';
 
 export default function HomePage() {
   const [mounted, setMounted] = useState(false);
@@ -40,6 +41,7 @@ export default function HomePage() {
 function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
   const [t, lang] = useT();
   usePrefs(kv);
+  const [players, setPlayers] = usePlayerCount();
   const nowWall = Date.now();
   const today = dateLoc(nowWall, hotbrainConfig.timezone);
   const day = dayNumber(nowWall, hotbrainConfig);
@@ -65,6 +67,9 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
         </div>
 
         <div className="home-side">
+        <PlayerCount count={players} onChange={setPlayers} />
+        {players !== null && players > 1 ? <GroupGames players={players} /> : (
+        <>
         <section className="mode-cards">
           <article className="mode-card hot">
             <h2>Boiling</h2>
@@ -101,16 +106,22 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
         </section>
 
         <div className="home-actions">
-          <Link href="/themes" data-testid="choose-theme">
+          <Link href="/themes" data-testid="choose-theme" {...(players === 1 ? { className: 'wide' } : {})}>
             <button type="button" className="big secondary multi-big">{t('home.themes')}</button>
           </Link>
+          {players === null && (
+          <>
           <Link href="/multi" data-testid="multi-link">
             <button type="button" className="big multi-big">{t('home.multi')}</button>
           </Link>
           <Link href="/infiltre" data-testid="infiltre-link" className="wide">
             <button type="button" className="big secondary multi-big">{t('home.infiltre')}</button>
           </Link>
+          </>
+          )}
         </div>
+        </>
+        )}
         </div>
 
       </main>

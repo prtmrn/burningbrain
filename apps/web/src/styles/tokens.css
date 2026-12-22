@@ -1192,3 +1192,16 @@ html.pixel-world-on .thermometer { background: rgba(14, 14, 16, 0.7); border-rad
 .inf-words dt { color: var(--text-dim); }
 .inf-words dd { margin: 0; font-size: 1.4rem; font-weight: 700; overflow-wrap: anywhere; }
 .inf-quit { margin-top: 2.5rem; }
+
+/* Accueil : combien êtes-vous ? */
+.player-count { margin-top: 1.4rem; text-align: left; }
+.player-count h2 { margin: 0 0 0.6rem; }
+.count-row { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0.4rem; }
+.count-row .choice { min-width: 0; min-height: 2.9rem; padding: 0.3rem 0; }
+.mode-card .fit { font-weight: 600; }
+.mode-card .fit.ideal { color: var(--accent); }
+@media (min-width: 721px) {
+  .player-count { margin-top: 0; }
+  .count-row { grid-template-columns: repeat(12, minmax(0, 1fr)); }
+  .count-row .choice { min-height: 2.5rem; }
+}

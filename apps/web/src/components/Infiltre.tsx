@@ -25,12 +25,18 @@ import {
   wordOf,
   type Game,
 } from '../infiltre/game';
-import { loadInfiltre, saveInfiltre, type InfiltreSave } from '../state/infiltre-store';
+import { fitNames, loadInfiltre, saveInfiltre, type InfiltreSave } from '../state/infiltre-store';
 
 export function Infiltre() {
   const [t, lang] = useT();
   const [save, setSave] = useState<InfiltreSave | null>(null);
-  useEffect(() => setSave(loadInfiltre()), []);
+  useEffect(() => {
+    const loaded = loadInfiltre();
+    const wanted = Number(new URLSearchParams(window.location.search).get('joueurs'));
+    // Une partie en cours reprend ; une partie finie laisse place au nombre annoncé sur l'accueil.
+    const resume = loaded.game !== null && (loaded.game.phase !== 'end' || !wanted);
+    setSave(resume ? loaded : { ...loaded, game: null, names: fitNames(loaded.names, wanted) });
+  }, []);
   useEffect(() => {
     if (save) saveInfiltre(save);
   }, [save]);

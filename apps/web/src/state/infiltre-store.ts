@@ -3,7 +3,7 @@
 // vues et partie en cours (un rechargement en pleine tournée ne perd rien).
 // ─────────────────────────────────────────────────────────────
 import type { Lang } from '../i18n';
-import type { Game } from '../infiltre/game';
+import { MAX_PLAYERS, MIN_PLAYERS, type Game } from '../infiltre/game';
 
 export interface InfiltreSave {
   names: string[];
@@ -15,6 +15,13 @@ export interface InfiltreSave {
 
 const KEY = 'boilingbrain:infiltre:v1';
 export const DEFAULT_SAVE: InfiltreSave = { names: ['', '', '', ''], infiltres: 1, amnesique: true, seen: {}, game: null };
+
+/** Ajuste la liste au nombre annoncé sur l'accueil, sans jamais effacer un nom saisi. */
+export function fitNames(names: string[], wanted: number): string[] {
+  if (!Number.isInteger(wanted) || wanted < MIN_PLAYERS || wanted > MAX_PLAYERS) return names;
+  const kept = names.filter((n) => n.trim() !== '');
+  return [...kept, ...Array<string>(Math.max(0, wanted - kept.length)).fill('')];
+}
 
 export function loadInfiltre(): InfiltreSave {
   try {
