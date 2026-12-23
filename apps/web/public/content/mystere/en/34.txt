@@ -122,6 +122,7 @@ festival
 crooner
 chorus
 raver
+opera
 glee
 handstand
 waltzing
@@ -1998,4 +1999,3 @@ caress
 mixology
 reenactment
 cuisine
-mascot

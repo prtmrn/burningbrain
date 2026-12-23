@@ -1,7 +1,7 @@
 {
   "general": {
     "contentVersion": 2,
-    "prompts": 701
+    "prompts": 721
   },
   "geography": {
     "contentVersion": 2,
@@ -29,10 +29,10 @@
   },
   "general-en": {
     "contentVersion": 2,
-    "prompts": 163
+    "prompts": 248
   },
   "general-es": {
     "contentVersion": 2,
-    "prompts": 163
+    "prompts": 246
   }
 }

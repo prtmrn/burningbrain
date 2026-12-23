@@ -48,6 +48,7 @@ aboie
 empaillé
 kangourou
 lézard
+oiseau
 zoo
 charognard
 marmotte
@@ -1670,6 +1671,7 @@ outrées
 naines
 baladait
 bourreau
+soupe
 fais
 plaisanterie
 rêviez
@@ -1997,5 +1999,3 @@ dérangera
 rusée
 transmettent
 affreux
-attrapée
-halé

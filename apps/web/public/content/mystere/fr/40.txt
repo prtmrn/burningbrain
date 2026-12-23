@@ -1095,6 +1095,7 @@ trafiqués
 dévoilé
 remballé
 garé
+lunettes
 également
 postale
 bizarre
@@ -1998,4 +1999,3 @@ daigné
 réapparu
 nippons
 trentaine
-approximatif

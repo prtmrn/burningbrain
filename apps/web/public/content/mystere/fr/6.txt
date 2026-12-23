@@ -1121,6 +1121,7 @@ duré
 aider
 accrochage
 localisée
+oiseau
 emmenant
 port
 ajouté
@@ -1998,4 +1999,3 @@ circulant
 situées
 souviendrons
 américaine
-tank

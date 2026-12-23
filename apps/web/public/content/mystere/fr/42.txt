@@ -159,6 +159,7 @@ propreté
 dégustation
 régalées
 accueillant
+soupe
 terroir
 tartare
 épurée
@@ -1998,4 +1999,3 @@ harmonie
 dépannée
 mus
 compétent
-bouscule

@@ -265288,5 +265288,15162 @@
 "tier": "t5",
 "aliases": []
 }
+],
+"geo-villes-09": [
+{
+"answer": "Bombay",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Calcutta",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Delhi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bengaluru",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hyderabad",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jaipur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ahmedabad",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Agra",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bénarès",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pune",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lucknow",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bhopal",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chandigarh",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Patna",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Prayagraj",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Cochin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Trivandrum",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Surate",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kanpur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nagpur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bhubaneswar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Agartala",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Srinagar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guwahati",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Madurai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Raipur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ranchi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jodhpur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Vadodara",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dehradun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Gwâlior",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mangalore",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Calicut",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nasik",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Vijayawada",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Meerut",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Udaipur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jabalpur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jamshedpur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Faridabad",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Aligarh",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ujjain",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tiruchirappalli",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jalandhar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ghaziabad",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dispur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rajkot",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Thane",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bîkâner",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Navi Mumbai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jammu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kota",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guntur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Solapur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Quilon",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Gurgaon",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bareli",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Asansol",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Belgaum",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jamnagar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Amravati",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Thrissur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ahmadnagar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Salem",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Patiala",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bhilai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nellore",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kakinada",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kurnool",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tirunelveli",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Durgapur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jalgaon",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bellary",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hisar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rajahmundry",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bilaspur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Motihari",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Purnia",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rourkela",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sangli",
+"tier": "t3",
+"aliases": []
+}
+],
+"geo-villes-03": [
+{
+"answer": "Berlin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Munich",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hambourg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Francfort-sur-le-Main",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Cologne",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dresde",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Stuttgart",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Düsseldorf",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hanovre",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Leipzig",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Brême",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bonn",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wiesbaden",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nuremberg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dortmund",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Potsdam",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mayence",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heidelberg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Aix-la-Chapelle",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Magdebourg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Erfurt",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kiel",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Essen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lübeck",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sarrebruck",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Karlsruhe",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Trèves",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mannheim",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Duisbourg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fribourg-en-Brisgau",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ulm",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Münster",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Weimar",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Augsbourg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Göttingen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Darmstadt",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chemnitz",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Halle-sur-Saale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ratisbonne",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Schwerin",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rostock",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wurtzbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cassel",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bielefeld",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Brunswick",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Coblence",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wuppertal",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Iéna",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tübingen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ingolstadt",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gelsenkirchen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bochum",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wolfsburg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Offenbach-sur-le-Main",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baden-Baden",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Osnabrück",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Erlangen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mönchengladbach",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heilbronn",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Oldenbourg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Paderborn",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Flensbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cottbus",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Krefeld",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oberhausen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hildesheim",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bamberg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ludwigshafen-sur-le-Rhin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Leverkusen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pforzheim",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bremerhaven",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Worms",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fürth",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Reutlingen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Passau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gera",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Constance",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bayreuth",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Neuss",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Francfort-sur-l'Oder",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Wetzlar",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Solingen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mülheim",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hamm",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hagen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Siegen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Recklinghausen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Eschweiler",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bergisch Gladbach",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kaiserslautern",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Stralsund",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Remscheid",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bottrop",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Moers",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Marbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Louisbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Zwickau",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lunebourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Brandebourg-sur-la-Havel",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Herne",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Landshut",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Greifswald",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Görlitz",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aschaffenbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fulda",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Salzgitter",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Esslingen am Neckar",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wilhelmshaven",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hanau",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kempten",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rosenheim",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Friedrichshafen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Detmold",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Neubrandenbourg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Delmenhorst",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Celle",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Heidenheim an der Brenz",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gießen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Neumünster",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hamelin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Witten",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Plauen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Schweinfurt",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sindelfingen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Arnsberg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ravensbourg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gütersloh",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Düren",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Iserlohn",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Offenbourg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Neu-Ulm",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Minden",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Göppingen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bad Homburg vor der Höhe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bocholt",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rüsselsheim am Main",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wesel",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lünen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lüdenscheid",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Neuwied",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Waiblingen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rastatt",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Unna",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bad Kreuznach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lörrach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rheine",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dessau-Roßlau",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Schwäbisch Gmünd",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wolfenbüttel",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ratingen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Clèves",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Böblingen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Herford",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Grevenbroich",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Norderstedt",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hattingen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gladbeck",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lingen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Marl",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lippstadt",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dinslaken",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Euskirchen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Stolberg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nordhorn",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pulheim",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Elmshorn",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gummersbach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dormagen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bergheim",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hürth",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Herten",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Langenhagen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ahlen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Peine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Troisdorf",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Castrop-Rauxel",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Menden",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Velbert",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dorsten",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hilden",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Viersen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kerpen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Meerbusch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bad Salzuflen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ibbenbüren",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lahr/Schwarzwald",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sankt Augustin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bad Oeynhausen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Langenfeld",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Garbsen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Frechen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gronau",
+"tier": "t5",
+"aliases": []
+}
+],
+"geo-villes-08": [
+{
+"answer": "Pékin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shanghaï",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tianjin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhengzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ürümqi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qingdao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kunming",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Changsha",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Changchun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dalian",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hefei",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nanning",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guiyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Haikou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Luoyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xiamen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dongguan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hohhot",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Foshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ningbo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guilin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shantou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wuxi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhuhai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tangshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kaifeng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wenzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Quanzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Changzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baotou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lijiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sanya",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yantai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yangzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhongshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jilin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dandong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qiqihar",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fushun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiangmen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Datong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chaozhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baoding",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Handan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Liuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhangjiajie",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nantong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wuhu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhanjiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhangzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anqing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huainan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shaoguan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nanyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhaoqing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yichang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chengde",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qinhuangdao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Maoming",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zibo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bengbu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Weihai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ganzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hengyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiujiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xianyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Meizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Weifang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zunyi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yueyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jingzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shaoxing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhangjiakou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Daqing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mudanjiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nanping",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Beihai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Benxi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heihe",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhangye",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Linyi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Taizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xiangfan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Putian",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Longyan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yingkou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Liaoyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jining",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Changde",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tai'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiaxing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shiyan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xiangtan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huangshi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ma'anshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huaibei",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xingtai",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yancheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huanggang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xinyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Liaocheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Langfang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mianyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lianyungang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Taizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jinzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiamusi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiuquan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fuyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Cangzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jinhua",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jieyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yibin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baoji",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yangjiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sanming",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yan'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tongling",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xinxiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pingdingshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lu'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xuchang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qingyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Siping",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fuxin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhoushan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ezhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nanchong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huai'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chifeng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Luzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jiaozuo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Leshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Liupanshui",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shanwei",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anshun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jixi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Panjin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hegang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shangqiu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shangrao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qujing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yongzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yiyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Changzhi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ningde",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tianshui",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rizhao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hulunbuir",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xuancheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yunfu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yuxi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ordos",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chongzuo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sanmenxia",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wuwei",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pingxiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yichun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heze",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhumadian",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shaoyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dezhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhaotong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hengshui",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guigang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Linfen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hanzhong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zigong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xianning",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lishui",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dongying",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Liaoyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhoukou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yuncheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bozhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Deyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zaozhuang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Neijiang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huludao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baoshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pingliang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baicheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Panzhihua",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yulin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suqian",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xiaogan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Weinan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Puyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xinzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jingmen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ankang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suizhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baiyin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hebi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huaihua",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chenzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ji'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Binzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baise",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suining",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tongliao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pu'er",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Luohe",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qingyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jincheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baynnur",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ya'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shuangyashan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yangquan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baishan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Suihua",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hechi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Qinzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chaoyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guangyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huangshan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Xinyu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fangchenggang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Préfecture de Bijie",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yichun",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Loudi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yulin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Jinzhong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tieling",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dingxi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Quzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Laibin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hezhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tonghua",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yingtan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dazhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fuzhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lincang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guang'an",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lüliang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Préfecture de Tongren",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Songyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shangluo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shuozhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ulaan Chab",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bazhong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Longnan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guyuan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wuzhong",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zhongwei",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Meishan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Puning",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ziyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yuyao",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lufeng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Gaozhou",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Guiping",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wenling",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Beiliu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Leiyang",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yueqing",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yongcheng",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Gongzhuling",
+"tier": "t3",
+"aliases": []
+}
+],
+"geo-monde-04": [
+{
+"answer": "New York",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Washington",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chicago",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "San Francisco",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Boston",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Atlanta",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Miami",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Las Vegas",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Honolulu",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Houston",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Denver",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Phoenix",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sacramento",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dallas",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "La Nouvelle-Orléans",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Austin",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Indianapolis",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "San Diego",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Columbus",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Salt Lake City",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oklahoma City",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Nashville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pittsburgh",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Minneapolis",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Des Moines",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Little Rock",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Montgomery",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tallahassee",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Boise",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hartford",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Saint-Louis",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Portland",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Memphis",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Milwaukee",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Albuquerque",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Springfield",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Raleigh",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Saint Paul",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Topeka",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Albany",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Richmond",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Providence",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baton Rouge",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Orlando",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oakland",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lincoln",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Columbia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Madison",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Charlotte",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tampa",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lansing",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Omaha",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tucson",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kansas City",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "San Juan",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Louisville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Newark",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Wichita",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anaheim",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "New Haven",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fort Lauderdale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Virginia Beach",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rochester",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bakersfield",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lexington",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bridgeport",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pasadena",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Reno",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fargo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Billings",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mesa",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Ana",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fort Wayne",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sioux Falls",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Akron",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Huntsville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Corpus Christi",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Toledo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Riverside",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Kansas City",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Savannah",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Grand Rapids",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Knoxville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Springfield",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Charleston",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Plano",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Eugene",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ann Arbor",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "San Bernardino",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Dayton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Worcester",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Glendale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Boulder",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Manchester",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chattanooga",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Scottsdale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Aurora",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Stockton",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Greensboro",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Glendale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Amarillo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Shreveport",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Clara",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lubbock",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Green Bay",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fremont",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Evansville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Davenport",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chandler",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Athens",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lowell",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Laredo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Stamford",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Provo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "South Bend",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Durham",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Columbus",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Springfield",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tuscaloosa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Winston-Salem",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Modesto",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Newport News",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Yuma",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Érié",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Abilene",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Salinas",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Gainesville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chula Vista",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Inglewood",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Irving",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chesapeake",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Brownsville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Norman",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kenosha",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Oxnard",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Bellevue",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tempe",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Fort Collins",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rochester",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pueblo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Aurora",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Rosa",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oceanside",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Clarksville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Waco",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Santa Clarita",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Overland Park",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Independence",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Beaumont",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Carlsbad",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nashua",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fontana",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Joliet",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hialeah",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ontario",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hayward",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Corona",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Torrance",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Columbia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Clearwater",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fayetteville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lakewood",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pomona",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Visalia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ventura",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lawrence",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Grand Prairie",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Waterbury",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fayetteville",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Palmdale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Denton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Warren",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lafayette",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Boca Raton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Roseville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fullerton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Thousand Oaks",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bellingham",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Peoria",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Olathe",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Victorville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wilmington",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Simi Valley",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vallejo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Concord",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Arvada",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Quincy",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Asheville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "McKinney",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Lancaster",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Escondido",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Orange",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wichita Falls",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Norwalk",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fairfield",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Westminster",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Odessa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "El Monte",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Frisco",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hampton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Costa Mesa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Temecula",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Greeley",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "El Cajon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Downey",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tyler",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lawton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Miramar",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Richmond",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Saint George",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sparks",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Brockton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Norwalk",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Yakima",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Murfreesboro",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mesquite",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "McAllen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Midland",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lakeland",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rio Rancho",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nampa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Orem",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Killeen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Carrollton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "College Station",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Richardson",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Round Rock",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sandy Springs",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kent",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gresham",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fall River",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pasadena",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Palm Bay",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lewisville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lynn",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hoover",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Meridian",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sunrise",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sugar Land",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Centennial",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Longmont",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Livonia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Plantation",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pearland",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "North Charleston",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Carmel",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "High Point",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Allen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Edmond",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Concord",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lehi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Buckeye",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "O'Fallon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lee's Summit",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sandy",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Menifee",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Columbia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Babylon",
+"tier": "t3",
+"aliases": []
+}
+],
+"geo-monde-11": [
+{
+"answer": "Olten",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kloten",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vernier",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Baar",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arbon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chiasso",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mendrisio",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Wallisellen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lancy",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Adliswil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rapperswil-Jona",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gland",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Onex",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Uzwil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Affoltern am Albis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gossau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Steffisburg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Illnau-Effretikon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Wohlen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Amriswil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Regensdorf",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Prilly",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Muri",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Spreitenbach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bassersdorf",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Möhlin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aadorf",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Windisch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Plan-les-Ouates",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bernex",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Conthey",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Steinhausen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Minusio",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Grand-Saconnex",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Oberwil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Maur",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chêne-Bourg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Neuenhof",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gränichen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Buchs",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Egg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Urdorf",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Zuchwil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lachen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Marly",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Villmergen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Oberglatt",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Therwil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Schübelbach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hünenberg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Langnau am Albis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bubikon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rothrist",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Épalinges",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eschenbach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Niederhasli",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Oberentfelden",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Biberist",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Au",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sirnach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Küttigen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Wohlen bei Bern",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Collombey-Muraz",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Obersiggenthal",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Savièse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rümlang",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Untersiggenthal",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dürnten",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Würenlos",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Landquart",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fully",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Glaris Nord",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Glaris Sud",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Estavayer",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Blonay – Saint-Légier",
+"tier": "t5",
+"aliases": []
+}
+],
+"geo-villes-05": [
+{
+"answer": "Sacramento",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "San Diego",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oakland",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Anaheim",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Beverly Hills",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bakersfield",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Barbara",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pasadena",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Santa Ana",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Riverside",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "San Bernardino",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Glendale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Stockton",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Clara",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fremont",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Modesto",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Salinas",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chula Vista",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Inglewood",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Oxnard",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Rosa",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Oceanside",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Santa Clarita",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Carlsbad",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fontana",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Ontario",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Hayward",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Corona",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Torrance",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pomona",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Visalia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ventura",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Palmdale",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Roseville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fullerton",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Thousand Oaks",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Victorville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Simi Valley",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vallejo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Concord",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Claremont",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lancaster",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Escondido",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Orange",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Merced",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fairfield",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "El Monte",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Costa Mesa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Temecula",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "El Cajon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Downey",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Richmond",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Norwalk",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Alhambra",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Yuba City",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Whittier",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hanford",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Camarillo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Madera",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Calexico",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Manhattan Beach",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lake Forest",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bellflower",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lodi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Encinitas",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hemet",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Redlands",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Porterville",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Glendora",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "San Gabriel",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Adelanto",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Upland",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lompoc",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rancho Palos Verdes",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "La Puente",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Delano",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Stanton",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Paso Robles",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Santa Paula",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "West Sacramento",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Menifee",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ceres",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Atwater",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lincoln",
+"tier": "t5",
+"aliases": []
+}
+],
+"geo-volcan": [
+{
+"answer": "Kilimandjaro",
+"tier": "t3",
+"aliases": [
+"Mount Kilimanjaro"
+]
+},
+{
+"answer": "Mont Fuji",
+"tier": "t3",
+"aliases": [
+"Mount Fuji"
+]
+},
+{
+"answer": "Vésuve",
+"tier": "t3",
+"aliases": [
+"Mount Vesuvius"
+]
+},
+{
+"answer": "Etna",
+"tier": "t3",
+"aliases": [
+"Mount Etna"
+]
+},
+{
+"answer": "Mont Ararat",
+"tier": "t3",
+"aliases": [
+"Mount Ararat"
+]
+},
+{
+"answer": "Teide",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mauna Kea",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Chimborazo",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mont Saint Helens",
+"tier": "t3",
+"aliases": [
+"Mount St. Helens"
+]
+},
+{
+"answer": "Merapi",
+"tier": "t3",
+"aliases": [
+"Mount Merapi"
+]
+},
+{
+"answer": "Mont Damavand",
+"tier": "t3",
+"aliases": [
+"Mount Damavand"
+]
+},
+{
+"answer": "Mauna Loa",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Mont Paektu",
+"tier": "t3",
+"aliases": [
+"Mount Paektu"
+]
+},
+{
+"answer": "Tambora",
+"tier": "t4",
+"aliases": [
+"Mount Tambora"
+]
+},
+{
+"answer": "Popocatepetl",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mayon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pinatubo",
+"tier": "t4",
+"aliases": [
+"Mount Pinatubo"
+]
+},
+{
+"answer": "Mont Erebus",
+"tier": "t4",
+"aliases": [
+"Mount Erebus"
+]
+},
+{
+"answer": "Mont Rainier",
+"tier": "t4",
+"aliases": [
+"Mount Rainier"
+]
+},
+{
+"answer": "Cotopaxi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Amsterdam",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kīlauea",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Kazbek",
+"tier": "t4",
+"aliases": [
+"Mount Kazbek"
+]
+},
+{
+"answer": "Hekla",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Klioutchevskoï",
+"tier": "t4",
+"aliases": [
+"Klyuchevskaya Sopka"
+]
+},
+{
+"answer": "Montagne Pelée",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Cameroun",
+"tier": "t4",
+"aliases": [
+"Mount Cameroon"
+]
+},
+{
+"answer": "Nyiragongo",
+"tier": "t4",
+"aliases": [
+"Mount Nyiragongo"
+]
+},
+{
+"answer": "Vulcano",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Agung",
+"tier": "t4",
+"aliases": [
+"Mount Agung"
+]
+},
+{
+"answer": "Semeru",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Saint-Paul",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Paricutín",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Apo",
+"tier": "t4",
+"aliases": [
+"Mount Apo"
+]
+},
+{
+"answer": "Llullaillaco",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nevado del Ruiz",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Ruapehu",
+"tier": "t4",
+"aliases": [
+"Mount Ruapehu"
+]
+},
+{
+"answer": "Taal",
+"tier": "t4",
+"aliases": [
+"Taal Volcano"
+]
+},
+{
+"answer": "Lakagígar",
+"tier": "t4",
+"aliases": [
+"Laki"
+]
+},
+{
+"answer": "Mont Asama",
+"tier": "t4",
+"aliases": [
+"Mount Asama"
+]
+},
+{
+"answer": "Grímsvötn",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sakurajima",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sinabung",
+"tier": "t4",
+"aliases": [
+"Mount Sinabung"
+]
+},
+{
+"answer": "Mont Erciyes",
+"tier": "t4",
+"aliases": [
+"Mount Erciyes"
+]
+},
+{
+"answer": "Mont Aso",
+"tier": "t4",
+"aliases": [
+"Mount Aso"
+]
+},
+{
+"answer": "Volcán de Fuego",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pyramide de Ball",
+"tier": "t4",
+"aliases": [
+"Ball's Pyramid"
+]
+},
+{
+"answer": "Hallasan",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Katla",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Erta Ale",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bromo",
+"tier": "t4",
+"aliases": [
+"Mount Bromo"
+]
+},
+{
+"answer": "Mont Rinjani",
+"tier": "t4",
+"aliases": [
+"Rinjani"
+]
+},
+{
+"answer": "Galeras",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Snæfellsjökull",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Avatchinski",
+"tier": "t4",
+"aliases": [
+"Avachinsky"
+]
+},
+{
+"answer": "Tungurahua",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ixtaccíhuatl",
+"tier": "t4",
+"aliases": [
+"Iztaccihuatl"
+]
+},
+{
+"answer": "Kerinci",
+"tier": "t4",
+"aliases": [
+"Mount Kerinci"
+]
+},
+{
+"answer": "Beerenberg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nyamuragira",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Inaccessible",
+"tier": "t4",
+"aliases": [
+"Inaccessible Island"
+]
+},
+{
+"answer": "Pico do Fogo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Unzen",
+"tier": "t4",
+"aliases": [
+"Mount Unzen"
+]
+},
+{
+"answer": "Parinacota",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Copahue",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Koriakski",
+"tier": "t4",
+"aliases": [
+"Koryaksky"
+]
+},
+{
+"answer": "Emi Koussi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Hood",
+"tier": "t4",
+"aliases": [
+"Mount Hood"
+]
+},
+{
+"answer": "Mont Shasta",
+"tier": "t4",
+"aliases": [
+"Mount Shasta"
+]
+},
+{
+"answer": "Chiveloutch",
+"tier": "t4",
+"aliases": [
+"Shiveluch"
+]
+},
+{
+"answer": "Mont Ontake",
+"tier": "t4",
+"aliases": [
+"Mount Ontake"
+]
+},
+{
+"answer": "Ponta do Pico",
+"tier": "t4",
+"aliases": [
+"Mount Pico"
+]
+},
+{
+"answer": "Puy de Dôme",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Haleakalā",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Karisimbi",
+"tier": "t4",
+"aliases": [
+"Mount Karisimbi"
+]
+},
+{
+"answer": "Sangay",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Askja",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monte Pissis",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Novarupta",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bárðarbunga",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hunga Tonga",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Baker",
+"tier": "t4",
+"aliases": [
+"Mount Baker"
+]
+},
+{
+"answer": "Mont Taranaki",
+"tier": "t4",
+"aliases": [
+"Taranaki Maunga"
+]
+},
+{
+"answer": "Kelud",
+"tier": "t4",
+"aliases": [
+"Kelut"
+]
+},
+{
+"answer": "Osorno",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tajumulco",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Villarrica",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "La Soufrière",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Tongariro",
+"tier": "t4",
+"aliases": [
+"Mount Tongariro"
+]
+},
+{
+"answer": "Mont Hasan",
+"tier": "t4",
+"aliases": [
+"Mount Hasan"
+]
+},
+{
+"answer": "Irazú",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Atlassov",
+"tier": "t4",
+"aliases": [
+"Atlasov Island"
+]
+},
+{
+"answer": "Caldeira de Yellowstone",
+"tier": "t4",
+"aliases": [
+"Yellowstone volcano"
+]
+},
+{
+"answer": "Vogelsberg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Piton de la Fournaise",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Eldfell",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Santa María",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Licancabur",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cayambe",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Öræfajökull",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Karthala",
+"tier": "t4",
+"aliases": [
+"Mount Karthala"
+]
+},
+{
+"answer": "Mont Terror",
+"tier": "t4",
+"aliases": [
+"Mount Terror"
+]
+},
+{
+"answer": "La Soufrière",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Misti",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Huaynaputina",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chaitén",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Puyehue",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kelimutu",
+"tier": "t4",
+"aliases": [
+"Keli Mutubuurai"
+]
+},
+{
+"answer": "Plateau Tamu",
+"tier": "t4",
+"aliases": [
+"Tamu Massif"
+]
+},
+{
+"answer": "Ijen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Momotombo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mehetia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nevado de Incahuasi",
+"tier": "t4",
+"aliases": [
+"Incahuasi"
+]
+},
+{
+"answer": "El Chichón",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Puy de Sancy",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Marapi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Guagua Pichincha",
+"tier": "t4",
+"aliases": [
+"Pichincha Volcano"
+]
+},
+{
+"answer": "Krafla",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Redoubt",
+"tier": "t4",
+"aliases": [
+"Mount Redoubt"
+]
+},
+{
+"answer": "Ferdinandea",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Calbuco",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Llaima",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cumbre Vieja",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pic Mawson",
+"tier": "t4",
+"aliases": [
+"Mawson Peak"
+]
+},
+{
+"answer": "Tronador",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ascraeus Mons",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Socorro",
+"tier": "t4",
+"aliases": [
+"Socorro Island"
+]
+},
+{
+"answer": "Pic Lassen",
+"tier": "t4",
+"aliases": [
+"Lassen Peak"
+]
+},
+{
+"answer": "Île Floreana",
+"tier": "t4",
+"aliases": [
+"Floreana Island"
+]
+},
+{
+"answer": "Arsia Mons",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Adams",
+"tier": "t4",
+"aliases": [
+"Mount Adams"
+]
+},
+{
+"answer": "Mont Bandai",
+"tier": "t4",
+"aliases": [
+"Mount Bandai"
+]
+},
+{
+"answer": "Galunggung",
+"tier": "t4",
+"aliases": [
+"Gunung Galunggung"
+]
+},
+{
+"answer": "Île Santiago",
+"tier": "t4",
+"aliases": [
+"Santiago Island"
+]
+},
+{
+"answer": "Île Pinta",
+"tier": "t4",
+"aliases": [
+"Pinta Island"
+]
+},
+{
+"answer": "Mont Scenery",
+"tier": "t4",
+"aliases": [
+"Mount Scenery"
+]
+},
+{
+"answer": "Wolf",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Haku",
+"tier": "t4",
+"aliases": [
+"Mount Haku"
+]
+},
+{
+"answer": "Antsiferov",
+"tier": "t4",
+"aliases": [
+"Antsiferov Island"
+]
+},
+{
+"answer": "Pavonis Mons",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Barren",
+"tier": "t4",
+"aliases": [
+"Barren Island"
+]
+},
+{
+"answer": "Slamet",
+"tier": "t4",
+"aliases": [
+"Mountain Slamet"
+]
+},
+{
+"answer": "Nevado de Toluca",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Poás",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Zavodovski",
+"tier": "t4",
+"aliases": [
+"Zavodovski Island"
+]
+},
+{
+"answer": "Antofalla",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Acatenango",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lanín",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Taftan",
+"tier": "t4",
+"aliases": [
+"Mount Taftan"
+]
+},
+{
+"answer": "Batur",
+"tier": "t4",
+"aliases": [
+"Mount Batur"
+]
+},
+{
+"answer": "Concepción",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tacaná",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Cleveland",
+"tier": "t4",
+"aliases": [
+"Mount Cleveland"
+]
+},
+{
+"answer": "Syrtis Major Planum",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "La Soufrière",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Piton des Neiges",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nevado Mismi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nevado Coropuna",
+"tier": "t4",
+"aliases": [
+"Coropuna"
+]
+},
+{
+"answer": "Antisana",
+"tier": "t4",
+"aliases": [
+"Antisana volcano"
+]
+},
+{
+"answer": "Raung",
+"tier": "t4",
+"aliases": [
+"Gunung Raung"
+]
+},
+{
+"answer": "Guallatiri",
+"tier": "t4",
+"aliases": [
+"Guallatiri, Chile"
+]
+},
+{
+"answer": "Volcán de Agua",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Suribachi",
+"tier": "t4",
+"aliases": [
+"Mount Suribachi"
+]
+},
+{
+"answer": "Mont Shishaldin",
+"tier": "t4",
+"aliases": [
+"Mount Shishaldin"
+]
+},
+{
+"answer": "Kamaʻehuakanaloa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Merbabu",
+"tier": "t4",
+"aliases": [
+"Mountain Merbabu"
+]
+},
+{
+"answer": "Illiniza",
+"tier": "t4",
+"aliases": [
+"Illinizas"
+]
+},
+{
+"answer": "Izalco",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Katmai",
+"tier": "t4",
+"aliases": [
+"Mount Katmai"
+]
+},
+{
+"answer": "Yasur",
+"tier": "t5",
+"aliases": [
+"Mount Yasur"
+]
+},
+{
+"answer": "Maderas",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hengill",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Yōtei",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kronotski",
+"tier": "t5",
+"aliases": [
+"Kronotsky"
+]
+},
+{
+"answer": "Maipo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Hudson",
+"tier": "t5",
+"aliases": [
+"Mount Hudson"
+]
+},
+{
+"answer": "Herðubreið",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hayli Gubbi",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Reventador",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eldgjá",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Uturuncu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Salak",
+"tier": "t5",
+"aliases": [
+"Mount Salak"
+]
+},
+{
+"answer": "Santa Ana",
+"tier": "t5",
+"aliases": [
+"Santa Ana Volcano"
+]
+},
+{
+"answer": "Dempo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pomerape",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Socompa",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nevado Tres Cruces",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tolbatchik",
+"tier": "t5",
+"aliases": [
+"Tolbachik"
+]
+},
+{
+"answer": "Île Española",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kracheninnikov",
+"tier": "t5",
+"aliases": [
+"Krasheninnikov"
+]
+},
+{
+"answer": "Volcán San Cristóbal",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fagradalsfjall",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sabyinyo",
+"tier": "t5",
+"aliases": [
+"Mount Sabyinyo"
+]
+},
+{
+"answer": "Maat Mons",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Shinmoe",
+"tier": "t5",
+"aliases": [
+"Shinmoedake"
+]
+},
+{
+"answer": "Turrialba",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Asahi",
+"tier": "t5",
+"aliases": [
+"Asahi-dake"
+]
+},
+{
+"answer": "Ubinas",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Porak",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lewotobi",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sarytchev",
+"tier": "t5",
+"aliases": [
+"Sarychev Peak"
+]
+},
+{
+"answer": "Rangitoto",
+"tier": "t5",
+"aliases": [
+"Rangitoto Island"
+]
+},
+{
+"answer": "Itchinski",
+"tier": "t5",
+"aliases": [
+"Ichinsky"
+]
+},
+{
+"answer": "Rano Raraku",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ampato",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gamalama",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kao",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Groupe volcanique Daisetsuzan",
+"tier": "t5",
+"aliases": [
+"Daisetsuzan Volcanic Group"
+]
+},
+{
+"answer": "Puracé",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Azufral",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Brouton",
+"tier": "t5",
+"aliases": [
+"Broutona"
+]
+},
+{
+"answer": "Ouzon",
+"tier": "t5",
+"aliases": [
+"Uzon"
+]
+},
+{
+"answer": "Ulawun",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lokon",
+"tier": "t5",
+"aliases": [
+"Kentur Lokon"
+]
+},
+{
+"answer": "Papandayan",
+"tier": "t5",
+"aliases": [
+"Mount Papandayan"
+]
+},
+{
+"answer": "Aracar",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Akademia Naouk",
+"tier": "t5",
+"aliases": [
+"Akademia Nauk"
+]
+},
+{
+"answer": "Maunga Terevaka",
+"tier": "t5",
+"aliases": [
+"Terevaka"
+]
+},
+{
+"answer": "Île Marchena",
+"tier": "t5",
+"aliases": [
+"Marchena Island"
+]
+},
+{
+"answer": "Tindfjallajökull",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kverkfjöll",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Torfajökull",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Néa Kaméni",
+"tier": "t5",
+"aliases": [
+"Nea Kameni"
+]
+},
+{
+"answer": "Mont Tokachi",
+"tier": "t5",
+"aliases": [
+"Mount Tokachi"
+]
+},
+{
+"answer": "Caldeira Okmok",
+"tier": "t5",
+"aliases": [
+"Mount Okmok"
+]
+},
+{
+"answer": "Mont Nantai",
+"tier": "t5",
+"aliases": [
+"Mount Nantai"
+]
+},
+{
+"answer": "Cofre de Perote",
+"tier": "t5",
+"aliases": [
+"Cofre de Peru en tanga"
+]
+},
+{
+"answer": "Elysium Mons",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Albor Tholus",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Falso Azufre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rincón de la Vieja",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Adatara",
+"tier": "t5",
+"aliases": [
+"Mount Adatara"
+]
+},
+{
+"answer": "Altar",
+"tier": "t5",
+"aliases": [
+"El Altar volcano"
+]
+},
+{
+"answer": "Tangkuban Parahu",
+"tier": "t5",
+"aliases": [
+"Tangkuban Perahu"
+]
+},
+{
+"answer": "Ollagüe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Wrangell",
+"tier": "t5",
+"aliases": [
+"Mount Wrangell"
+]
+},
+{
+"answer": "Brennisteinsalda",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cordón del Azufre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "El Muerto",
+"tier": "t5",
+"aliases": [
+"Cerro El Muerto"
+]
+},
+{
+"answer": "Dukono",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "San Pedro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cumbal",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Popomanaseu",
+"tier": "t5",
+"aliases": [
+"Mount Popomanaseu"
+]
+},
+{
+"answer": "Caldera de La Garita",
+"tier": "t5",
+"aliases": [
+"La Garita Caldera"
+]
+},
+{
+"answer": "Hualālai",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "El Cóndor",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Pavlof",
+"tier": "t5",
+"aliases": [
+"Mount Pavlof"
+]
+},
+{
+"answer": "Soputan",
+"tier": "t5",
+"aliases": [
+"Gunung Soputanpatepangan"
+]
+},
+{
+"answer": "Awu",
+"tier": "t5",
+"aliases": [
+"Mount Awu"
+]
+},
+{
+"answer": "Karangetang",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cerro Azul",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Gede",
+"tier": "t5",
+"aliases": [
+"Mount Gede"
+]
+},
+{
+"answer": "Mont Bona",
+"tier": "t5",
+"aliases": [
+"Mount Bona"
+]
+},
+{
+"answer": "Mont Gamkonora",
+"tier": "t5",
+"aliases": [
+"Mount Gamkonora"
+]
+},
+{
+"answer": "Sibayak",
+"tier": "t5",
+"aliases": [
+"Mount Sibayak"
+]
+},
+{
+"answer": "Mont Akagi",
+"tier": "t5",
+"aliases": [
+"Mount Akagi"
+]
+},
+{
+"answer": "Nacimientos",
+"tier": "t5",
+"aliases": [
+"Tipas"
+]
+},
+{
+"answer": "La Malinche",
+"tier": "t5",
+"aliases": [
+"Malinche"
+]
+},
+{
+"answer": "Tacora",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Menengai",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Rishiri",
+"tier": "t5",
+"aliases": [
+"Mount Rishiri"
+]
+},
+{
+"answer": "Kaiserstuhl",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Iwate",
+"tier": "t5",
+"aliases": [
+"Mount Iwate"
+]
+},
+{
+"answer": "Aucanquilcha",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Visoke",
+"tier": "t5",
+"aliases": [
+"Mount Bisoke"
+]
+},
+{
+"answer": "Eiríksjökull",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kolumbo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rano Kau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Blackburn",
+"tier": "t5",
+"aliases": [
+"Mount Blackburn"
+]
+},
+{
+"answer": "Mont Usu",
+"tier": "t5",
+"aliases": [
+"Mount Usu"
+]
+},
+{
+"answer": "Volcan Cerro Negro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Telica",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arjuno-Welirang",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Iliamna",
+"tier": "t5",
+"aliases": [
+"Mount Iliamna"
+]
+},
+{
+"answer": "Ebeko",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Corcovado",
+"tier": "t5",
+"aliases": [
+"Corcovado Volcano"
+]
+},
+{
+"answer": "Volcan Domuyo",
+"tier": "t5",
+"aliases": [
+"Domuyo"
+]
+},
+{
+"answer": "Cerro Escorial",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Pinzón",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Monts du Cantal",
+"tier": "t5",
+"aliases": [
+"Cantal mountains"
+]
+},
+{
+"answer": "Mont Osore",
+"tier": "t5",
+"aliases": [
+"Mount Osore"
+]
+},
+{
+"answer": "Marmolejo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Rábida",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lastarria",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Moutnovski",
+"tier": "t5",
+"aliases": [
+"Mutnovsky"
+]
+},
+{
+"answer": "Tupungatito",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Zuqar",
+"tier": "t5",
+"aliases": [
+"Zuqar Island"
+]
+},
+{
+"answer": "Hecates Tholus",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tharsis Montes",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Iwaki",
+"tier": "t5",
+"aliases": [
+"Mount Iwaki"
+]
+},
+{
+"answer": "Mont Rausu",
+"tier": "t5",
+"aliases": [
+"Mount Rausu"
+]
+},
+{
+"answer": "Volcan Corazón",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chachani",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pichu Pichu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mont Talang",
+"tier": "t5",
+"aliases": [
+"Mount Talang"
+]
+},
+{
+"answer": "Lawu",
+"tier": "t5",
+"aliases": [
+"Lawu Mountain"
+]
+}
+],
+"geo-pont": [
+{
+"answer": "Pont du Golden Gate",
+"tier": "t3",
+"aliases": [
+"Golden Gate Bridge"
+]
+},
+{
+"answer": "Tower Bridge",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Pont de Brooklyn",
+"tier": "t3",
+"aliases": [
+"Brooklyn Bridge"
+]
+},
+{
+"answer": "Pont de Londres",
+"tier": "t3",
+"aliases": [
+"London Bridge"
+]
+},
+{
+"answer": "Viaduc de Millau",
+"tier": "t4",
+"aliases": [
+"Millau Viaduct"
+]
+},
+{
+"answer": "Pont de l'Øresund",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont du détroit d'Akashi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Crimée",
+"tier": "t4",
+"aliases": [
+"Crimean Bridge"
+]
+},
+{
+"answer": "Harbour Bridge",
+"tier": "t4",
+"aliases": [
+"Sydney Harbour Bridge"
+]
+},
+{
+"answer": "Pont Charles",
+"tier": "t4",
+"aliases": [
+"Charles Bridge"
+]
+},
+{
+"answer": "Stari Most",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont du Gard",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont du Bosphore",
+"tier": "t4",
+"aliases": [
+"Bosphorus Bridge"
+]
+},
+{
+"answer": "Aqueduc de Ségovie",
+"tier": "t4",
+"aliases": [
+"Aqueduct of Segovia"
+]
+},
+{
+"answer": "Pont du Forth",
+"tier": "t4",
+"aliases": [
+"Forth Bridge"
+]
+},
+{
+"answer": "Pont Verrazano-Narrows",
+"tier": "t4",
+"aliases": [
+"Verrazzano-Narrows Bridge"
+]
+},
+{
+"answer": "Pont du Rialto",
+"tier": "t4",
+"aliases": [
+"Rialto Bridge"
+]
+},
+{
+"answer": "Pont Vasco da Gama",
+"tier": "t4",
+"aliases": [
+"Vasco da Gama Bridge"
+]
+},
+{
+"answer": "Ponte Vecchio",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont George-Washington",
+"tier": "t4",
+"aliases": [
+"George Washington Bridge"
+]
+},
+{
+"answer": "Pont des Soupirs",
+"tier": "t4",
+"aliases": [
+"Bridge of Sighs"
+]
+},
+{
+"answer": "Liaison du Grand Belt",
+"tier": "t4",
+"aliases": [
+"Great Belt Fixed Link"
+]
+},
+{
+"answer": "Pont de Westminster",
+"tier": "t4",
+"aliases": [
+"Westminster Bridge"
+]
+},
+{
+"answer": "Pont Yavuz Sultan Selim",
+"tier": "t4",
+"aliases": [
+"Yavuz Sultan Selim Bridge"
+]
+},
+{
+"answer": "Millennium Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont Hong Kong-Zhuhai-Macao",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Biscaye",
+"tier": "t4",
+"aliases": [
+"Vizcaya Bridge"
+]
+},
+{
+"answer": "Pont du détroit des Dardanelles",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Széchenyi Lánchíd",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont Alexandre-III",
+"tier": "t4",
+"aliases": [
+"Pont Alexandre III"
+]
+},
+{
+"answer": "Pont de Manhattan",
+"tier": "t4",
+"aliases": [
+"Manhattan Bridge"
+]
+},
+{
+"answer": "Pont Neuf",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont Rion-Antirion",
+"tier": "t4",
+"aliases": [
+"Rio-Antirrio bridge"
+]
+},
+{
+"answer": "Chaussée du roi Fahd",
+"tier": "t4",
+"aliases": [
+"King Fahd Causeway"
+]
+},
+{
+"answer": "Pont-canal de Pontcysyllte",
+"tier": "t4",
+"aliases": [
+"Pontcysyllte Aqueduct"
+]
+},
+{
+"answer": "Waterloo Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de l'Île Rousski",
+"tier": "t4",
+"aliases": [
+"Russky Bridge"
+]
+},
+{
+"answer": "Pont Morandi",
+"tier": "t4",
+"aliases": [
+"Polcevera Viaduct"
+]
+},
+{
+"answer": "Pont de Galata",
+"tier": "t4",
+"aliases": [
+"Galata Bridge"
+]
+},
+{
+"answer": "Pont suspendu de Menai",
+"tier": "t4",
+"aliases": [
+"Menai Suspension Bridge"
+]
+},
+{
+"answer": "Pont d'Avignon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chaussée du lac Pontchartrain",
+"tier": "t4",
+"aliases": [
+"Lake Pontchartrain Causeway"
+]
+},
+{
+"answer": "Pont Saint-Ange",
+"tier": "t4",
+"aliases": [
+"Ponte Sant'Angelo"
+]
+},
+{
+"answer": "Pont Milvius",
+"tier": "t4",
+"aliases": [
+"Ponte Milvio"
+]
+},
+{
+"answer": "Pont des Amériques",
+"tier": "t4",
+"aliases": [
+"Bridge of the Americas"
+]
+},
+{
+"answer": "Pont de Normandie",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Trajan",
+"tier": "t4",
+"aliases": [
+"Trajan's Bridge"
+]
+},
+{
+"answer": "Pont Francis-Scott-Key",
+"tier": "t4",
+"aliases": [
+"Francis Scott Key Bridge"
+]
+},
+{
+"answer": "Pont du Soulèvement national slovaque",
+"tier": "t4",
+"aliases": [
+"Bridge of the Slovak National Uprising"
+]
+},
+{
+"answer": "Pont des Arts",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Williamsburg",
+"tier": "t4",
+"aliases": [
+"Williamsburg Bridge"
+]
+},
+{
+"answer": "Pont du Humber",
+"tier": "t4",
+"aliases": [
+"Humber Bridge"
+]
+},
+{
+"answer": "Pont de la Liberté",
+"tier": "t4",
+"aliases": [
+"Liberty Bridge"
+]
+},
+{
+"answer": "Pont du 25-Avril",
+"tier": "t4",
+"aliases": [
+"25 de Abril Bridge"
+]
+},
+{
+"answer": "Pont Haiwan",
+"tier": "t4",
+"aliases": [
+"Qingdao Jiaozhou Bay Bridge"
+]
+},
+{
+"answer": "Si-o-se Pol",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont-canal de Magdebourg",
+"tier": "t4",
+"aliases": [
+"Magdeburg Canal Bridge"
+]
+},
+{
+"answer": "Iron Bridge",
+"tier": "t4",
+"aliases": [
+"The Iron Bridge"
+]
+},
+{
+"answer": "Southwark Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de la Chapelle",
+"tier": "t4",
+"aliases": [
+"Chapel Bridge"
+]
+},
+{
+"answer": "Pont de la Confédération",
+"tier": "t4",
+"aliases": [
+"Confederation Bridge"
+]
+},
+{
+"answer": "Pont de Queensboro",
+"tier": "t4",
+"aliases": [
+"Queensboro Bridge"
+]
+},
+{
+"answer": "Pont Dom-Luís",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont Tsing Ma",
+"tier": "t4",
+"aliases": [
+"Tsing Ma Bridge"
+]
+},
+{
+"answer": "Lambeth Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Albert Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont latin à Sarajevo",
+"tier": "t4",
+"aliases": [
+"Latin Bridge"
+]
+},
+{
+"answer": "Blackfriars Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Donghai",
+"tier": "t4",
+"aliases": [
+"Donghai Bridge"
+]
+},
+{
+"answer": "Pont Rio-Niterói",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gamla bron",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vauxhall Bridge",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de l'Alma",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pont de Pelješac",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de Glienicke",
+"tier": "t5",
+"aliases": [
+"Glienicke Bridge"
+]
+},
+{
+"answer": "Rainbow Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont du canyon de Huajiang",
+"tier": "t5",
+"aliases": [
+"Huajiang Canyon Bridge"
+]
+},
+{
+"answer": "Pont Britannia",
+"tier": "t5",
+"aliases": [
+"Britannia Bridge"
+]
+},
+{
+"answer": "Erzsébet híd",
+"tier": "t5",
+"aliases": [
+"Elisabeth Bridge"
+]
+},
+{
+"answer": "Pont du détroit de Tacoma",
+"tier": "t5",
+"aliases": [
+"Tacoma Narrows Bridge"
+]
+},
+{
+"answer": "Pont de Québec",
+"tier": "t5",
+"aliases": [
+"Quebec Bridge"
+]
+},
+{
+"answer": "Chelsea Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de pierre",
+"tier": "t5",
+"aliases": [
+"Stone Bridge in Skopje"
+]
+},
+{
+"answer": "Pont sur la Severn",
+"tier": "t5",
+"aliases": [
+"Severn Bridge"
+]
+},
+{
+"answer": "Pont de l'Académie",
+"tier": "t5",
+"aliases": [
+"Ponte dell'Accademia"
+]
+},
+{
+"answer": "Pont Marco-Polo",
+"tier": "t5",
+"aliases": [
+"Lugou Bridge"
+]
+},
+{
+"answer": "Pont Mackinac",
+"tier": "t5",
+"aliases": [
+"Mackinac Bridge"
+]
+},
+{
+"answer": "Viaduc de Landwasser",
+"tier": "t5",
+"aliases": [
+"Landwasser Viaduct"
+]
+},
+{
+"answer": "Pont Paton",
+"tier": "t5",
+"aliases": [
+"Paton Bridge"
+]
+},
+{
+"answer": "Pont du Palais",
+"tier": "t5",
+"aliases": [
+"Palace Bridge"
+]
+},
+{
+"answer": "Oberbaumbrücke",
+"tier": "t5",
+"aliases": [
+"Oberbaum Bridge"
+]
+},
+{
+"answer": "Margit híd",
+"tier": "t5",
+"aliases": [
+"Margaret Bridge"
+]
+},
+{
+"answer": "Pont de Bir-Hakeim",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Hohenzollern",
+"tier": "t5",
+"aliases": [
+"Hohenzollern Bridge"
+]
+},
+{
+"answer": "Pont autoroutier du Forth",
+"tier": "t5",
+"aliases": [
+"Forth Road Bridge"
+]
+},
+{
+"answer": "Hungerford Bridge",
+"tier": "t5",
+"aliases": [
+"Hungerford Bridge and Golden Jubilee Bridges"
+]
+},
+{
+"answer": "Reichsbrücke",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont suspendu de Clifton",
+"tier": "t5",
+"aliases": [
+"Clifton Suspension Bridge"
+]
+},
+{
+"answer": "Pont de Megyer",
+"tier": "t5",
+"aliases": [
+"Megyeri Bridge"
+]
+},
+{
+"answer": "Pont de verre de Zhangjiajie",
+"tier": "t5",
+"aliases": [
+"Zhangjiajie Glass Bridge"
+]
+},
+{
+"answer": "Pont de la Liberté",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont autoroutier de l'Interstate-35 Ouest du Mississippi",
+"tier": "t5",
+"aliases": [
+"I-35W Mississippi River bridge"
+]
+},
+{
+"answer": "Pont Mirabeau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nouveau Pont du Petit Belt",
+"tier": "t5",
+"aliases": [
+"Little Belt Bridge"
+]
+},
+{
+"answer": "Pont d'Iéna",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Khaju",
+"tier": "t5",
+"aliases": [
+"Khaju Bridge"
+]
+},
+{
+"answer": "Pont Suramadu",
+"tier": "t5",
+"aliases": [
+"Suramadu Bridge"
+]
+},
+{
+"answer": "Pont de Beipanjiang",
+"tier": "t5",
+"aliases": [
+"Duge Bridge"
+]
+},
+{
+"answer": "Helix Bridge",
+"tier": "t5",
+"aliases": [
+"The Helix Bridge"
+]
+},
+{
+"answer": "Pont de l'amitié sino-coréenne",
+"tier": "t5",
+"aliases": [
+"Sino-Korean Friendship Bridge"
+]
+},
+{
+"answer": "Pont international de l'Amitié",
+"tier": "t5",
+"aliases": [
+"Friendship Bridge"
+]
+},
+{
+"answer": "Pont de Kazungula",
+"tier": "t5",
+"aliases": [
+"Kazungula Bridge"
+]
+},
+{
+"answer": "Pont Eshima Ohashi",
+"tier": "t5",
+"aliases": [
+"Eshima Ohashi Bridge"
+]
+},
+{
+"answer": "Pont romain de Trèves",
+"tier": "t5",
+"aliases": [
+"Roman Bridge"
+]
+},
+{
+"answer": "Pont de pierre",
+"tier": "t5",
+"aliases": [
+"Ponte Pietra"
+]
+},
+{
+"answer": "Pont Fabricius",
+"tier": "t5",
+"aliases": [
+"Pons Fabricius"
+]
+},
+{
+"answer": "Pont de la Chenab",
+"tier": "t5",
+"aliases": [
+"Chenab Bridge"
+]
+},
+{
+"answer": "Band-e Kaisar",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Europe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Samuel Beckett",
+"tier": "t5",
+"aliases": [
+"Samuel Beckett Bridge"
+]
+},
+{
+"answer": "Pont de Hammersmith",
+"tier": "t5",
+"aliases": [
+"Hammersmith Bridge"
+]
+},
+{
+"answer": "Pont de la Concorde",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont des Dragons",
+"tier": "t5",
+"aliases": [
+"Dragon Bridge"
+]
+},
+{
+"answer": "Tromostovje",
+"tier": "t5",
+"aliases": [
+"Triple Bridge"
+]
+},
+{
+"answer": "Viaduc de Garabit",
+"tier": "t5",
+"aliases": [
+"Garabit Viaduct"
+]
+},
+{
+"answer": "Pont Pulteney",
+"tier": "t5",
+"aliases": [
+"Pulteney Bridge"
+]
+},
+{
+"answer": "Gateshead Millennium Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont métro",
+"tier": "t5",
+"aliases": [
+"Kyiv Metro Bridge"
+]
+},
+{
+"answer": "Pont de l'Amitié Afghanistan-Ouzbékistan",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Ambassadeur",
+"tier": "t5",
+"aliases": [
+"Ambassador Bridge"
+]
+},
+{
+"answer": "Pont de la Paix",
+"tier": "t5",
+"aliases": [
+"Bridge of Peace"
+]
+},
+{
+"answer": "Göltzschtalbrücke",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de Cordes",
+"tier": "t5",
+"aliases": [
+"Jerusalem Chords Bridge"
+]
+},
+{
+"answer": "Pont Petőfi",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Petit pont Cardinal-Lustiger",
+"tier": "t5",
+"aliases": [
+"Petit-Pont-Cardinal-Lustiger"
+]
+},
+{
+"answer": "Pont du Canal de Suez",
+"tier": "t5",
+"aliases": [
+"Suez Canal Bridge"
+]
+},
+{
+"answer": "Pont Octávio Frias de Oliveira",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Sublicius",
+"tier": "t5",
+"aliases": [
+"Pons Sublicius"
+]
+},
+{
+"answer": "Kyrkbron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Passerelle des Trois-Pays",
+"tier": "t5",
+"aliases": [
+"Three Countries Bridge"
+]
+},
+{
+"answer": "Chaussée Johor-Singapour",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Puente de la Mujer",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Árpád",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Siduhe",
+"tier": "t5",
+"aliases": [
+"Sidu River Bridge"
+]
+},
+{
+"answer": "Pont Sisto",
+"tier": "t5",
+"aliases": [
+"Ponte Sisto"
+]
+},
+{
+"answer": "Pont Saint-Michel",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de Tatara",
+"tier": "t5",
+"aliases": [
+"Tatara Bridge"
+]
+},
+{
+"answer": "Pont Rákóczi",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont au Change",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Magere Brug",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont d'Antonivka",
+"tier": "t5",
+"aliases": [
+"Antonivka Road Bridge"
+]
+},
+{
+"answer": "Pont mycénien de Kazarma",
+"tier": "t5",
+"aliases": [
+"Kazarma Mycenaean Bridge"
+]
+},
+{
+"answer": "Pont Allenby",
+"tier": "t5",
+"aliases": [
+"Allenby Bridge"
+]
+},
+{
+"answer": "Pont Juscelino Kubitschek",
+"tier": "t5",
+"aliases": [
+"Juscelino Kubitschek bridge"
+]
+},
+{
+"answer": "Pont ferroviaire du Tay",
+"tier": "t5",
+"aliases": [
+"Tay Rail Bridge"
+]
+},
+{
+"answer": "Pont de Battersea",
+"tier": "t5",
+"aliases": [
+"Battersea Bridge"
+]
+},
+{
+"answer": "Pont de Crimée",
+"tier": "t5",
+"aliases": [
+"Krymsky Bridge"
+]
+},
+{
+"answer": "Pont Neuf",
+"tier": "t5",
+"aliases": [
+"Puente Nuevo"
+]
+},
+{
+"answer": "Viaduc hélicoïdal de Brusio",
+"tier": "t5",
+"aliases": [
+"Brusio spiral viaduct"
+]
+},
+{
+"answer": "Pont d'Austerlitz",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Anitchkov",
+"tier": "t5",
+"aliases": [
+"Anichkov Bridge"
+]
+},
+{
+"answer": "Hell Gate Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pegasus Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Yongji de Chengyang",
+"tier": "t5",
+"aliases": [
+"Chengyang Yongji Bridge"
+]
+},
+{
+"answer": "Pont de la Victoire",
+"tier": "t5",
+"aliases": [
+"Haghtanak bridge"
+]
+},
+{
+"answer": "Pont Monnow",
+"tier": "t5",
+"aliases": [
+"Monnow Bridge"
+]
+},
+{
+"answer": "Pont romain",
+"tier": "t5",
+"aliases": [
+"Roman bridge"
+]
+},
+{
+"answer": "Pont au Double",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Viaduc de Glenfinnan",
+"tier": "t5",
+"aliases": [
+"Glenfinnan Viaduct"
+]
+},
+{
+"answer": "Pont d'Hardanger",
+"tier": "t5",
+"aliases": [
+"Hardanger Bridge"
+]
+},
+{
+"answer": "Pont de Waldschlösschen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Notre-Dame",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Kintai",
+"tier": "t5",
+"aliases": [
+"Kintai Bridge"
+]
+},
+{
+"answer": "Pont Royal",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de Cân Tho",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont du Millenium",
+"tier": "t5",
+"aliases": [
+"Millennium Bridge"
+]
+},
+{
+"answer": "Grand pont d'Obukhovsky",
+"tier": "t5",
+"aliases": [
+"Bolshoy Obukhovsky Bridge"
+]
+},
+{
+"answer": "Pont des Invalides",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Saint-Louis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont Kanmon",
+"tier": "t5",
+"aliases": [
+"Kanmon Bridge"
+]
+},
+{
+"answer": "Pont Rouge",
+"tier": "t5",
+"aliases": [
+"Red Bridge"
+]
+},
+{
+"answer": "Pont des chutes Victoria",
+"tier": "t5",
+"aliases": [
+"Victoria Falls Bridge"
+]
+},
+{
+"answer": "Aqueduc de Skopje",
+"tier": "t5",
+"aliases": [
+"Skopje Aqueduct"
+]
+},
+{
+"answer": "Pont Eiffel d'Ungheni",
+"tier": "t5",
+"aliases": [
+"Eiffel Bridge, Ungheni"
+]
+},
+{
+"answer": "Pont de la lagune Garzón",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Grosvenor Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Blackfriars Railway Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de San Juanico",
+"tier": "t5",
+"aliases": [
+"San Juanico Bridge"
+]
+},
+{
+"answer": "Sky Bridge 721",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sunshine Skyway Bridge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont du Carrousel",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont du 6 octobre",
+"tier": "t5",
+"aliases": [
+"6th October Bridge"
+]
+},
+{
+"answer": "Pont Louis-Philippe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pont de Sully",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Barrage hydroéléctrique des Portes de fer I",
+"tier": "t5",
+"aliases": [
+"Iron Gate I Hydroelectric Power Station"
+]
+},
+{
+"answer": "Pont romain",
+"tier": "t5",
+"aliases": [
+"Merida Roman Bridge"
+]
+}
+],
+"geo-chaine": [
+{
+"answer": "Alpes",
+"tier": "t3",
+"aliases": [
+"Alps"
+]
+},
+{
+"answer": "Himalaya",
+"tier": "t3",
+"aliases": [
+"Himalayas"
+]
+},
+{
+"answer": "Cordillère des Andes",
+"tier": "t3",
+"aliases": [
+"Andes"
+]
+},
+{
+"answer": "Montagnes Rocheuses",
+"tier": "t3",
+"aliases": [
+"Rocky Mountains"
+]
+},
+{
+"answer": "Oural",
+"tier": "t3",
+"aliases": [
+"Ural Mountains"
+]
+},
+{
+"answer": "Pyrénées",
+"tier": "t3",
+"aliases": [
+"Pyrenees"
+]
+},
+{
+"answer": "Carpates",
+"tier": "t3",
+"aliases": [
+"Carpathians"
+]
+},
+{
+"answer": "Caucase",
+"tier": "t3",
+"aliases": [
+"Caucasus Mountains"
+]
+},
+{
+"answer": "Apennins",
+"tier": "t3",
+"aliases": [
+"Apennines"
+]
+},
+{
+"answer": "Hindou Kouch",
+"tier": "t3",
+"aliases": [
+"Hindu Kush"
+]
+},
+{
+"answer": "Karakoram",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tian Shan",
+"tier": "t3",
+"aliases": [
+"Tianshan Mountains"
+]
+},
+{
+"answer": "Atlas",
+"tier": "t3",
+"aliases": [
+"Atlas Mountains"
+]
+},
+{
+"answer": "Appalaches",
+"tier": "t3",
+"aliases": [
+"Appalachian Mountains"
+]
+},
+{
+"answer": "Altaï",
+"tier": "t3",
+"aliases": [
+"Altai Mountains"
+]
+},
+{
+"answer": "Pamir",
+"tier": "t3",
+"aliases": [
+"Pamir Mountains"
+]
+},
+{
+"answer": "Annapurna",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Zagros",
+"tier": "t3",
+"aliases": [
+"Zagros Mountains"
+]
+},
+{
+"answer": "Ghâts occidentaux",
+"tier": "t3",
+"aliases": [
+"Western Ghats"
+]
+},
+{
+"answer": "Grand Balkan",
+"tier": "t3",
+"aliases": [
+"Balkan Mountains"
+]
+},
+{
+"answer": "Sierra Nevada",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Monts Taurus",
+"tier": "t3",
+"aliases": [
+"Taurus Mountains"
+]
+},
+{
+"answer": "Elbourz",
+"tier": "t3",
+"aliases": [
+"Alborz"
+]
+},
+{
+"answer": "Dolomites",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Cordillère du Kunlun",
+"tier": "t3",
+"aliases": [
+"Kunlun Mountains"
+]
+},
+{
+"answer": "Drakensberg",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Massif Vinson",
+"tier": "t3",
+"aliases": [
+"Vinson Massif"
+]
+},
+{
+"answer": "Alpes du Sud",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Alpes scandinaves",
+"tier": "t4",
+"aliases": [
+"Scandinavian Mountains"
+]
+},
+{
+"answer": "Tatras",
+"tier": "t4",
+"aliases": [
+"Tatra Mountains"
+]
+},
+{
+"answer": "Chaîne des Cascades",
+"tier": "t4",
+"aliases": [
+"Cascade Range"
+]
+},
+{
+"answer": "Tassili n'Ajjer",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Saïan",
+"tier": "t4",
+"aliases": [
+"Sayan Mountains"
+]
+},
+{
+"answer": "Cordillère australienne",
+"tier": "t4",
+"aliases": [
+"Great Dividing Range"
+]
+},
+{
+"answer": "Grand Caucase",
+"tier": "t4",
+"aliases": [
+"Greater Caucasus"
+]
+},
+{
+"answer": "Monts Huang",
+"tier": "t4",
+"aliases": [
+"Huangshan"
+]
+},
+{
+"answer": "Eifel",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rhodopes",
+"tier": "t4",
+"aliases": [
+"Rhodope Mountains"
+]
+},
+{
+"answer": "Plateaux d'Éthiopie",
+"tier": "t4",
+"aliases": [
+"Ethiopian Highlands"
+]
+},
+{
+"answer": "Hoggar",
+"tier": "t4",
+"aliases": [
+"Hoggar Mountains"
+]
+},
+{
+"answer": "Sudètes",
+"tier": "t4",
+"aliases": [
+"Sudetes"
+]
+},
+{
+"answer": "Massif des Vosges",
+"tier": "t4",
+"aliases": [
+"Vosges Mountains"
+]
+},
+{
+"answer": "Harz",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra Nevada",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Petit Caucase",
+"tier": "t4",
+"aliases": [
+"Lesser Caucasus"
+]
+},
+{
+"answer": "Alpes dinariques",
+"tier": "t4",
+"aliases": [
+"Dinaric Alps"
+]
+},
+{
+"answer": "Haut plateau arménien",
+"tier": "t4",
+"aliases": [
+"Armenian Highlands"
+]
+},
+{
+"answer": "Anti-Liban",
+"tier": "t4",
+"aliases": [
+"Anti-Lebanon mountains"
+]
+},
+{
+"answer": "Chaîne Transantarctique",
+"tier": "t4",
+"aliases": [
+"Transantarctic Mountains"
+]
+},
+{
+"answer": "Massif central",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Liban",
+"tier": "t4",
+"aliases": [
+"Mount Lebanon"
+]
+},
+{
+"answer": "Pennines",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Adirondacks",
+"tier": "t4",
+"aliases": [
+"Adirondack Mountains"
+]
+},
+{
+"answer": "Rwenzori",
+"tier": "t4",
+"aliases": [
+"Rwenzori Mountains"
+]
+},
+{
+"answer": "Ghâts orientaux",
+"tier": "t4",
+"aliases": [
+"Eastern Ghats"
+]
+},
+{
+"answer": "Monts des Géants",
+"tier": "t4",
+"aliases": [
+"Giant Mountains"
+]
+},
+{
+"answer": "Rila",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Pinde",
+"tier": "t4",
+"aliases": [
+"Pindus"
+]
+},
+{
+"answer": "Alpes Juliennes",
+"tier": "t4",
+"aliases": [
+"Julian Alps"
+]
+},
+{
+"answer": "Mont Rose",
+"tier": "t4",
+"aliases": [
+"Monte Rosa Massif"
+]
+},
+{
+"answer": "Rif",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Massif de l'Aïr",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Kopet-Dag",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Massif du Troodos",
+"tier": "t4",
+"aliases": [
+"Troodos Mountains"
+]
+},
+{
+"answer": "Beskides",
+"tier": "t4",
+"aliases": [
+"Beskids"
+]
+},
+{
+"answer": "Tadrart Acacus",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Shirakami-Sanchi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Black Hills",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cordillère Cantabrique",
+"tier": "t4",
+"aliases": [
+"Cantabrian Mountains"
+]
+},
+{
+"answer": "Monts de Verkhoïansk",
+"tier": "t4",
+"aliases": [
+"Verkhoyansk Range"
+]
+},
+{
+"answer": "Forêt de Bohême",
+"tier": "t4",
+"aliases": [
+"Bohemian Forest"
+]
+},
+{
+"answer": "Ârâvalli",
+"tier": "t4",
+"aliases": [
+"Aravalli Range"
+]
+},
+{
+"answer": "Vindhya",
+"tier": "t4",
+"aliases": [
+"Vindhya Range"
+]
+},
+{
+"answer": "Serra do Mar",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Siwalik",
+"tier": "t4",
+"aliases": [
+"Sivalik Hills"
+]
+},
+{
+"answer": "Collines de Valdaï",
+"tier": "t4",
+"aliases": [
+"Valdai Hills"
+]
+},
+{
+"answer": "Hautes Tatras",
+"tier": "t4",
+"aliases": [
+"High Tatras"
+]
+},
+{
+"answer": "Monts Wudang",
+"tier": "t4",
+"aliases": [
+"Wudang Mountains"
+]
+},
+{
+"answer": "Monts Baïkal",
+"tier": "t4",
+"aliases": [
+"Baikal Mountains"
+]
+},
+{
+"answer": "Montagnes Bleues",
+"tier": "t4",
+"aliases": [
+"Blue Mountains"
+]
+},
+{
+"answer": "Alpes australiennes",
+"tier": "t4",
+"aliases": [
+"Australian Alps"
+]
+},
+{
+"answer": "Cévennes",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Talych",
+"tier": "t4",
+"aliases": [
+"Talysh Mountains"
+]
+},
+{
+"answer": "Massif du Tibesti",
+"tier": "t4",
+"aliases": [
+"Tibesti Mountains"
+]
+},
+{
+"answer": "Chaîne d'Alaska",
+"tier": "t4",
+"aliases": [
+"Alaska Range"
+]
+},
+{
+"answer": "Monts Stanovoï",
+"tier": "t4",
+"aliases": [
+"Stanovoy Range"
+]
+},
+{
+"answer": "Pirin",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Hajar",
+"tier": "t4",
+"aliases": [
+"Al Hajar Mountains"
+]
+},
+{
+"answer": "Forêt de Bavière",
+"tier": "t4",
+"aliases": [
+"Bavarian Forest"
+]
+},
+{
+"answer": "Grand Khingan",
+"tier": "t4",
+"aliases": [
+"Greater Khingan"
+]
+},
+{
+"answer": "Monts de Judée",
+"tier": "t4",
+"aliases": [
+"Judaean Mountains"
+]
+},
+{
+"answer": "Prokletije",
+"tier": "t4",
+"aliases": [
+"Accursed Mountains"
+]
+},
+{
+"answer": "Velebit",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Plateau du Karst",
+"tier": "t4",
+"aliases": [
+"Kras"
+]
+},
+{
+"answer": "Montagnes des Virunga",
+"tier": "t4",
+"aliases": [
+"Virunga Mountains"
+]
+},
+{
+"answer": "Monts Ozarks",
+"tier": "t4",
+"aliases": [
+"Ozarks"
+]
+},
+{
+"answer": "Sierra de Tramontana",
+"tier": "t4",
+"aliases": [
+"Serra de Tramuntana"
+]
+},
+{
+"answer": "Monts Šar",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Durmitor",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dinara",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Fouta-Djalon",
+"tier": "t4",
+"aliases": [
+"Fouta Djallon"
+]
+},
+{
+"answer": "Haut Atlas",
+"tier": "t4",
+"aliases": [
+"High Atlas"
+]
+},
+{
+"answer": "Nîlgîris",
+"tier": "t4",
+"aliases": [
+"Nilgiri Mountains"
+]
+},
+{
+"answer": "Alpes japonaises",
+"tier": "t4",
+"aliases": [
+"Japanese Alps"
+]
+},
+{
+"answer": "Sierra Morena",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Eryri",
+"tier": "t4",
+"aliases": [
+"Snowdonia"
+]
+},
+{
+"answer": "Adrar des Ifoghas",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Montagnes Blue Ridge",
+"tier": "t4",
+"aliases": [
+"Blue Ridge Mountains"
+]
+},
+{
+"answer": "Monts Tcherski",
+"tier": "t4",
+"aliases": [
+"Chersky Range"
+]
+},
+{
+"answer": "Monts Khangaï",
+"tier": "t4",
+"aliases": [
+"Khangai Mountains"
+]
+},
+{
+"answer": "Kumgangsan",
+"tier": "t4",
+"aliases": [
+"Mount Kumgang"
+]
+},
+{
+"answer": "Taygète",
+"tier": "t4",
+"aliases": [
+"Taygetus"
+]
+},
+{
+"answer": "Monts Khentii",
+"tier": "t4",
+"aliases": [
+"Khentii Mountains"
+]
+},
+{
+"answer": "Rocheuses canadiennes",
+"tier": "t4",
+"aliases": [
+"Canadian Rockies"
+]
+},
+{
+"answer": "Moyen Atlas",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Jotunheimen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Anti-Atlas",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Alpes occidentales",
+"tier": "t4",
+"aliases": [
+"Western Alps"
+]
+},
+{
+"answer": "Mont Hua",
+"tier": "t4",
+"aliases": [
+"Mount Hua"
+]
+},
+{
+"answer": "Massif du Paektu",
+"tier": "t4",
+"aliases": [
+"Changbai Mountains"
+]
+},
+{
+"answer": "Montagnes Catskill",
+"tier": "t4",
+"aliases": [
+"Catskill Mountains"
+]
+},
+{
+"answer": "Serra da Estrela",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mátra",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Alaï",
+"tier": "t4",
+"aliases": [
+"Alay Mountains"
+]
+},
+{
+"answer": "Sierra Madre occidentale",
+"tier": "t4",
+"aliases": [
+"Sierra Madre Occidental"
+]
+},
+{
+"answer": "Kopaonik",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Strandja",
+"tier": "t4",
+"aliases": [
+"Strandzha"
+]
+},
+{
+"answer": "Alpes suisses",
+"tier": "t4",
+"aliases": [
+"Swiss Alps"
+]
+},
+{
+"answer": "Alpes de l'Ötztal",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hunsrück",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Twelve Apostles",
+"tier": "t4",
+"aliases": [
+"The Twelve Apostles"
+]
+},
+{
+"answer": "Suisse saxonne",
+"tier": "t4",
+"aliases": [
+"Saxon Switzerland"
+]
+},
+{
+"answer": "Système ibérique",
+"tier": "t4",
+"aliases": [
+"Iberian System"
+]
+},
+{
+"answer": "Atlas saharien",
+"tier": "t4",
+"aliases": [
+"Saharan Atlas"
+]
+},
+{
+"answer": "Mont Baba",
+"tier": "t4",
+"aliases": [
+"Baba Mountain"
+]
+},
+{
+"answer": "Cilento",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Kōya",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rhön",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra Nevada de Santa Marta",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Massif des Khibiny",
+"tier": "t4",
+"aliases": [
+"Khibiny Mountains"
+]
+},
+{
+"answer": "Système Central",
+"tier": "t4",
+"aliases": [
+"Sistema Central"
+]
+},
+{
+"answer": "Vogelsberg",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra Maestra",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mont Albain",
+"tier": "t4",
+"aliases": [
+"Alban Hills"
+]
+},
+{
+"answer": "Monts Ellsworth",
+"tier": "t4",
+"aliases": [
+"Ellsworth Mountains"
+]
+},
+{
+"answer": "Basses Tatras",
+"tier": "t4",
+"aliases": [
+"Low Tatras"
+]
+},
+{
+"answer": "Odenwald",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Aurès",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Apucènes",
+"tier": "t4",
+"aliases": [
+"Apuseni Mountains"
+]
+},
+{
+"answer": "Fichtelgebirge",
+"tier": "t4",
+"aliases": [
+"Fichtel Mountains"
+]
+},
+{
+"answer": "Plateau mexicain",
+"tier": "t4",
+"aliases": [
+"Mexican Plateau"
+]
+},
+{
+"answer": "Montagnes de Wicklow",
+"tier": "t4",
+"aliases": [
+"Wicklow Mountains"
+]
+},
+{
+"answer": "Monts Nouba",
+"tier": "t4",
+"aliases": [
+"Nuba Mountains"
+]
+},
+{
+"answer": "Mont Guilboa",
+"tier": "t4",
+"aliases": [
+"Mount Gilboa"
+]
+},
+{
+"answer": "Atlas tellien",
+"tier": "t4",
+"aliases": [
+"Tell Atlas"
+]
+},
+{
+"answer": "Monts Gissar",
+"tier": "t4",
+"aliases": [
+"Hisar Range"
+]
+},
+{
+"answer": "Fruška gora",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra Madre orientale",
+"tier": "t4",
+"aliases": [
+"Sierra Madre Oriental"
+]
+},
+{
+"answer": "Chaîne Saint-Élie",
+"tier": "t4",
+"aliases": [
+"Saint Elias Mountains"
+]
+},
+{
+"answer": "Cordillère néovolcanique",
+"tier": "t4",
+"aliases": [
+"Trans-Mexican Volcanic Belt"
+]
+},
+{
+"answer": "Mont Lovćen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Witwatersrand",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dorsale est-Pacifique",
+"tier": "t4",
+"aliases": [
+"East Pacific Rise"
+]
+},
+{
+"answer": "Sierra de Guadarrama",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cordillère de Talamanca",
+"tier": "t4",
+"aliases": [
+"Cordillera de Talamanca"
+]
+},
+{
+"answer": "Chaîne de Mourovdag",
+"tier": "t4",
+"aliases": [
+"Murovdagh"
+]
+},
+{
+"answer": "Chaîne des Cardamones",
+"tier": "t4",
+"aliases": [
+"Cardamom Mountains"
+]
+},
+{
+"answer": "Anti-Taurus",
+"tier": "t4",
+"aliases": [
+"Anti-Taurus Mountains"
+]
+},
+{
+"answer": "Jungar Alatau",
+"tier": "t4",
+"aliases": [
+"Dzungarian Alatau"
+]
+},
+{
+"answer": "Plateau de l'Ennedi",
+"tier": "t4",
+"aliases": [
+"Ennedi Plateau"
+]
+},
+{
+"answer": "Petite Fatra",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Hengduan",
+"tier": "t4",
+"aliases": [
+"Hengduan Mountains"
+]
+},
+{
+"answer": "Zlatibor",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chaîne Pir Panjal",
+"tier": "t4",
+"aliases": [
+"Pir Panjal"
+]
+},
+{
+"answer": "Chaîne aléoutienne",
+"tier": "t4",
+"aliases": [
+"Aleutian Range"
+]
+},
+{
+"answer": "Medvednica",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Făgăraș",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gasherbrum",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Cambriens",
+"tier": "t4",
+"aliases": [
+"Cambrian Mountains"
+]
+},
+{
+"answer": "Monts Qilian",
+"tier": "t4",
+"aliases": [
+"Qilian Mountains"
+]
+},
+{
+"answer": "Monts Turkestan",
+"tier": "t4",
+"aliases": [
+"Turkestan Range"
+]
+},
+{
+"answer": "Snowy Mountains",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Alpes françaises",
+"tier": "t4",
+"aliases": [
+"French Alps"
+]
+},
+{
+"answer": "Massif de l'Adamaoua",
+"tier": "t4",
+"aliases": [
+"Adamawa Plateau"
+]
+},
+{
+"answer": "Chaîne de Likhi",
+"tier": "t4",
+"aliases": [
+"Likhi Range"
+]
+},
+{
+"answer": "Bukit Barisan",
+"tier": "t4",
+"aliases": [
+"Barisan Mountains"
+]
+},
+{
+"answer": "Alpes d'Allgäu",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Piénines",
+"tier": "t4",
+"aliases": [
+"Pieniny"
+]
+},
+{
+"answer": "Monts de Lusace",
+"tier": "t4",
+"aliases": [
+"Lusatian Mountains"
+]
+},
+{
+"answer": "Chaîne Côtière",
+"tier": "t4",
+"aliases": [
+"Coast Mountains"
+]
+},
+{
+"answer": "Chaîne Brooks",
+"tier": "t4",
+"aliases": [
+"Brooks Range"
+]
+},
+{
+"answer": "Chaîne des Puys",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Mougodjar",
+"tier": "t4",
+"aliases": [
+"Mugalzhar"
+]
+},
+{
+"answer": "Hauran",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hautes Fagnes",
+"tier": "t4",
+"aliases": [
+"High Fens"
+]
+},
+{
+"answer": "Paradis de Bohême",
+"tier": "t4",
+"aliases": [
+"Bohemian Paradise"
+]
+},
+{
+"answer": "Petit Khingan",
+"tier": "t4",
+"aliases": [
+"Lesser Khingan"
+]
+},
+{
+"answer": "Bjelašnica",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts Djougdjour",
+"tier": "t4",
+"aliases": [
+"Dzhugdzhur"
+]
+},
+{
+"answer": "Monts Allegheny",
+"tier": "t4",
+"aliases": [
+"Allegheny Mountains"
+]
+},
+{
+"answer": "Tre Cime di Lavaredo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Monts de la Jizera",
+"tier": "t4",
+"aliases": [
+"Jizera Mountains"
+]
+},
+{
+"answer": "Chaîne Wasatch",
+"tier": "t4",
+"aliases": [
+"Wasatch Range"
+]
+},
+{
+"answer": "Alpes rhétiques",
+"tier": "t4",
+"aliases": [
+"Rhaetian Alps"
+]
+},
+{
+"answer": "Sierra Madre de Chiapas",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Montagnes Vertes",
+"tier": "t4",
+"aliases": [
+"Green Mountains"
+]
+},
+{
+"answer": "Forêt de Franconie",
+"tier": "t4",
+"aliases": [
+"Franconian Forest"
+]
+},
+{
+"answer": "Chaîne de l'Arakan",
+"tier": "t4",
+"aliases": [
+"Arakan Mountains"
+]
+},
+{
+"answer": "Westerwald",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Désert de Bayouda",
+"tier": "t4",
+"aliases": [
+"Bayuda Desert"
+]
+},
+{
+"answer": "Alataou kirghize",
+"tier": "t4",
+"aliases": [
+"Kyrgyz Alatau"
+]
+},
+{
+"answer": "Pics d'Europe",
+"tier": "t4",
+"aliases": [
+"Picos de Europa"
+]
+},
+{
+"answer": "Mont Cithéron",
+"tier": "t4",
+"aliases": [
+"Kithairon"
+]
+},
+{
+"answer": "Hymette",
+"tier": "t4",
+"aliases": [
+"Hymettus"
+]
+},
+{
+"answer": "Hardangervidda",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chaîne de l'Atacora",
+"tier": "t4",
+"aliases": [
+"Togo Mountains"
+]
+},
+{
+"answer": "Jigouli",
+"tier": "t4",
+"aliases": [
+"Zhiguli Mountains"
+]
+},
+{
+"answer": "Montagnes Olympiques",
+"tier": "t4",
+"aliases": [
+"Olympic Mountains"
+]
+},
+{
+"answer": "Plateau de l'Adrar",
+"tier": "t4",
+"aliases": [
+"Adrar Plateau"
+]
+},
+{
+"answer": "Monts Mandara",
+"tier": "t4",
+"aliases": [
+"Mandara Mountains"
+]
+},
+{
+"answer": "Monts Zeravchan",
+"tier": "t4",
+"aliases": [
+"Zarafshan Range"
+]
+},
+{
+"answer": "Monts Sainte-Croix",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Jura franconien",
+"tier": "t4",
+"aliases": [
+"Franconian Jura"
+]
+},
+{
+"answer": "Massif du Saint-Gothard",
+"tier": "t4",
+"aliases": [
+"Saint-Gotthard Massif"
+]
+},
+{
+"answer": "Monts Maya",
+"tier": "t4",
+"aliases": [
+"Maya Mountains"
+]
+},
+{
+"answer": "Zanguezour",
+"tier": "t4",
+"aliases": [
+"Zangezur Mountains"
+]
+},
+{
+"answer": "Obchtchi Syrt",
+"tier": "t4",
+"aliases": [
+"Obshchy Syrt"
+]
+},
+{
+"answer": "Carpates occidentales",
+"tier": "t4",
+"aliases": [
+"Western Carpathians"
+]
+},
+{
+"answer": "Monts Dângrêk",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Osogovo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra Madre del Sur",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sierra de Gredos",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chaînon Trans-Alaï",
+"tier": "t4",
+"aliases": [
+"Trans-Alay Range"
+]
+},
+{
+"answer": "Alataou de Kouznetsk",
+"tier": "t5",
+"aliases": [
+"Kuznetsk Alatau"
+]
+},
+{
+"answer": "Chaîne d'Abakan",
+"tier": "t5",
+"aliases": [
+"Abakan Range"
+]
+},
+{
+"answer": "Tur Abdin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Serra da Mantiqueira",
+"tier": "t5",
+"aliases": [
+"Mantiqueira Mountains"
+]
+},
+{
+"answer": "Mont Simien",
+"tier": "t5",
+"aliases": [
+"Semien Mountains"
+]
+},
+{
+"answer": "Barrancas del Cobre",
+"tier": "t5",
+"aliases": [
+"Copper Canyon"
+]
+},
+{
+"answer": "Forêt palatine",
+"tier": "t5",
+"aliases": [
+"Palatinate Forest"
+]
+},
+{
+"answer": "Monts Bucegi",
+"tier": "t5",
+"aliases": [
+"Bucegi Mountains"
+]
+},
+{
+"answer": "Monts Khamar-Daban",
+"tier": "t5",
+"aliases": [
+"Khamar-Daban"
+]
+},
+{
+"answer": "Galičica",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Monts Hida",
+"tier": "t5",
+"aliases": [
+"Hida Mountains"
+]
+},
+{
+"answer": "Monts MacDonnell",
+"tier": "t5",
+"aliases": [
+"MacDonnell Ranges"
+]
+},
+{
+"answer": "Massif de l'Aldan",
+"tier": "t5",
+"aliases": [
+"Highland of Aldan"
+]
+},
+{
+"answer": "Southern Uplands",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Plateau Shan",
+"tier": "t5",
+"aliases": [
+"Shan Hills"
+]
+},
+{
+"answer": "Serra dos Aimorés",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Monts Taebaek",
+"tier": "t5",
+"aliases": [
+"Taebaek Mountains"
+]
+},
+{
+"answer": "Cordillère Orientale",
+"tier": "t5",
+"aliases": [
+"Cordillera Oriental"
+]
+},
+{
+"answer": "Schneeberg",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Siebengebirge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Monts Helan",
+"tier": "t5",
+"aliases": [
+"Helan Mountains"
+]
+},
+{
+"answer": "Aspromonte",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Monts Akaishi",
+"tier": "t5",
+"aliases": [
+"Akaishi Mountains"
+]
+},
+{
+"answer": "Bogd Khan Uul",
+"tier": "t5",
+"aliases": [
+"Bogd Khan Mountain"
+]
+},
+{
+"answer": "Parnès",
+"tier": "t5",
+"aliases": [
+"Parnitha"
+]
+},
+{
+"answer": "Blue Mountains",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Massif du Brandberg",
+"tier": "t5",
+"aliases": [
+"Brandberg"
+]
+},
+{
+"answer": "Brecon Beacons",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dorsale de Lomonossov",
+"tier": "t5",
+"aliases": [
+"Lomonosov Ridge"
+]
+},
+{
+"answer": "Monts Hombori",
+"tier": "t5",
+"aliases": [
+"Mount Hombori"
+]
+}
+],
+"geo-detroit": [
+{
+"answer": "Détroit d'Ormuz",
+"tier": "t3",
+"aliases": [
+"Strait of Hormuz"
+]
+},
+{
+"answer": "Bosphore",
+"tier": "t3",
+"aliases": [
+"Bosporus Strait"
+]
+},
+{
+"answer": "Manche",
+"tier": "t3",
+"aliases": [
+"English Channel"
+]
+},
+{
+"answer": "Détroit de Gibraltar",
+"tier": "t3",
+"aliases": [
+"Strait of Gibraltar"
+]
+},
+{
+"answer": "Détroit de Béring",
+"tier": "t3",
+"aliases": [
+"Bering Strait"
+]
+},
+{
+"answer": "Détroit des Dardanelles",
+"tier": "t3",
+"aliases": [
+"Dardanelles"
+]
+},
+{
+"answer": "Détroit de Malacca",
+"tier": "t3",
+"aliases": [
+"Strait of Malacca"
+]
+},
+{
+"answer": "Détroit de Magellan",
+"tier": "t3",
+"aliases": [
+"Strait of Magellan"
+]
+},
+{
+"answer": "Bab-el-Mandeb",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Cattégat",
+"tier": "t3",
+"aliases": [
+"Kattegat"
+]
+},
+{
+"answer": "Canal du Mozambique",
+"tier": "t3",
+"aliases": [
+"Mozambique Channel"
+]
+},
+{
+"answer": "Skagerrak",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Détroit de Taïwan",
+"tier": "t3",
+"aliases": [
+"Taiwan Strait"
+]
+},
+{
+"answer": "Détroit de Kertch",
+"tier": "t3",
+"aliases": [
+"Strait of Kerch"
+]
+},
+{
+"answer": "Passage de Drake",
+"tier": "t3",
+"aliases": [
+"Drake Passage"
+]
+},
+{
+"answer": "Pas de Calais",
+"tier": "t3",
+"aliases": [
+"Strait of Dover"
+]
+},
+{
+"answer": "Détroit de la Sonde",
+"tier": "t3",
+"aliases": [
+"Sunda Strait"
+]
+},
+{
+"answer": "Canal d'Otrante",
+"tier": "t3",
+"aliases": [
+"Strait of Otranto"
+]
+},
+{
+"answer": "Détroit de Bass",
+"tier": "t3",
+"aliases": [
+"Bass Strait"
+]
+},
+{
+"answer": "Détroit de Torrès",
+"tier": "t3",
+"aliases": [
+"Torres Strait"
+]
+},
+{
+"answer": "Øresund",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Détroit de Danemark",
+"tier": "t3",
+"aliases": [
+"Denmark Strait"
+]
+},
+{
+"answer": "Détroit de Cook",
+"tier": "t4",
+"aliases": [
+"Cook Strait"
+]
+},
+{
+"answer": "Détroit de Messine",
+"tier": "t4",
+"aliases": [
+"Strait of Messina"
+]
+},
+{
+"answer": "Détroit de Macassar",
+"tier": "t4",
+"aliases": [
+"Makassar Strait"
+]
+},
+{
+"answer": "Détroit de Tsugaru",
+"tier": "t4",
+"aliases": [
+"Tsugaru Strait"
+]
+},
+{
+"answer": "Détroit de Tartarie",
+"tier": "t4",
+"aliases": [
+"Strait of Tartary"
+]
+},
+{
+"answer": "Détroit d'Hudson",
+"tier": "t4",
+"aliases": [
+"Hudson Strait"
+]
+},
+{
+"answer": "Détroit de Kara",
+"tier": "t4",
+"aliases": [
+"Kara Strait"
+]
+},
+{
+"answer": "Canal Saint-Georges",
+"tier": "t4",
+"aliases": [
+"St George's Channel"
+]
+},
+{
+"answer": "Détroit de Tiran",
+"tier": "t4",
+"aliases": [
+"Straits of Tiran"
+]
+},
+{
+"answer": "East River",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Golden Gate",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Détroit de Karimata",
+"tier": "t4",
+"aliases": [
+"Karimata Strait"
+]
+},
+{
+"answer": "Détroit de Singapour",
+"tier": "t4",
+"aliases": [
+"Singapore Strait"
+]
+},
+{
+"answer": "Canal de Sicile",
+"tier": "t4",
+"aliases": [
+"Strait of Sicily"
+]
+},
+{
+"answer": "Canal du Nord",
+"tier": "t4",
+"aliases": [
+"North Channel"
+]
+},
+{
+"answer": "Grand Belt",
+"tier": "t4",
+"aliases": [
+"Great Belt"
+]
+},
+{
+"answer": "Bouches de Bonifacio",
+"tier": "t4",
+"aliases": [
+"Strait of Bonifacio"
+]
+},
+{
+"answer": "Petit Belt",
+"tier": "t4",
+"aliases": [
+"Little Belt"
+]
+},
+{
+"answer": "Détroit de Johor",
+"tier": "t4",
+"aliases": [
+"Straits of Johor"
+]
+},
+{
+"answer": "Détroit de Lombok",
+"tier": "t4",
+"aliases": [
+"Lombok Strait"
+]
+},
+{
+"answer": "Golfe de Boothia",
+"tier": "t4",
+"aliases": [
+"Gulf of Boothia"
+]
+},
+{
+"answer": "Bassin de Foxe",
+"tier": "t4",
+"aliases": [
+"Foxe Basin"
+]
+},
+{
+"answer": "Détroit de Géorgie",
+"tier": "t4",
+"aliases": [
+"Strait of Georgia"
+]
+},
+{
+"answer": "Détroit de Matotchkine",
+"tier": "t4",
+"aliases": [
+"Matochkin Strait"
+]
+},
+{
+"answer": "Détroit de Kammon",
+"tier": "t4",
+"aliases": [
+"Kanmon Straits"
+]
+},
+{
+"answer": "Détroit de Kalmar",
+"tier": "t4",
+"aliases": [
+"Kalmar Strait"
+]
+},
+{
+"answer": "Détroit de Juan de Fuca",
+"tier": "t4",
+"aliases": [
+"Strait of Juan de Fuca"
+]
+},
+{
+"answer": "Détroit de Bali",
+"tier": "t4",
+"aliases": [
+"Bali Strait"
+]
+},
+{
+"answer": "Euripe",
+"tier": "t4",
+"aliases": [
+"Euripus Strait"
+]
+},
+{
+"answer": "Détroit de Dmitri-Laptev",
+"tier": "t4",
+"aliases": [
+"Dmitry Laptev Strait"
+]
+},
+{
+"answer": "Fehmarn Belt",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Détroit de Madura",
+"tier": "t4",
+"aliases": [
+"Madura Strait"
+]
+},
+{
+"answer": "Harlem River",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Détroit de Vilkitski",
+"tier": "t4",
+"aliases": [
+"Vilkitsky Strait"
+]
+},
+{
+"answer": "Menai",
+"tier": "t4",
+"aliases": [
+"Menai Strait"
+]
+},
+{
+"answer": "Détroit de McClure",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Détroit de Tsushima",
+"tier": "t4",
+"aliases": [
+"Tsushima Strait"
+]
+},
+{
+"answer": "Détroit de Foveaux",
+"tier": "t4",
+"aliases": [
+"Foveaux Strait"
+]
+},
+{
+"answer": "Solent",
+"tier": "t4",
+"aliases": [
+"The Solent"
+]
+},
+{
+"answer": "Détroit de Lancaster",
+"tier": "t5",
+"aliases": [
+"Lancaster Sound"
+]
+},
+{
+"answer": "Détroit de Long",
+"tier": "t5",
+"aliases": [
+"Long Strait"
+]
+},
+{
+"answer": "Détroit des Malouines",
+"tier": "t5",
+"aliases": [
+"Falkland Sound"
+]
+},
+{
+"answer": "Détroit de Belle Isle",
+"tier": "t5",
+"aliases": [
+"Strait of Belle Isle"
+]
+},
+{
+"answer": "Détroit de Cabot",
+"tier": "t5",
+"aliases": [
+"Cabot Strait"
+]
+},
+{
+"answer": "Détroit de Mackinac",
+"tier": "t5",
+"aliases": [
+"Straits of Mackinac"
+]
+},
+{
+"answer": "Détroit de Sannikov",
+"tier": "t5",
+"aliases": [
+"Sannikov Strait"
+]
+},
+{
+"answer": "Détroit de Naruto",
+"tier": "t5",
+"aliases": [
+"Naruto Strait"
+]
+},
+{
+"answer": "Canal de Malte",
+"tier": "t5",
+"aliases": [
+"Malta Channel"
+]
+},
+{
+"answer": "Détroit de Nevelskoï",
+"tier": "t5",
+"aliases": [
+"Nevelskoy Strait"
+]
+},
+{
+"answer": "Détroit de Iougor",
+"tier": "t5",
+"aliases": [
+"Yugorsky Strait"
+]
+},
+{
+"answer": "Bosphore oriental",
+"tier": "t5",
+"aliases": [
+"Eastern Bosphorus"
+]
+},
+{
+"answer": "Détroit de Bransfield",
+"tier": "t5",
+"aliases": [
+"Bransfield Strait"
+]
+},
+{
+"answer": "Détroit de Bungo",
+"tier": "t5",
+"aliases": [
+"Bungo Strait"
+]
+},
+{
+"answer": "Saltstraumen",
+"tier": "t5",
+"aliases": [
+"milo es el mejor"
+]
+},
+{
+"answer": "Chenal Parry",
+"tier": "t5",
+"aliases": [
+"Parry Channel"
+]
+},
+{
+"answer": "Strelasund",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Détroit de Sumba",
+"tier": "t5",
+"aliases": [
+"Sumba Strait"
+]
+},
+{
+"answer": "Peenestrom",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Détroit d'Alas",
+"tier": "t5",
+"aliases": [
+"Alas Strait"
+]
+},
+{
+"answer": "Détroit de Gerlache",
+"tier": "t5",
+"aliases": [
+"Gerlache Strait"
+]
+},
+{
+"answer": "Détroit de Corfou",
+"tier": "t5",
+"aliases": [
+"Straits of Corfu"
+]
+},
+{
+"answer": "Détroit d'Hécate",
+"tier": "t5",
+"aliases": [
+"Hecate Strait"
+]
+},
+{
+"answer": "Détroit de Vitiaz",
+"tier": "t5",
+"aliases": [
+"Vitiaz Strait"
+]
+},
+{
+"answer": "Détroit de Mindoro",
+"tier": "t5",
+"aliases": [
+"Mindoro Strait"
+]
+},
+{
+"answer": "Détroit de Bangka",
+"tier": "t5",
+"aliases": [
+"Bangka Strait"
+]
+},
+{
+"answer": "Détroit de Baltiisk",
+"tier": "t5",
+"aliases": [
+"Strait of Baltiysk"
+]
+},
+{
+"answer": "Détroit de Canso",
+"tier": "t5",
+"aliases": [
+"Strait of Canso"
+]
+},
+{
+"answer": "Détroit d'Akashi",
+"tier": "t5",
+"aliases": [
+"Akashi Strait"
+]
+},
+{
+"answer": "Entrée Dixon",
+"tier": "t5",
+"aliases": [
+"Dixon Entrance"
+]
+},
+{
+"answer": "Détroit d'Apolima",
+"tier": "t5",
+"aliases": [
+"Apolima Strait"
+]
+},
+{
+"answer": "Premier détroit des Kouriles",
+"tier": "t5",
+"aliases": [
+"Kuril Strait"
+]
+},
+{
+"answer": "Détroit de Vries",
+"tier": "t5",
+"aliases": [
+"Vries Strait"
+]
+},
+{
+"answer": "Détroit de Gaspar",
+"tier": "t5",
+"aliases": [
+"Gelasa Strait"
+]
+}
+],
+"geo-archipel": [
+{
+"answer": "Bahreïn",
+"tier": "t3",
+"aliases": [
+"Bahrain"
+]
+},
+{
+"answer": "Caraïbes",
+"tier": "t3",
+"aliases": [
+"Caribbean"
+]
+},
+{
+"answer": "Îles Baléares",
+"tier": "t3",
+"aliases": [
+"Balearic Islands"
+]
+},
+{
+"answer": "Îles Pitcairn",
+"tier": "t3",
+"aliases": [
+"Pitcairn Islands"
+]
+},
+{
+"answer": "Svalbard",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Polynésie",
+"tier": "t3",
+"aliases": [
+"Polynesia"
+]
+},
+{
+"answer": "Îles Galápagos",
+"tier": "t3",
+"aliases": [
+"Galapagos Islands"
+]
+},
+{
+"answer": "Îles Britanniques",
+"tier": "t3",
+"aliases": [
+"British Isles"
+]
+},
+{
+"answer": "Îles Kouriles",
+"tier": "t3",
+"aliases": [
+"Kuril Islands"
+]
+},
+{
+"answer": "Petites îles de la Sonde",
+"tier": "t3",
+"aliases": [
+"Lesser Sunda Islands"
+]
+},
+{
+"answer": "Îles Anglo-Normandes",
+"tier": "t3",
+"aliases": [
+"Channel Islands"
+]
+},
+{
+"answer": "Petites Antilles",
+"tier": "t3",
+"aliases": [
+"Lesser Antilles"
+]
+},
+{
+"answer": "Shetland",
+"tier": "t3",
+"aliases": [
+"Shetland Islands"
+]
+},
+{
+"answer": "Orcades",
+"tier": "t3",
+"aliases": [
+"Orkney Islands"
+]
+},
+{
+"answer": "Antilles",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Heligoland",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Insulinde",
+"tier": "t3",
+"aliases": [
+"Malay Archipelago"
+]
+},
+{
+"answer": "Rügen",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Îles Mariannes",
+"tier": "t3",
+"aliases": [
+"Mariana Islands"
+]
+},
+{
+"answer": "Cyclades",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Îles Marquises",
+"tier": "t3",
+"aliases": [
+"Marquesas Islands"
+]
+},
+{
+"answer": "Archipel d'Hawaï",
+"tier": "t3",
+"aliases": [
+"Hawaiian Islands"
+]
+},
+{
+"answer": "Terre François-Joseph",
+"tier": "t3",
+"aliases": [
+"Franz Josef Land"
+]
+},
+{
+"answer": "Hébrides",
+"tier": "t3",
+"aliases": [
+"Hebrides"
+]
+},
+{
+"answer": "Îles Andaman",
+"tier": "t3",
+"aliases": [
+"Andaman Islands"
+]
+},
+{
+"answer": "Îles Lofoten",
+"tier": "t3",
+"aliases": [
+"Lofoten"
+]
+},
+{
+"answer": "Îles Scilly",
+"tier": "t3",
+"aliases": [
+"Isles of Scilly"
+]
+},
+{
+"answer": "Îles Vierges",
+"tier": "t3",
+"aliases": [
+"Virgin Islands"
+]
+},
+{
+"answer": "Îles Kerguelen",
+"tier": "t3",
+"aliases": [
+"Kerguelen Islands"
+]
+},
+{
+"answer": "Archipel Arctique",
+"tier": "t3",
+"aliases": [
+"Canadian Arctic Archipelago"
+]
+},
+{
+"answer": "Archipel de la Société",
+"tier": "t3",
+"aliases": [
+"Society Islands"
+]
+},
+{
+"answer": "Îles Éoliennes",
+"tier": "t3",
+"aliases": [
+"Aeolian Islands"
+]
+},
+{
+"answer": "Îles Tuamotu",
+"tier": "t3",
+"aliases": [
+"Tuamotus"
+]
+},
+{
+"answer": "Hébrides extérieures",
+"tier": "t4",
+"aliases": [
+"Outer Hebrides"
+]
+},
+{
+"answer": "Fernando de Noronha",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Terre du Nord",
+"tier": "t4",
+"aliases": [
+"Severnaya Zemlya"
+]
+},
+{
+"answer": "Archipel Juan Fernández",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Gilbert",
+"tier": "t4",
+"aliases": [
+"Gilbert Islands"
+]
+},
+{
+"answer": "Archipel des Chagos",
+"tier": "t4",
+"aliases": [
+"Chagos Archipelago"
+]
+},
+{
+"answer": "Îles Carolines",
+"tier": "t4",
+"aliases": [
+"Caroline Islands"
+]
+},
+{
+"answer": "Îles Tremiti",
+"tier": "t4",
+"aliases": [
+"Isole Tremiti"
+]
+},
+{
+"answer": "Îles Vestmann",
+"tier": "t4",
+"aliases": [
+"Vestmannaeyjar"
+]
+},
+{
+"answer": "Mascareignes",
+"tier": "t4",
+"aliases": [
+"Mascarene Islands"
+]
+},
+{
+"answer": "Îles Senkaku",
+"tier": "t4",
+"aliases": [
+"Senkaku Islands"
+]
+},
+{
+"answer": "Archipel Crozet",
+"tier": "t4",
+"aliases": [
+"Crozet Islands"
+]
+},
+{
+"answer": "Îles de la Ligne",
+"tier": "t4",
+"aliases": [
+"Line Islands"
+]
+},
+{
+"answer": "Archipel japonais",
+"tier": "t4",
+"aliases": [
+"Japanese archipelago"
+]
+},
+{
+"answer": "Jinmen",
+"tier": "t4",
+"aliases": [
+"Kinmen County"
+]
+},
+{
+"answer": "Hébrides intérieures",
+"tier": "t4",
+"aliases": [
+"Inner Hebrides"
+]
+},
+{
+"answer": "Îles Solovki",
+"tier": "t4",
+"aliases": [
+"Solovetsky Islands"
+]
+},
+{
+"answer": "Langkawi",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Shetland du Sud",
+"tier": "t4",
+"aliases": [
+"South Shetland Islands"
+]
+},
+{
+"answer": "Îles Australes",
+"tier": "t4",
+"aliases": [
+"Austral Islands"
+]
+},
+{
+"answer": "Îles Samoa",
+"tier": "t4",
+"aliases": [
+"Samoan Islands"
+]
+},
+{
+"answer": "Îles de la Frise",
+"tier": "t4",
+"aliases": [
+"Frisian Islands"
+]
+},
+{
+"answer": "Windward Islands",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Phœnix",
+"tier": "t4",
+"aliases": [
+"Phoenix Islands"
+]
+},
+{
+"answer": "Saint-Kilda",
+"tier": "t4",
+"aliases": [
+"St Kilda"
+]
+},
+{
+"answer": "Îles Gambier",
+"tier": "t4",
+"aliases": [
+"Gambier Islands"
+]
+},
+{
+"answer": "Rochers Liancourt",
+"tier": "t4",
+"aliases": [
+"Liancourt Rocks"
+]
+},
+{
+"answer": "Îles du Prince-Édouard",
+"tier": "t4",
+"aliases": [
+"Prince Edward Islands"
+]
+},
+{
+"answer": "Îles d'Aran",
+"tier": "t4",
+"aliases": [
+"Aran Islands"
+]
+},
+{
+"answer": "Îles Zaffarines",
+"tier": "t4",
+"aliases": [
+"Chafarinas Islands"
+]
+},
+{
+"answer": "Archipel Alexandre",
+"tier": "t4",
+"aliases": [
+"Alexander Archipelago"
+]
+},
+{
+"answer": "Îles Glorieuses",
+"tier": "t4",
+"aliases": [
+"Glorioso Islands"
+]
+},
+{
+"answer": "Îles des Antipodes",
+"tier": "t4",
+"aliases": [
+"Antipodes Island Group"
+]
+},
+{
+"answer": "Palm Islands",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Matsu",
+"tier": "t4",
+"aliases": [
+"Matsu Islands"
+]
+},
+{
+"answer": "Archipel de Sulu",
+"tier": "t4",
+"aliases": [
+"Sulu Archipelago"
+]
+},
+{
+"answer": "Îles Pescadores",
+"tier": "t4",
+"aliases": [
+"Penghu Islands"
+]
+},
+{
+"answer": "Haïda Gwaïi",
+"tier": "t4",
+"aliases": [
+"Haida Gwaii"
+]
+},
+{
+"answer": "Grenadines",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Archipel des Comores",
+"tier": "t4",
+"aliases": [
+"Comoros Islands"
+]
+},
+{
+"answer": "Keys",
+"tier": "t4",
+"aliases": [
+"Florida Keys"
+]
+},
+{
+"answer": "Îles Selvagens",
+"tier": "t4",
+"aliases": [
+"Savage Islands"
+]
+},
+{
+"answer": "Andros",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Archipel de Stockholm",
+"tier": "t4",
+"aliases": [
+"Stockholm archipelago"
+]
+},
+{
+"answer": "Archipel de Moonsund",
+"tier": "t4",
+"aliases": [
+"West Estonian archipelago"
+]
+},
+{
+"answer": "Îles Phi Phi",
+"tier": "t4",
+"aliases": [
+"Phi Phi Islands"
+]
+},
+{
+"answer": "Kerkennah",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vesterålen",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Raja Ampat",
+"tier": "t4",
+"aliases": [
+"Raja Ampat Islands"
+]
+},
+{
+"answer": "Îles Bounty",
+"tier": "t4",
+"aliases": [
+"Bounty Islands"
+]
+},
+{
+"answer": "Archipel des Dahlak",
+"tier": "t4",
+"aliases": [
+"Dahlak Archipelago"
+]
+},
+{
+"answer": "Archipel de Vega",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Loyauté",
+"tier": "t4",
+"aliases": [
+"Loyalty Islands"
+]
+},
+{
+"answer": "Îles Abacos",
+"tier": "t4",
+"aliases": [
+"Abaco Islands"
+]
+},
+{
+"answer": "Archipel des Mille-Îles",
+"tier": "t4",
+"aliases": [
+"Thousand Islands"
+]
+},
+{
+"answer": "Palm Jumeirah",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles de la Madeleine",
+"tier": "t4",
+"aliases": [
+"Magdalen Islands"
+]
+},
+{
+"answer": "Îles Lucayes",
+"tier": "t4",
+"aliases": [
+"Lucayan Archipelago"
+]
+},
+{
+"answer": "Îles De Long",
+"tier": "t4",
+"aliases": [
+"De Long Islands"
+]
+},
+{
+"answer": "Îles Truk",
+"tier": "t4",
+"aliases": [
+"Chuuk Lagoon"
+]
+},
+{
+"answer": "Föglö",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Campbell",
+"tier": "t4",
+"aliases": [
+"Campbell Island group"
+]
+},
+{
+"answer": "Îles d'Hyères",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Snares",
+"tier": "t4",
+"aliases": [
+"Snares Islands/Tini Heke"
+]
+},
+{
+"answer": "Îles Sous-le-Vent",
+"tier": "t4",
+"aliases": [
+"Leeward Islands"
+]
+},
+{
+"answer": "Banc de Bajo Nuevo",
+"tier": "t4",
+"aliases": [
+"Bajo Nuevo Bank"
+]
+},
+{
+"answer": "Îles Chelbacheb",
+"tier": "t4",
+"aliases": [
+"Rock Islands"
+]
+},
+{
+"answer": "Îles des Saintes",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Similan",
+"tier": "t4",
+"aliases": [
+"Similan Islands"
+]
+},
+{
+"answer": "Palagruža",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Îles Amirante",
+"tier": "t4",
+"aliases": [
+"Amirante Islands"
+]
+},
+{
+"answer": "Foúrni",
+"tier": "t4",
+"aliases": [
+"Fournoi islands"
+]
+},
+{
+"answer": "Archipel de Lau",
+"tier": "t4",
+"aliases": [
+"Lau Islands"
+]
+},
+{
+"answer": "Nusantara",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Îles Berry",
+"tier": "t5",
+"aliases": [
+"Berry Islands"
+]
+},
+{
+"answer": "Îles Sangihe",
+"tier": "t5",
+"aliases": [
+"Sangihe Islands"
+]
+},
+{
+"answer": "Îles de Lérins",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Îles Anambas",
+"tier": "t5",
+"aliases": [
+"Anambas Islands"
+]
+},
+{
+"answer": "Îles Talaud",
+"tier": "t5",
+"aliases": [
+"Talaud Islands"
+]
+},
+{
+"answer": "Archipel des Perles",
+"tier": "t5",
+"aliases": [
+"Pearl Islands"
+]
+},
+{
+"answer": "Îles Medveji",
+"tier": "t5",
+"aliases": [
+"Medvezhy Islands"
+]
+},
+{
+"answer": "Îles Exumas",
+"tier": "t5",
+"aliases": [
+"Exuma"
+]
+},
+{
+"answer": "Îles Pratas",
+"tier": "t5",
+"aliases": [
+"Pratas Islands"
+]
+},
+{
+"answer": "Îles Chesterfield",
+"tier": "t5",
+"aliases": [
+"Chesterfield Islands"
+]
+},
+{
+"answer": "Îles Chausey",
+"tier": "t5",
+"aliases": [
+"Chausey"
+]
+},
+{
+"answer": "Îles Gotō",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Îles Marías",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Îles Chincha",
+"tier": "t5",
+"aliases": [
+"Chincha Islands"
+]
+},
+{
+"answer": "Archipel Palmer",
+"tier": "t5",
+"aliases": [
+"Palmer Archipelago"
+]
+},
+{
+"answer": "Îles Alhucemas",
+"tier": "t5",
+"aliases": [
+"Alhucemas Islands"
+]
+},
+{
+"answer": "Îles Élaphites",
+"tier": "t5",
+"aliases": [
+"Elaphiti Islands"
+]
+},
+{
+"answer": "Îles Farallon",
+"tier": "t5",
+"aliases": [
+"Farallon Islands"
+]
+},
+{
+"answer": "Palm Jebel Ali",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Archipel des Chonos",
+"tier": "t5",
+"aliases": [
+"Chonos Archipelago"
+]
+},
+{
+"answer": "Îles du Désappointement",
+"tier": "t5",
+"aliases": [
+"Disappointment Islands"
+]
+},
+{
+"answer": "Îles Riau",
+"tier": "t5",
+"aliases": [
+"Riau Islands"
+]
+},
+{
+"answer": "Archipel de Socotra",
+"tier": "t5",
+"aliases": [
+"Socotra Archipelago"
+]
+},
+{
+"answer": "Îles Natuna",
+"tier": "t5",
+"aliases": [
+"Natuna Islands"
+]
+},
+{
+"answer": "Archipel de San Blas",
+"tier": "t5",
+"aliases": [
+"San Blas Islands"
+]
+},
+{
+"answer": "Îles des Trois Rois",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "La Galite",
+"tier": "t5",
+"aliases": [
+"Galite Islands"
+]
+},
+{
+"answer": "Îles Izvesti TSIK",
+"tier": "t5",
+"aliases": [
+"Izvestiy TSIK Islands"
+]
+},
+{
+"answer": "Îles Batu",
+"tier": "t5",
+"aliases": [
+"Batu Islands"
+]
+},
+{
+"answer": "Si Phan Don",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Skerries extérieures",
+"tier": "t5",
+"aliases": [
+"Out Skerries"
+]
+},
+{
+"answer": "Archipel de Lamu",
+"tier": "t5",
+"aliases": [
+"Lamu Archipelago"
+]
+},
+{
+"answer": "Îles Ballestas",
+"tier": "t5",
+"aliases": [
+"Ballestas Islands"
+]
+}
+],
+"geo-golfe": [
+{
+"answer": "Mer d'Azov",
+"tier": "t3",
+"aliases": [
+"Sea of Azov"
+]
+},
+{
+"answer": "Golfe du Bengale",
+"tier": "t3",
+"aliases": [
+"Bay of Bengal"
+]
+},
+{
+"answer": "Golfe de Gascogne",
+"tier": "t3",
+"aliases": [
+"Bay of Biscay"
+]
+},
+{
+"answer": "Golfe de Botnie",
+"tier": "t3",
+"aliases": [
+"Gulf of Bothnia"
+]
+},
+{
+"answer": "Baie d'Along",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Baie de Fundy",
+"tier": "t4",
+"aliases": [
+"Bay of Fundy"
+]
+},
+{
+"answer": "Grande baie australienne",
+"tier": "t4",
+"aliases": [
+"Great Australian Bight"
+]
+},
+{
+"answer": "Baie de San Francisco",
+"tier": "t4",
+"aliases": [
+"San Francisco Bay"
+]
+},
+{
+"answer": "Baie de Guantánamo",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baie de Chesapeake",
+"tier": "t4",
+"aliases": [
+"Chesapeake Bay"
+]
+},
+{
+"answer": "Baie de Tokyo",
+"tier": "t4",
+"aliases": [
+"Tokyo Bay"
+]
+},
+{
+"answer": "Golfe de Corée",
+"tier": "t4",
+"aliases": [
+"Korea Bay"
+]
+},
+{
+"answer": "Lagune de Venise",
+"tier": "t4",
+"aliases": [
+"Venetian Lagoon"
+]
+},
+{
+"answer": "Syvach",
+"tier": "t4",
+"aliases": [
+"Syvash Bay"
+]
+},
+{
+"answer": "Baie James",
+"tier": "t4",
+"aliases": [
+"James Bay"
+]
+},
+{
+"answer": "Baie de Guanabara",
+"tier": "t4",
+"aliases": [
+"Guanabara Bay"
+]
+},
+{
+"answer": "Kara-Bogaz-Gol",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baie des Cochons",
+"tier": "t4",
+"aliases": [
+"Bay of Pigs"
+]
+},
+{
+"answer": "Baie Shark",
+"tier": "t4",
+"aliases": [
+"Shark Bay"
+]
+},
+{
+"answer": "Baie de Kvarner",
+"tier": "t4",
+"aliases": [
+"Kvarner Gulf"
+]
+},
+{
+"answer": "Lagune de Courlande",
+"tier": "t4",
+"aliases": [
+"Curonian Lagoon"
+]
+},
+{
+"answer": "Golfe de Panama",
+"tier": "t4",
+"aliases": [
+"Gulf of Panama"
+]
+},
+{
+"answer": "Botany Bay",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lagune de la Vistule",
+"tier": "t4",
+"aliases": [
+"Vistula Lagoon"
+]
+},
+{
+"answer": "Golfe du Maine",
+"tier": "t4",
+"aliases": [
+"Gulf of Maine"
+]
+},
+{
+"answer": "Port Jackson",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mer de Botnie",
+"tier": "t4",
+"aliases": [
+"Bothnian Sea"
+]
+},
+{
+"answer": "Scapa Flow",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Marina Bay",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Golfe de Kandalakcha",
+"tier": "t4",
+"aliases": [
+"Kandalaksha Gulf"
+]
+},
+{
+"answer": "Détroit Scoresby",
+"tier": "t4",
+"aliases": [
+"Scoresby Sound"
+]
+},
+{
+"answer": "Solway Firth",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baie de Galway",
+"tier": "t4",
+"aliases": [
+"Galway Bay"
+]
+},
+{
+"answer": "Baie Allemande",
+"tier": "t4",
+"aliases": [
+"German Bight"
+]
+},
+{
+"answer": "Baie d'Onega",
+"tier": "t4",
+"aliases": [
+"Onega Bay"
+]
+},
+{
+"answer": "The Wash",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baie de Kola",
+"tier": "t4",
+"aliases": [
+"Kola Bay"
+]
+},
+{
+"answer": "Golfe de Pierre-le-Grand",
+"tier": "t4",
+"aliases": [
+"Peter the Great Gulf"
+]
+},
+{
+"answer": "Baie de Liaodong",
+"tier": "t4",
+"aliases": [
+"Liaodong Bay"
+]
+},
+{
+"answer": "Hardangerfjord",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Baie du Massachusetts",
+"tier": "t4",
+"aliases": [
+"Massachusetts Bay"
+]
+},
+{
+"answer": "Port de New York",
+"tier": "t4",
+"aliases": [
+"New York Harbor"
+]
+},
+{
+"answer": "Baie de Poméranie",
+"tier": "t4",
+"aliases": [
+"Pomeranian Bight"
+]
+},
+{
+"answer": "Baie de Bristol",
+"tier": "t4",
+"aliases": [
+"Bristol Bay"
+]
+},
+{
+"answer": "Baie de Tampa",
+"tier": "t4",
+"aliases": [
+"Tampa Bay"
+]
+},
+{
+"answer": "Baie d'Avatcha",
+"tier": "t4",
+"aliases": [
+"Avacha Bay"
+]
+},
+{
+"answer": "Baie de Tallinn",
+"tier": "t4",
+"aliases": [
+"Tallinn Bay"
+]
+},
+{
+"answer": "Baie de Sagami",
+"tier": "t4",
+"aliases": [
+"Sagami Bay"
+]
+},
+{
+"answer": "Baie de Narva",
+"tier": "t5",
+"aliases": [
+"Narva Bay"
+]
+},
+{
+"answer": "Baie de la Table",
+"tier": "t5",
+"aliases": [
+"Table Bay"
+]
+},
+{
+"answer": "Dollard",
+"tier": "t5",
+"aliases": [
+"Dollart"
+]
+},
+{
+"answer": "Golfe Argolique",
+"tier": "t5",
+"aliases": [
+"Argolic Gulf"
+]
+},
+{
+"answer": "Baie Georgienne",
+"tier": "t5",
+"aliases": [
+"Georgian Bay"
+]
+},
+{
+"answer": "Baie de la Neva",
+"tier": "t5",
+"aliases": [
+"Neva Bay"
+]
+},
+{
+"answer": "Baie de Dublin",
+"tier": "t5",
+"aliases": [
+"Dublin Bay"
+]
+},
+{
+"answer": "Baie de Jade",
+"tier": "t5",
+"aliases": [
+"Jade Bight"
+]
+},
+{
+"answer": "Baie d'Algésiras",
+"tier": "t5",
+"aliases": [
+"Bay of Gibraltar"
+]
+},
+{
+"answer": "Baie de Corée orientale",
+"tier": "t5",
+"aliases": [
+"East Korea Bay"
+]
+},
+{
+"answer": "Baie de l'Amour",
+"tier": "t5",
+"aliases": [
+"Amur Bay"
+]
+},
+{
+"answer": "Baie de Cardigan",
+"tier": "t5",
+"aliases": [
+"Cardigan Bay"
+]
+},
+{
+"answer": "Upper New York Bay",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Baie d'Ungava",
+"tier": "t5",
+"aliases": [
+"Ungava Bay"
+]
+},
+{
+"answer": "Baie de Tous les Saints",
+"tier": "t5",
+"aliases": [
+"Bay of All Saints"
+]
+},
+{
+"answer": "Baie de Valona",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Khor Dubaï",
+"tier": "t5",
+"aliases": [
+"Dubai Creek"
+]
+},
+{
+"answer": "Golfe de Porto",
+"tier": "t5",
+"aliases": [
+"Porto"
+]
+},
+{
+"answer": "Baie Baïdaratskaïa",
+"tier": "t5",
+"aliases": [
+"Baydaratskaya Bay"
+]
+},
+{
+"answer": "Golfe de Karkinit",
+"tier": "t5",
+"aliases": [
+"Karkinit Bay"
+]
+},
+{
+"answer": "Lac Donouzlav",
+"tier": "t5",
+"aliases": [
+"Donuzlav"
+]
+},
+{
+"answer": "Baie de l'Abondance",
+"tier": "t5",
+"aliases": [
+"Bay of Plenty"
+]
+},
+{
+"answer": "Escaut oriental",
+"tier": "t5",
+"aliases": [
+"Oosterschelde"
+]
+},
+{
+"answer": "Golfe d'Izmir",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Baie de Vyborg",
+"tier": "t5",
+"aliases": [
+"Vyborg Bay"
+]
+},
+{
+"answer": "Golfe de Laconie",
+"tier": "t5",
+"aliases": [
+"Laconian Gulf"
+]
+},
+{
+"answer": "Loch Linnhe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Baie de Tchaoun",
+"tier": "t5",
+"aliases": [
+"Chaunskaya Bay"
+]
+},
+{
+"answer": "Baie False",
+"tier": "t5",
+"aliases": [
+"False Bay"
+]
+},
+{
+"answer": "Mer d'Ariake",
+"tier": "t5",
+"aliases": [
+"Ariake Sea"
+]
+},
+{
+"answer": "Golfe Maliaque",
+"tier": "t5",
+"aliases": [
+"Malian Gulf"
+]
+},
+{
+"answer": "Golfe de Penjina",
+"tier": "t5",
+"aliases": [
+"Penzhina Bay"
+]
+},
+{
+"answer": "Baie de Frobisher",
+"tier": "t5",
+"aliases": [
+"Frobisher Bay"
+]
+},
+{
+"answer": "Golfe Strymonique",
+"tier": "t5",
+"aliases": [
+"Strymonian gulf"
+]
+},
+{
+"answer": "Baie de Mobile",
+"tier": "t5",
+"aliases": [
+"Mobile Bay"
+]
+},
+{
+"answer": "Baie de Brunei",
+"tier": "t5",
+"aliases": [
+"Brunei Bay"
+]
+},
+{
+"answer": "Baie de Prydz",
+"tier": "t5",
+"aliases": [
+"Prydz Bay"
+]
+},
+{
+"answer": "Baie de l'Oussouri",
+"tier": "t5",
+"aliases": [
+"Ussuri Bay"
+]
+},
+{
+"answer": "Baie de la Tchiocha",
+"tier": "t5",
+"aliases": [
+"Chosha Bay"
+]
+},
+{
+"answer": "Baie de Suruga",
+"tier": "t5",
+"aliases": [
+"Suruga Bay"
+]
+},
+{
+"answer": "Húnaflói",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Golfe de Mirabello",
+"tier": "t5",
+"aliases": [
+"Mirabello Bay"
+]
+},
+{
+"answer": "Baie de Jiaozhou",
+"tier": "t5",
+"aliases": [
+"Jiaozhou Bay"
+]
+},
+{
+"answer": "Baie d'Aniva",
+"tier": "t5",
+"aliases": [
+"Aniva Bay"
+]
+},
+{
+"answer": "Baie Lituya",
+"tier": "t5",
+"aliases": [
+"Lituya Bay"
+]
+},
+{
+"answer": "Baie d'Ise",
+"tier": "t5",
+"aliases": [
+"Ise Bay"
+]
+},
+{
+"answer": "Baie de Bantry",
+"tier": "t5",
+"aliases": [
+"Bantry Bay"
+]
+},
+{
+"answer": "Belfast Lough",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Golfe Karaguinski",
+"tier": "t5",
+"aliases": [
+"Karaginsky Gulf"
+]
+},
+{
+"answer": "Baie de Louga",
+"tier": "t5",
+"aliases": [
+"Luga Bay"
+]
+},
+{
+"answer": "Golfe borysthénique",
+"tier": "t5",
+"aliases": [
+"Dnieper-Bug Estuary"
+]
+},
+{
+"answer": "Baie d'Amatique",
+"tier": "t5",
+"aliases": [
+"Amatique Bay"
+]
+},
+{
+"answer": "Baie de Vahsel",
+"tier": "t5",
+"aliases": [
+"Vahsel Bay"
+]
+},
+{
+"answer": "Baie d'Antongil",
+"tier": "t5",
+"aliases": [
+"Antongil Bay"
+]
+},
+{
+"answer": "Baie de Chetumal",
+"tier": "t5",
+"aliases": [
+"Chetumal Bay"
+]
+},
+{
+"answer": "Baie de Donegal",
+"tier": "t5",
+"aliases": [
+"Donegal Bay"
+]
+},
+{
+"answer": "Parc national d'Ao Phang Nga",
+"tier": "t5",
+"aliases": [
+"Ao Phang Nga National Park"
+]
+},
+{
+"answer": "Baie Kolioutchinskaïa",
+"tier": "t5",
+"aliases": [
+"Kolyuchin Bay"
+]
+},
+{
+"answer": "Golfe de Iana",
+"tier": "t5",
+"aliases": [
+"Yana Bay"
+]
+},
+{
+"answer": "Baie d'Arabat",
+"tier": "t5",
+"aliases": [
+"Bay of Arabat"
+]
+},
+{
+"answer": "Baie de Koporie",
+"tier": "t5",
+"aliases": [
+"Koporye Bay"
+]
+},
+{
+"answer": "Golfe de Van Diemen",
+"tier": "t5",
+"aliases": [
+"Van Diemen Gulf"
+]
+}
+],
+"geo-desert": [
+{
+"answer": "Sahara",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Sinaï",
+"tier": "t3",
+"aliases": [
+"Sinai Peninsula"
+]
+},
+{
+"answer": "Désert de Gobi",
+"tier": "t3",
+"aliases": [
+"Gobi Desert"
+]
+},
+{
+"answer": "Désert du Kalahari",
+"tier": "t3",
+"aliases": [
+"Kalahari Desert"
+]
+},
+{
+"answer": "Désert d'Atacama",
+"tier": "t3",
+"aliases": [
+"Atacama Desert"
+]
+},
+{
+"answer": "Néguev",
+"tier": "t3",
+"aliases": [
+"Negev"
+]
+},
+{
+"answer": "Désert du Taklamakan",
+"tier": "t3",
+"aliases": [
+"Taklamakan"
+]
+},
+{
+"answer": "Désert du Karakoum",
+"tier": "t3",
+"aliases": [
+"Karakum Desert"
+]
+},
+{
+"answer": "Désert du Namib",
+"tier": "t3",
+"aliases": [
+"Namib"
+]
+},
+{
+"answer": "Désert du Thar",
+"tier": "t3",
+"aliases": [
+"Thar Desert"
+]
+},
+{
+"answer": "Vallée de la Mort",
+"tier": "t3",
+"aliases": [
+"Death Valley"
+]
+},
+{
+"answer": "Grand désert de Victoria",
+"tier": "t3",
+"aliases": [
+"Great Victoria Desert"
+]
+},
+{
+"answer": "Désert d'Arabie",
+"tier": "t3",
+"aliases": [
+"Arabian Desert"
+]
+},
+{
+"answer": "Désert de Syrie",
+"tier": "t4",
+"aliases": [
+"Syrian Desert"
+]
+},
+{
+"answer": "Désert du Kyzylkoum",
+"tier": "t4",
+"aliases": [
+"Kyzyl Kum"
+]
+},
+{
+"answer": "Désert des Mojaves",
+"tier": "t4",
+"aliases": [
+"Mojave Desert"
+]
+},
+{
+"answer": "Rub al-Khali",
+"tier": "t4",
+"aliases": [
+"Rub' al Khali"
+]
+},
+{
+"answer": "Désert de Sonora",
+"tier": "t4",
+"aliases": [
+"Sonoran Desert"
+]
+},
+{
+"answer": "Désert Libyque",
+"tier": "t4",
+"aliases": [
+"Libyan Desert"
+]
+},
+{
+"answer": "Grand désert de sable",
+"tier": "t4",
+"aliases": [
+"Great Sandy Desert"
+]
+},
+{
+"answer": "Désert de Nubie",
+"tier": "t4",
+"aliases": [
+"Nubian Desert"
+]
+},
+{
+"answer": "Désert de Gibson",
+"tier": "t4",
+"aliases": [
+"Gibson Desert"
+]
+},
+{
+"answer": "Désert de Chihuahua",
+"tier": "t4",
+"aliases": [
+"Chihuahuan Desert"
+]
+},
+{
+"answer": "Désert de Judée",
+"tier": "t4",
+"aliases": [
+"Judaean Desert"
+]
+},
+{
+"answer": "Désert de Simpson",
+"tier": "t4",
+"aliases": [
+"Simpson Desert"
+]
+},
+{
+"answer": "Désert Arabique",
+"tier": "t4",
+"aliases": [
+"Eastern Desert"
+]
+},
+{
+"answer": "Ténéré",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Désert Danakil",
+"tier": "t4",
+"aliases": [
+"Danakil Desert"
+]
+},
+{
+"answer": "Désert de Błędów",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Désert de Badain Jaran",
+"tier": "t4",
+"aliases": [
+"Badain Jaran Desert"
+]
+},
+{
+"answer": "Désert du Grand Bassin",
+"tier": "t4",
+"aliases": [
+"Great Basin Desert"
+]
+},
+{
+"answer": "Arabah",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Désert de Tanami",
+"tier": "t4",
+"aliases": [
+"Tanami Desert"
+]
+},
+{
+"answer": "Désert de Chalbi",
+"tier": "t4",
+"aliases": [
+"Chalbi Desert"
+]
+},
+{
+"answer": "Ad-Dahna",
+"tier": "t4",
+"aliases": [
+"ad-Dahna Desert"
+]
+},
+{
+"answer": "Painted Desert",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Petit désert de sable",
+"tier": "t4",
+"aliases": [
+"Little Sandy Desert"
+]
+},
+{
+"answer": "Désert du Cholistan",
+"tier": "t4",
+"aliases": [
+"Cholistan Desert"
+]
+},
+{
+"answer": "Désert de Tabernas",
+"tier": "t4",
+"aliases": [
+"Tabernas Desert"
+]
+},
+{
+"answer": "Désert d'Ordos",
+"tier": "t4",
+"aliases": [
+"Ordos Desert"
+]
+},
+{
+"answer": "Désert de Sechura",
+"tier": "t4",
+"aliases": [
+"Sechura Desert"
+]
+},
+{
+"answer": "Sahara algérien",
+"tier": "t4",
+"aliases": [
+"Algerian Desert"
+]
+},
+{
+"answer": "Désert du Colorado",
+"tier": "t5",
+"aliases": [
+"Colorado Desert"
+]
+},
+{
+"answer": "Désert de Dzoosotoyn Elisen",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Désert Thal",
+"tier": "t5",
+"aliases": [
+"Thal"
+]
+},
+{
+"answer": "Désert de Black Rock",
+"tier": "t5",
+"aliases": [
+"Black Rock Desert"
+]
+},
+{
+"answer": "Grand Erg occidental",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Désert de La Guajira",
+"tier": "t5",
+"aliases": [
+"La Guajira Desert"
+]
+},
+{
+"answer": "Désert Strzelecki",
+"tier": "t5",
+"aliases": [
+"Strzelecki Desert"
+]
+},
+{
+"answer": "Désert de Basse-Californie",
+"tier": "t5",
+"aliases": [
+"Baja California Desert"
+]
+},
+{
+"answer": "Wahiba Sands",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Parc national Los Médanos de Coro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Désert du Kumtagh",
+"tier": "t5",
+"aliases": [
+"Kumtag Desert"
+]
+},
+{
+"answer": "Tanezrouft",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Désert de Yuma",
+"tier": "t5",
+"aliases": [
+"Yuma Desert"
+]
+},
+{
+"answer": "Désert d'Alvord",
+"tier": "t5",
+"aliases": [
+"Alvord Desert"
+]
+},
+{
+"answer": "Vallée d'Antelope",
+"tier": "t5",
+"aliases": [
+"Antelope Valley"
+]
+},
+{
+"answer": "Arabie déserte",
+"tier": "t5",
+"aliases": [
+"Arabia Deserta"
+]
+},
+{
+"answer": "Désert Kubuqi",
+"tier": "t5",
+"aliases": [
+"Kubuqi Desert"
+]
+},
+{
+"answer": "Channeled Scablands",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Désert d'Amargosa",
+"tier": "t5",
+"aliases": [
+"Amargosa Desert"
+]
+},
+{
+"answer": "Sprengisandur",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kaokoveld",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Harrat Ash Shamah",
+"tier": "t5",
+"aliases": [
+"Harrat al-Sham"
+]
+},
+{
+"answer": "Dunes de Maspalomas",
+"tier": "t5",
+"aliases": [
+"Maspalomas Dunes"
+]
+},
+{
+"answer": "Désert noir",
+"tier": "t5",
+"aliases": [
+"Black Desert"
+]
+}
+],
+"geo-ile-francaise": [
+{
+"answer": "La Réunion",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Tahiti",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Saint-Martin",
+"tier": "t3",
+"aliases": [
+"Saint Martin"
+]
+},
+{
+"answer": "La Passion–Clipperton",
+"tier": "t3",
+"aliases": [
+"Clipperton Island"
+]
+},
+{
+"answer": "Île Amsterdam",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Europa",
+"tier": "t4",
+"aliases": [
+"Europa Island"
+]
+},
+{
+"answer": "Île Saint-Paul",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Juan de Nova",
+"tier": "t4",
+"aliases": [
+"Juan de Nova Island"
+]
+},
+{
+"answer": "Bassas da India",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île Tromelin",
+"tier": "t4",
+"aliases": [
+"Tromelin Island"
+]
+},
+{
+"answer": "Moorea",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Raiatea",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île du Diable",
+"tier": "t4",
+"aliases": [
+"Devil's Island"
+]
+},
+{
+"answer": "Île d'Oléron",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île de Ré",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île-d'Aix",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tubuai",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Huahine",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "La Désirade",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Marie-Galante",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hiva-Oa",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Nuku Hiva",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Rapa",
+"tier": "t4",
+"aliases": [
+"Rapa Iti"
+]
+},
+{
+"answer": "Grande Terre",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Wallis",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Futuna",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mehetia",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Belle-Île-en-Mer",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Maupiti",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mangareva",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Makatea",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Alofi",
+"tier": "t4",
+"aliases": [
+"Alofi Island"
+]
+},
+{
+"answer": "Fatu Hiva",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île d'Yeu",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île de Noirmoutier",
+"tier": "t4",
+"aliases": [
+"Isle of Noirmoutier"
+]
+},
+{
+"answer": "Maiao",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Grande-Terre",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Île des Pins",
+"tier": "t5",
+"aliases": [
+"Isle of Pines"
+]
+},
+{
+"answer": "Rurutu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Basse-Terre",
+"tier": "t5",
+"aliases": [
+"Basse-Terre Island"
+]
+},
+{
+"answer": "Île de Porquerolles",
+"tier": "t5",
+"aliases": [
+"Porquerolles"
+]
+},
+{
+"answer": "Île de Sein",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mataiva",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Raivavae",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tahuata",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ua Huka",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île du Levant",
+"tier": "t5",
+"aliases": [
+"Levant Island"
+]
+},
+{
+"answer": "Rimatara",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hao",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Petite-Terre",
+"tier": "t5",
+"aliases": [
+"Pamanzi"
+]
+},
+{
+"answer": "Ua-Pou",
+"tier": "t5",
+"aliases": [
+"Ua Pou"
+]
+},
+{
+"answer": "Takapoto",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eiao",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île aux Cochons",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Anuanuraro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Saint-Pierre",
+"tier": "t5",
+"aliases": [
+"Saint Pierre Island"
+]
+},
+{
+"answer": "Maré",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hatutu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vahanga",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Faaite",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Anuanurunga",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Taravai",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Motu Iti",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île de Port-Cros",
+"tier": "t5",
+"aliases": [
+"Port-Cros"
+]
+},
+{
+"answer": "Aukena",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Moho Tani",
+"tier": "t5",
+"aliases": [
+"Mohotani"
+]
+},
+{
+"answer": "Île de la Possession",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Akamaru",
+"tier": "t5",
+"aliases": [
+"Akamaru Island"
+]
+},
+{
+"answer": "Tenarunga",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Matureivavao",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tenararo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Kamaka",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Miquelon",
+"tier": "t5",
+"aliases": [
+"Miquelon Island"
+]
+},
+{
+"answer": "Grande Terre",
+"tier": "t5",
+"aliases": [
+"Grande-Terre"
+]
+},
+{
+"answer": "Lifou",
+"tier": "t5",
+"aliases": [
+"Lifou Island"
+]
+},
+{
+"answer": "Motu One",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fatu Huku",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ravahere",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Sainte-Marguerite",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île aux Marins",
+"tier": "t5",
+"aliases": [
+"L'Ile-aux-Marins"
+]
+},
+{
+"answer": "Île de l'Est",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île de Molène",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gavrinis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tahaa",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Temoe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île des Pingouins",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Motu Nao",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Grande-Terre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Agakauitai",
+"tier": "t5",
+"aliases": [
+"Angakauitai"
+]
+},
+{
+"answer": "Cézembre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Foch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tiga",
+"tier": "t5",
+"aliases": [
+"Tiga Island"
+]
+},
+{
+"answer": "Téviec",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Makaroa",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tintamarre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rocher du Diamant",
+"tier": "t5",
+"aliases": [
+"Diamond Rock"
+]
+},
+{
+"answer": "Île Howe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Saint-Honorat",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île de Cavallo",
+"tier": "t5",
+"aliases": [
+"Cavallo"
+]
+},
+{
+"answer": "Grand Colombier",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Manui",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Royale",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ouvéa",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chissioua Mtsamboro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Saint-Lanne Gramont",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île d'Aix",
+"tier": "t5",
+"aliases": [
+"Aix Island"
+]
+},
+{
+"answer": "Île de Walpole",
+"tier": "t5",
+"aliases": [
+"Walpole Island"
+]
+},
+{
+"answer": "Île d'Or",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île du Lys",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île du Port",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bréhat",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Saint-Joseph",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mekiro",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Grande Glorieuse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île de Terre-de-Haut",
+"tier": "t5",
+"aliases": [
+"Terre-de-Haut Island"
+]
+},
+{
+"answer": "Île de Terre-de-Bas",
+"tier": "t5",
+"aliases": [
+"Terre-de-Bas Island"
+]
+},
+{
+"answer": "Giraglia",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Ratonneau",
+"tier": "t5",
+"aliases": [
+"Ratonneau"
+]
+},
+{
+"answer": "Île Fourchue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "La Tortue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Île Vierge",
+"tier": "t5",
+"aliases": []
+}
+],
+"geo-fleuve-france": [
+{
+"answer": "Rhin",
+"tier": "t3",
+"aliases": [
+"Rhine"
+]
+},
+{
+"answer": "Seine",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Loire",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Rhône",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Meuse",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Moselle",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Garonne",
+"tier": "t3",
+"aliases": []
+},
+{
+"answer": "Escaut",
+"tier": "t3",
+"aliases": [
+"Scheldt"
+]
+},
+{
+"answer": "Saône",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Marne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Dordogne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Oise",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Adour",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Aisne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Isère",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sarre",
+"tier": "t4",
+"aliases": [
+"Saar"
+]
+},
+{
+"answer": "Doubs",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lys",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sambre",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Durance",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Yonne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Allier",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Aube",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Tarn",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Yser",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vienne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Cher",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ariège",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ill",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Vézère",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sègre",
+"tier": "t4",
+"aliases": [
+"Segre"
+]
+},
+{
+"answer": "Alzette",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Semois",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Eure",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Lot",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Indre",
+"tier": "t4",
+"aliases": [
+"Indre River"
+]
+},
+{
+"answer": "Ardèche",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gardon",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Hérault",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Ain",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Orne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Sarthe",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Bidassoa",
+"tier": "t4",
+"aliases": [
+"Bidasoa"
+]
+},
+{
+"answer": "Loir",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Drôme",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Aveyron",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Gers",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Arve",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Maine",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Creuse",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Mayenne",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Maroni",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Chiers",
+"tier": "t4",
+"aliases": []
+},
+{
+"answer": "Oyapock",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rance",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Verdon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aa",
+"tier": "t5",
+"aliases": [
+"Aa River"
+]
+},
+{
+"answer": "Gave de Pau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Meurthe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arroux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Doire ripaire",
+"tier": "t5",
+"aliases": [
+"Dora Riparia"
+]
+},
+{
+"answer": "Loing",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Drac",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sèvre niortaise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Erdre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Agout",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Golo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Blavet",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Corrèze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Blies",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Seille",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Essonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Baïse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Isle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ourcq",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Truyère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Epte",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Têt",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vire",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sèvre nantaise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Argens",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Canche",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Allaine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arc",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Couesnon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Clain",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nive",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Salat",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Loiret",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aulne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ognon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Odet",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Haine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tech",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Roya",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Viaur",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Armançon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Odon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bièvre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sioule",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gimone",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dives",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tavignano",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arnon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gartempe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gave d'Oloron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Buëch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arros",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Alagnon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dronne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Besbre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ouvèze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dore",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ille",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Scarpe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Orbe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Agly",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rhin Supérieur",
+"tier": "t5",
+"aliases": [
+"Upper Rhine"
+]
+},
+{
+"answer": "Lauter",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vesle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Authie",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Risle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Save",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vologne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Iton",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aire",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vendée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arly",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Loue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Andelle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Madon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Célé",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sauer",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Avre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aure",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Louge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tille",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nied",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nièvre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Deûle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eygues",
+"tier": "t5",
+"aliases": [
+"Aigues"
+]
+},
+{
+"answer": "Seille",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Approuague",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hers-Vif",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Grand Morin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Avre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sélune",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cèze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Orge",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Beuvron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aff",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tinée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Thouet",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ornain",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bar",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Saulx",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Seudre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Taravo",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rivière de Cayenne",
+"tier": "t5",
+"aliases": [
+"Cayenne River"
+]
+},
+{
+"answer": "Fleuve Kourou",
+"tier": "t5",
+"aliases": [
+"Kourou"
+]
+},
+{
+"answer": "Bresle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arrats",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ancre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Oust",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hers-Mort",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Petit Morin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Touques",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ouche",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nivelle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Romanche",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sauldre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arize",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Versoix",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Acolin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Birsig",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arc",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cérou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bruche",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bléone",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Maronne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Touch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Yèvre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ouette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vésubie",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Thur",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Moder",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rupt de Mad",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chassezac",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Doller",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Calavon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Scorff",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Douve",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Estéron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eyre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bourbince",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Huisne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Échez",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Élorn",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ubaye",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ardre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dourbie",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Anglin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dropt",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Suippe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Boutonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Neste",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bandiat",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lèze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ciron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Zorn",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fier",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Trieux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ternoise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Don",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Yvette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Petite Baïse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Thérain",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Jouanne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ource",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Viroin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ailette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gabas",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Allondon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Albarine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Volp",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Serein",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cure",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aujon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Benaize",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Moselotte",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lède",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gélise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Midouze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dourdou de Camarès",
+"tier": "t5",
+"aliases": [
+"Dourdou"
+]
+},
+{
+"answer": "Tarnon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Brenne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Savoureuse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bidouze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Orbieu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Furan",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gave d'Ossau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gave d'Aspe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Marque",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Orne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Charentonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cisse",
+"tier": "t5",
+"aliases": [
+"River Cisse"
+]
+},
+{
+"answer": "Petite Creuse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tardes",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bévéra",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dadou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Grosne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Layon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Taurion",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Noye",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Le Paillon",
+"tier": "t5",
+"aliases": [
+"Paillon"
+]
+},
+{
+"answer": "Alzou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Huveaune",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arques",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Verzée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Èvre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Argenton",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Artuby",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arz",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Semnon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aubetin",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Auron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Auvézère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bouble",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bouès",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rhue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Braye",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Briance",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lawe",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Cosson",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Azergues",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Barse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Béthune",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Authion",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vingeanne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Eyrieux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sensée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tardoire",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vair",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chalaronne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Galaure",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gesse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lunain",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Luy de Béarn",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Acheneau",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Côney",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Côle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Drôme",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gander",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gravona",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Yerres",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Guil",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mortagne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Touloubre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Salleron",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Saison",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Barguelonnette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Veyle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Thiou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mahury",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gaves réunis",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Alzou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Amance",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Merderet",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Alène",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Pique",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bisten",
+"tier": "t5",
+"aliases": [
+"Bist"
+]
+},
+{
+"answer": "Thoré",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fensch",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ouanne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Asco",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Scie",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Auroue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bouzanne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Brame",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Céor",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rhônelle",
+"tier": "t5",
+"aliases": [
+"Rhonelle"
+]
+},
+{
+"answer": "Douze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chéran",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Guiers",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aven",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Luzège",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Barguelonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Reyssouze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arconce",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mouzon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Liamone",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Luy",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Valserine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chapeauroux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Chavanon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Claise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Clarée",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Clouère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Colagne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dive",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Séoune",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Indrois",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Seugne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Voire",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Voueize",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Laquette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dheune",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ellé",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Luy de France",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Solnan",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Othain",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Loue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vaige",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Carol",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Restonica",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Midou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ninian",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sinnamary",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arguenon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Hermance",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Camopi",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lanterne",
+"tier": "t5",
+"aliases": [
+"Lanterne river"
+]
+},
+{
+"answer": "Ével",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aber-Wrac'h",
+"tier": "t5",
+"aliases": [
+"Aber Wrac'h"
+]
+},
+{
+"answer": "Abloux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Antenne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Guisane",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Boulzane",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Alet",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lizonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ance",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dranse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Jonte",
+"tier": "t5",
+"aliases": [
+"Jonte River"
+]
+},
+{
+"answer": "Auzoue",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Arzon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Seiche",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Asse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Autize",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Blaise",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bonnieure",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Boulogne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bourbre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bourne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Nonette",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Helpe Majeure",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Erve",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Diège",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Osse",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Laïta",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Suran",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bèze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fecht",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Bravona",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fouzon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Fresquel",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sor",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Gijou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lignon du Forez",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Serre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vègre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Sormonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Meu",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Seulles",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Céou",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Senouire",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Smagne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rère",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Neuné",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Doux",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tescou",
+"tier": "t5",
+"aliases": [
+"River Tescou"
+]
+},
+{
+"answer": "Solenzara",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Moine",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rognon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Oudon",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aran",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vezouze",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vanne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Vonne",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Loison",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Lucelle",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Mauldre",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Dôa",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Figarella",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Aulnois",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Ange",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Tontouta",
+"tier": "t5",
+"aliases": [
+"Tontouta River"
+]
+},
+{
+"answer": "Louts",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Rivière des Galets",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Semme",
+"tier": "t5",
+"aliases": []
+},
+{
+"answer": "Clarence",
+"tier": "t5",
+"aliases": []
+}
 ]
 }

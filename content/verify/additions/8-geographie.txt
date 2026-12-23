@@ -1,0 +1,12 @@
+@geo-capitale-pas-plus-grande
+3: Pékin=Beijing, Manille, Yaoundé, Porto-Novo, La Valette=Valletta
+4: Vaduz, Saint-Marin, Malabo, Banjul, Mbabane, Port-d'Espagne
+5: Gitega, Palikir
+@geo-megapole
+3: Chengdu, Wuhan, Luanda, Hô Chi Minh-Ville=Saïgon, Téhéran, Johannesburg
+4: Ahmedabad, Hangzhou, Xi'an, Dongguan, Zhengzhou
+@geo-pays-insulaire
+1: Indonésie, Philippines, Australie
+3: Papouasie-Nouvelle-Guinée, Taïwan, Timor oriental=Timor-Leste, Brunei
+@geo-ville-olympique
+1: Milan=Milan-Cortina

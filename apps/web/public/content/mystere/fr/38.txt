@@ -54,6 +54,7 @@ gnocchi
 panées
 mariné
 friture
+soupe
 ragoût
 tartare
 poêlées
@@ -448,6 +449,7 @@ digeste
 jarret
 tajines
 baignent
+oiseau
 vinaigre
 châtaigne
 restaurent
@@ -1997,5 +1999,3 @@ effluve
 soyeuse
 environnante
 stylé
-pommier
-pompées

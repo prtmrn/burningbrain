@@ -995,6 +995,7 @@ prétendu
 apparaîtront
 vivrait
 occultés
+oiseau
 déclinaison
 lampadaire
 corrélation
@@ -1182,6 +1183,7 @@ goutte
 barbue
 page
 fécondité
+lunettes
 marxisme
 inlassablement
 pointe
@@ -1612,6 +1614,7 @@ mélancolie
 lorsque
 quasiment
 sortie
+foulé
 préférez-vous
 bélier
 découvreur
@@ -1996,6 +1999,3 @@ sapiens
 redécouvre
 aspirée
 ramolli
-micron
-troublent
-réflexion

@@ -1343,6 +1343,7 @@ cutlass
 kitschy
 candleholder
 gothic
+opera
 nylon
 bleep
 flowerpot
@@ -1998,4 +1999,3 @@ stilt
 dud
 cakewalk
 wow
-boathouse

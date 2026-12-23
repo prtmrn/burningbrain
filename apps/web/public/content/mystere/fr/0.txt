@@ -903,6 +903,7 @@ cyclable
 savourer
 appât
 infestée
+souiller
 buvette
 canot
 allée
@@ -1223,6 +1224,7 @@ champêtre
 souriant
 croisant
 promenons
+oiseau
 boisé
 marguerite
 manger
@@ -1997,5 +1999,3 @@ dansait
 bitumineux
 apaisante
 déplaçaient
-gentil
-desservies

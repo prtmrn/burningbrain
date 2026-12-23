@@ -53,6 +53,7 @@ miches
 clafoutis
 brownie
 beigne
+soupe
 appétissant
 assortiment
 amande
@@ -1998,4 +1999,3 @@ succomber
 pâteuse
 rosée
 trucide
-souffle

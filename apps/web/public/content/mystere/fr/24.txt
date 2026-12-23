@@ -699,6 +699,7 @@ chevauchée
 aida
 ennemie
 chasseur
+oiseau
 enlèvent
 déguiser
 sexués
@@ -1998,4 +1999,3 @@ salle
 fainéante
 galeuse
 finalement
-imitent

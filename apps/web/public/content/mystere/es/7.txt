@@ -929,6 +929,7 @@ acompañar
 empalagoso
 ciervo
 bread
+cerdo
 pequeñitas
 ceno
 ordeñar
@@ -1998,4 +1999,3 @@ cebar
 mimosa
 sano
 ayudáis
-congele

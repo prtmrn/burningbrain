@@ -16,6 +16,7 @@ infesté
 guêpe
 espèce
 larves
+oiseau
 piranhas
 pieuvre
 venimeux
@@ -799,8 +800,8 @@ mystérieuse
 arbre
 décor
 cyclope
-chalut
 dent
+chalut
 pince
 pilées
 gloups
@@ -1494,6 +1495,7 @@ promène
 parfumés
 baie
 chewing-gum
+soupe
 hémorroïdes
 loque
 peins
@@ -1710,6 +1712,7 @@ buis
 reconnaîtrez
 aile
 mystérieusement
+découvrait
 frit
 dessus
 contée
@@ -1996,6 +1999,3 @@ biberonné
 pompon
 cuillère
 hypnotiser
-skateboard
-traqué
-vieillot

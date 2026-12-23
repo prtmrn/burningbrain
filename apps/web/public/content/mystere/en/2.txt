@@ -163,6 +163,7 @@ quartet
 bassist
 didgeridoo
 harpist
+opera
 drum
 composing
 miming
@@ -1998,4 +1999,3 @@ teleplay
 giddy
 snappy
 squeal
-faddish

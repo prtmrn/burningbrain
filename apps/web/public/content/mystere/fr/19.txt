@@ -287,6 +287,7 @@ ensorcelé
 tournant
 tourne
 recouverte
+lunettes
 alignés
 lunette
 écrin
@@ -911,6 +912,7 @@ cristallisés
 jolies
 rapprochent
 courbées
+oiseau
 balader
 observables
 transe
@@ -1819,6 +1821,7 @@ réveillées
 narre
 climat
 teintées
+tapis
 parsème
 entassée
 brûlent
@@ -1996,6 +1999,3 @@ exposes
 respirent
 mille
 narines
-studieuse
-accélérateur
-immaculée

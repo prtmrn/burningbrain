@@ -68,6 +68,7 @@ panés
 beignets
 lasagne
 confit
+soupe
 farcies
 ravioli
 entrecôte
@@ -1998,4 +1999,3 @@ baignait
 dentifrice
 adore
 typée
-maîtrisées

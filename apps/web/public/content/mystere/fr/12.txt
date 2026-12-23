@@ -263,6 +263,7 @@ sillonnées
 ombragées
 crevasse
 flanc
+oiseau
 lierre
 affectionne
 tropicale
@@ -1998,4 +1999,3 @@ avenue
 restante
 cheval
 désaffectées
-existence

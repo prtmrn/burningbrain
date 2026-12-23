@@ -71,10 +71,20 @@ FAUX_ICI = {k: set(v.split("|")) for k, v in {
     "geo-monde-15": "Poméranie|Poméranie-Occidentale",
     "geo-monde-01": "Solidus|Sesterce|As|Obole|Antoninien|Statère|Hyperpérion|Tétradrachme|Dupondius|Quadrans|Silique|Semis|Tremissis|Eco|Gros|Pièce de huit|Dinar or",
     "geo-monde-02": "Quenya|Sindarin|Novlangue|Indo-européen commun|Akkadien|Hittite|Phénicien|Dalmate|Polabe|Norne|Turc ottoman|Chinois classique|Ancien français|Ougaritique|Proto-germanique|Proto-slave|Hébreu biblique|Sanskrit védique|Parthe|Bactrien|Thrace|Vandale|Galate|Mycénien|Lydien|Prakrit|Basic English",
+    "geo-monde-04": "San Juan",
+    "geo-desert": "Parc national Los Médanos de Coro|Arabie déserte|Sahara algérien",
+    "geo-golfe": "Détroit Scoresby|Port de New York|Lac Donouzlav|Parc national d'Ao Phang Nga",
+    "geo-pont": "Pont métro|Pont romain",
+    "geo-volcan": "Syrtis Major Planum|Albor Tholus|Plateau Tamu",
+    "geo-chaine": "Dorsale est-Pacifique|Dorsale de Lomonossov|Désert de Bayouda|Twelve Apostles",
     "gen-langage-prog": "Sass|XAML|SMIL|XML-based User interface Language|Printer Command Language|Extended Backus-Naur Form",
 }.items()}
 # saisons isolées, divisions administratives, volcans de Mars, langues mortes ou groupes de langues
 PAS_UNE_REPONSE = re.compile(r"(Saison|Cycle) \d|.* Mons$|geo-\S+ ((Zone|Aire|District|Conseil|Sous-préfecture|Comté|Province|Voïvodie|Cité|Moyen|Langues) |(Vieux|Vieil)[ -])")
+
+# « Détroit d'Ormuz » : « Ormuz » suffit
+GENERIQUE = re.compile(r"^(?:Détroit|Désert|Golfe|Baie|Monts?|Îles?|Archipel|Pont|Volcan|Chaîne|Massif|Montagnes) (?:de la |de l'|des |du |de |d'|)(?=\S{4})")
+COURTS = {"geo-detroit", "geo-desert", "geo-golfe", "geo-volcan", "geo-chaine", "geo-archipel", "geo-ile-francaise", "geo-pont"}
 
 ARTICLES = ("the ", "le ", "la ", "les ", "un ", "une ")
 
@@ -138,8 +148,16 @@ def read_additions() -> dict[str, list[dict]]:
                 names = [x.strip() for x in item.strip(" ,").split("=") if x.strip()]
                 if names:
                     out.setdefault(pid, []).append({"answer": names[0][0].upper() + names[0][1:], "tier": f"t{m[1]}", "aliases": names[1:]})
+    wiki = json.loads((ROOT / "content/verify/additions/wikidata.json").read_text())
+    for i in wiki["geo-villes-08"]:
+        i["answer"] = i["answer"].replace("Préfecture de ", "")
+    for pid in COURTS & wiki.keys():
+        for i in wiki[pid]:
+            short = GENERIQUE.sub("", i["answer"])
+            if short != i["answer"]:
+                i["aliases"].append(short)
     # après les fichiers écrits à la main, qui gardent ainsi la main sur les paliers
-    for pid, items in json.loads((ROOT / "content/verify/additions/wikidata.json").read_text()).items():
+    for pid, items in wiki.items():
         out.setdefault(pid, []).extend(i for i in items if i["answer"] not in FAUX | FAUX_ICI.get(pid, set()) and not any(PAS_UNE_REPONSE.match(t) for t in (i["answer"], f"{pid} {i['answer']}")))
     return out
 

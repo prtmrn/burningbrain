@@ -528,6 +528,7 @@ bouledogue
 surgit
 daphné
 obsédée
+oiseau
 manie
 morbide
 renifle
@@ -1465,6 +1466,7 @@ viriles
 chamaillent
 rebeller
 rengaine
+découvrait
 dansées
 fantasque
 passe-temps
@@ -1997,5 +1999,3 @@ sauvera
 führer
 nono
 grand-mère
-hurlent
-croirez

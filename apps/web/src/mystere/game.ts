@@ -6,8 +6,8 @@
 import { normalize } from '@hotbrain/engine';
 import type { Lang } from '../i18n';
 
-/** Nombre de mots cachés préparés par langue. */
-export const SECRETS: Record<Lang, number> = { fr: 60, en: 40, es: 40 };
+/** Nombre de mots cachés préparés par langue, jamais un multiple de 7 (voir dailyGame). */
+export const SECRETS: Record<Lang, number> = { fr: 222, en: 212, es: 209 };
 export const HOT = 100;
 
 export interface Game {
@@ -41,7 +41,7 @@ export function lexicon(near: string, words: string): Lexicon {
 }
 
 export const createGame = (secret: number): Game => ({ secret, guesses: [], gaveUp: false });
-/** Tous les mots passent avant qu'un mot revienne : 7 est premier avec 40 et 60. */
+/** Tous les mots passent avant qu'un mot revienne : 7 ne divise aucun des nombres de mots cachés. */
 export const dailyGame = (lang: Lang, day: number): Game => createGame((day * 7) % SECRETS[lang]);
 
 export const found = (g: Game): boolean => g.guesses.some((x) => x.rank === 0);

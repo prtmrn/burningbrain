@@ -173,6 +173,7 @@ langouste
 fris
 poulpe
 servis
+soupe
 mangerais
 réchauffées
 reviendrais
@@ -1998,4 +1999,3 @@ toune
 demie
 déplaisante
 ombrages
-commandés

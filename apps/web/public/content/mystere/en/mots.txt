@@ -10171,6 +10171,7 @@ gland
 glandular
 glare
 glaring
+glass
 glassware
 glasswork
 glassy
@@ -16207,6 +16208,7 @@ open
 opener
 opening
 opens
+opera
 operable
 operate
 operates
@@ -25020,6 +25022,7 @@ trounce
 trouncing
 troupe
 trouper
+trousers
 trove
 truancy
 truce

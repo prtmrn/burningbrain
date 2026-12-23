@@ -1483,6 +1483,7 @@ nombreuses
 éblouis
 influence
 manteau
+oiseau
 pôle
 explore
 fantôme
@@ -1998,4 +1999,3 @@ joaillier
 planeur
 subit
 ravin
-local

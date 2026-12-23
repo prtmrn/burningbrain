@@ -3703,6 +3703,7 @@ blottir
 blouse
 blouson
 blues
+bluff
 bluffant
 bluffante
 bluffants
@@ -10478,6 +10479,7 @@ découvert
 découverte
 découvraient
 découvrais
+découvrait
 découvrant
 découvre
 découvrent
@@ -14459,6 +14461,8 @@ fouine
 fouiner
 foulard
 foule
+fouler
+foulé
 foulée
 foulés
 four
@@ -19602,6 +19606,7 @@ lunch
 lundi
 lune
 lunette
+lunettes
 luné
 lupus
 lus
@@ -22621,6 +22626,7 @@ oie
 oignon
 oil
 oint
+oiseau
 ola
 olfactive
 oligarchie
@@ -24758,6 +24764,7 @@ poivrot
 poivré
 poivrée
 poix
+poker
 polaire
 polaires
 polar
@@ -31758,6 +31765,7 @@ souhaitée
 souhaitées
 souhaités
 souille
+souiller
 souillé
 souillée
 souillées
@@ -31811,6 +31819,7 @@ soumissions
 soundtrack
 soupape
 soupapes
+soupe
 souper
 soupir
 soupirant
@@ -33227,6 +33236,7 @@ tapez
 tapi
 tapie
 tapioca
+tapis
 tapisserie
 tapotant
 tapote
@@ -34678,10 +34688,10 @@ téléguidé
 télékinésie
 télépathe
 télépathie
+téléphone
 téléphonent
 téléphoner
 téléphonez
-téléphone
 téléphonie
 téléphonique
 téléphoniques
@@ -36050,6 +36060,7 @@ zéro
 échauffer
 échauffourée
 échec
+échecs
 échelle
 échelon
 échevin

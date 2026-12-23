@@ -596,6 +596,7 @@ peignent
 motif
 enivrant
 décorées
+oiseau
 récipient
 sauvage
 nettoyez
@@ -1998,4 +1999,3 @@ huilée
 body
 sangsue
 frivole
-ver

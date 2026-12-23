@@ -137,6 +137,7 @@ mikado
 glacière
 goûté
 douceur
+soupe
 garnie
 beigne
 fondu
@@ -1998,4 +1999,3 @@ goûtent
 lai
 organiste
 immobilisée
-saline

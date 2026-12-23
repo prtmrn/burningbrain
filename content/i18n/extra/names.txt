@@ -1,0 +1,155 @@
+Dark Vador|Darth Vader|Darth Vader
+Princesse Leia|Princess Leia|Princesa Leia
+Dark Maul|Darth Maul|Darth Maul
+Comte Dooku|Count Dooku|Conde Dooku
+Général Grievous|General Grievous|General Grievous
+Jabba le Hutt|Jabba the Hutt|Jabba el Hutt
+Amiral Ackbar|Admiral Ackbar|Almirante Ackbar
+Capitaine Rex|Captain Rex|Capitán Rex
+Grand Amiral Thrawn|Grand Admiral Thrawn|Gran Almirante Thrawn
+Général Hux|General Hux|General Hux
+Capitaine Phasma|Captain Phasma|Capitana Phasma
+Amiral Piett|Admiral Piett|Almirante Piett
+Grand Inquisiteur|Grand Inquisitor|Gran Inquisidor
+Poggle le Mineur|Poggle the Lesser|Poggle el Menor
+Vice-amiral Holdo|Vice Admiral Holdo|Vicealmirante Holdo
+Capitaine Panaka|Captain Panaka|Capitán Panaka
+Capitaine Needa|Captain Needa|Capitán Needa
+Général Veers|General Veers|General Veers
+Din Djarin|Din Djarin=The Mandalorian=Mandalorian=Mando|Din Djarin=El Mandaloriano=Mandaloriano=Mando
+Grogu|Grogu=Baby Yoda|Grogu=Baby Yoda
+Davos Mervault|Davos Seaworth|Davos Seaworth
+Brienne de Torth|Brienne of Tarth|Brienne de Tarth
+Ver Gris|Grey Worm|Gusano Gris
+Tormund Fléau-des-Géants|Tormund Giantsbane=Tormund|Tormund Matagigantes=Tormund
+Roi de la nuit|Night King|Rey de la Noche
+Thoros de Myr|Thoros of Myr|Thoros de Myr
+Grand Moineau|High Sparrow|Gorrión Supremo
+Mestre Aemon|Maester Aemon|Maestre Aemon
+Mestre Luwin|Maester Luwin|Maestre Luwin
+Grand Mestre Pycelle|Grand Maester Pycelle=Pycelle|Gran Maestre Pycelle=Pycelle
+Qhorin Mimain|Qhorin Halfhand|Qhorin Mediamano
+Grand Septon|High Septon|Septón Supremo
+Gilly|Gilly|Elí=Gilly
+Hot Pie|Hot Pie|Pastel Caliente
+Freezer|Frieza|Freezer
+Boo|Majin Buu=Buu|Majin Buu=Bu=Buu
+Goten|Goten|Goten
+Tenshinhan|Tien Shinhan=Tien|Ten Shin Han=Tien
+Chaozu|Chiaotzu|Chaoz
+Maître Kame|Master Roshi=Roshi|Maestro Roshi=Mutenroshi=Duende Tortuga
+Vegeto|Vegito|Vegetto=Vegito
+Chichi|Chi-Chi|Chi-Chi
+Lunch|Launch|Lunch
+Maître Karin|Master Karin|Duende Karin
+Kaioh|King Kai|Kaio-sama=Kaito
+C-17|Android 17|Androide 17=A-17
+C-18|Android 18|Androide 18=A-18
+C-16|Android 16|Androide 16=A-16
+C-19|Android 19|Androide 19=A-19
+Docteur Gero|Dr. Gero|Doctor Gero
+Capitaine Ginyu|Captain Ginyu|Capitán Ginyu
+Kaioshin|Supreme Kai=Shin|Kaio-shin=Shin
+Baba la voyante|Fortuneteller Baba=Baba|Baba la adivina=Baba
+Empereur Pilaf|Emperor Pilaf=Pilaf|Emperador Pilaf=Pilaf
+Général Blue|General Blue|General Blue
+Commandant Red|Commander Red|Comandante Red
+Bra|Bulla|Bra
+Renarde|Foxface|Comadreja
+Pingouin|Penguin|Pingüino
+Double-Face|Two-Face=Harvey Dent|Dos Caras=Harvey Dent
+Général Zod|General Zod|General Zod
+Commissaire Gordon|Commissioner Gordon=Jim Gordon|Comisario Gordon
+Chapelier fou|Mad Hatter|Sombrerero Loco
+Capitaine Boomerang|Captain Boomerang|Capitán Boomerang
+Ace le Bat-Hound|Ace the Bat-Hound|Ace el batisabueso
+Les Beatles|The Beatles|The Beatles
+Programmation de commande numérique|G-code|G-code
+La Nouvelle-Orléans|New Orleans|Nueva Orleans
+New York|New York=New York City=NYC|Nueva York=New York
+Philadelphie|Philadelphia|Filadelfia
+Saint-Louis|St. Louis=Saint Louis|San Luis=St. Louis
+Washington D.C.|Washington D.C.=Washington|Washington D. C.=Washington
+Londres|London|Londres
+Édimbourg|Edinburgh|Edimburgo
+Cantorbéry|Canterbury|Canterbury
+Douvres|Dover|Dover
+Brighton et Hove|Brighton and Hove|Brighton y Hove
+Barcelone|Barcelona|Barcelona
+Valence|Valencia|Valencia
+Séville|Seville=Sevilla|Sevilla
+Malaga|Malaga=Málaga|Málaga
+Saragosse|Zaragoza=Saragossa|Zaragoza
+Grenade|Granada|Granada
+Cordoue|Cordoba=Córdoba|Córdoba
+Murcie|Murcia|Murcia
+Palma|Palma=Palma de Mallorca|Palma=Palma de Mallorca
+La Corogne|A Coruña=Corunna=La Coruña|La Coruña=A Coruña
+Saint-Sébastien|San Sebastián=San Sebastian|San Sebastián=Donostia
+Pampelune|Pamplona|Pamplona=Iruña
+Salamanque|Salamanca|Salamanca
+Tolède|Toledo|Toledo
+Cadix|Cádiz=Cadiz|Cádiz
+Saint-Jacques-de-Compostelle|Santiago de Compostela=Santiago|Santiago de Compostela=Santiago
+Tarragone|Tarragona|Tarragona
+Gérone|Girona|Gerona=Girona
+Ségovie|Segovia|Segovia
+Carthagène|Cartagena|Cartagena
+Figueras|Figueres|Figueras=Figueres
+Algésiras|Algeciras|Algeciras
+Badalone|Badalona|Badalona
+Mexico|Mexico City|Ciudad de México=CDMX=México D. F.
+Samoa américaine|American Samoa|Samoa Americana
+Captain America|Captain America|Captain America=Capitán América
+Wolverine|Wolverine|Wolverine=Lobezno
+Black Widow|Black Widow|Black Widow=Viuda Negra
+Black Panther|Black Panther|Black Panther=Pantera Negra
+Doctor Strange|Doctor Strange|Doctor Strange=Doctor Extraño
+Squirrel Girl|Squirrel Girl|Squirrel Girl=Chica Ardilla
+Hawkeye|Hawkeye|Hawkeye=Ojo de Halcón
+Ant-Man|Ant-Man|Ant-Man=Hombre Hormiga
+Wasp|Wasp|Wasp=La Avispa=Avispa
+Captain Marvel|Captain Marvel|Captain Marvel=Capitana Marvel
+Scarlet Witch|Scarlet Witch|Scarlet Witch=Bruja Escarlata
+Vision|Vision|Vision=Visión
+Falcon|Falcon|Falcon=Halcón
+Winter Soldier|Winter Soldier|Winter Soldier=Soldado de Invierno
+War Machine|War Machine|War Machine=Máquina de Guerra
+Punisher|Punisher|Punisher=El Castigador=Castigador
+Iron Fist|Iron Fist|Iron Fist=Puño de Hierro
+Moon Knight|Moon Knight|Moon Knight=Caballero Luna
+Ghost Rider|Ghost Rider|Ghost Rider=Motorista Fantasma
+Spider-Man|Spider-Man|Spider-Man=Hombre Araña
+Storm|Storm|Storm=Tormenta
+Cyclops|Cyclops|Cyclops=Cíclope
+Rogue|Rogue|Rogue=Pícara
+Nightcrawler|Nightcrawler|Nightcrawler=Rondador Nocturno
+Diablo|Diablo|Diablo=Rondador Nocturno
+Beast|Beast|Beast=Bestia
+Colossus|Colossus|Colossus=Coloso
+Silver Surfer|Silver Surfer|Silver Surfer=Estela Plateada
+Human Torch|Human Torch|Human Torch=Antorcha Humana
+Invisible Woman|Invisible Woman|Invisible Woman=Mujer Invisible
+Mr. Fantastic|Mr. Fantastic|Mr. Fantastic=Señor Fantástico
+Star-Lord|Star-Lord|Star-Lord=Señor de las Estrellas
+Gamora|Gamora|Gamora=Gamora
+Rocket Raccoon|Rocket Raccoon|Rocket Raccoon=Mapache Cohete
+Professor X|Professor X|Professor X=Profesor X
+Quicksilver|Quicksilver|Quicksilver=Mercurio
+She-Hulk|She-Hulk|She-Hulk=Hulka
+The Thing|The Thing|The Thing=La Cosa
+Wonder Woman|Wonder Woman|Wonder Woman=Mujer Maravilla
+Green Lantern|Green Lantern|Green Lantern=Linterna Verde
+Green Arrow|Green Arrow|Green Arrow=Flecha Verde
+Martian Manhunter|Martian Manhunter|Martian Manhunter=Detective Marciano
+Riddler|Riddler|Riddler=Enigma=Acertijo
+Scarecrow|Scarecrow|Scarecrow=Espantapájaros
+Poison Ivy|Poison Ivy|Poison Ivy=Hiedra Venenosa
+Catwoman|Catwoman|Catwoman=Mujer Gato
+Black Canary|Black Canary|Black Canary=Canario Negro
+Black Lightning|Black Lightning|Black Lightning=Relámpago Negro
+Swamp Thing|Swamp Thing|Swamp Thing=La Cosa del Pantano
+Tokyo|Tokyo|Tokio
+Kyoto|Kyoto|Kioto
+Los Angeles|Los Angeles|Los Angeles=Los Ángeles
+Sydney|Sydney|Sydney=Sídney

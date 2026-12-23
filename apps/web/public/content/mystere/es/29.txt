@@ -1925,6 +1925,7 @@ montar
 camionero
 rehén
 desguace
+cerdo
 deme
 atrapan
 colgando
@@ -1998,4 +1999,3 @@ eches
 rebela
 parecido
 servilleta
-cargarme

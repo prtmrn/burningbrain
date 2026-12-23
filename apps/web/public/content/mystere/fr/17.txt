@@ -780,6 +780,7 @@ kérosène
 inspecte
 ramassés
 stockés
+oiseau
 bordée
 blindés
 gardiennage
@@ -1998,4 +1999,3 @@ clandestine
 portés
 danoises
 mouillé
-tigre

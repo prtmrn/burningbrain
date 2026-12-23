@@ -204,6 +204,7 @@ bondé
 papoter
 fréquenté
 repas
+soupe
 boulanger
 gastronomiques
 guimauve
@@ -1998,4 +1999,3 @@ passe-temps
 endormi
 sauterelle
 souhaitions
-mûre

@@ -249,6 +249,7 @@ acidité
 champagne
 chantilly
 nappage
+soupe
 endive
 cèpes
 beignets
@@ -1397,6 +1398,7 @@ dessécher
 perle
 mikado
 additif
+oiseau
 volaille
 alchimie
 semés
@@ -1997,5 +1999,3 @@ ressemblent
 embrun
 emplette
 poirier
-proposes
-décortiqués

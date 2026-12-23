@@ -1549,6 +1549,7 @@ lavamanos
 arete
 podridos
 delantal
+cerdo
 adornar
 fantástica
 despertaron
@@ -1998,4 +1999,3 @@ charlan
 invitarnos
 besaba
 dudéis
-lavavajillas

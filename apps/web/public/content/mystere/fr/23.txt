@@ -344,6 +344,7 @@ hexagonal
 transcendés
 sélectionnée
 qualifiée
+poker
 évolué
 sifflés
 demie
@@ -1003,6 +1004,7 @@ disqualifiée
 anglo-saxonne
 zurichois
 asiatique
+fouler
 tard
 guadeloupéenne
 bouillants
@@ -1997,5 +1999,3 @@ commerce
 algériens
 munichois
 banlieue
-trente-six
-genevoise

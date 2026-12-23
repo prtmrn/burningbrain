@@ -635,8 +635,8 @@ occupation
 soignés
 médiocrité
 tracé
-rapprochant
 criante
+rapprochant
 adulés
 spa
 champ
@@ -1382,6 +1382,7 @@ parages
 secouru
 nuit
 quittons
+soupe
 résidentiels
 animalier
 retardent
@@ -1998,4 +1999,3 @@ bronzés
 pétrifiée
 préhistorique
 frôlent
-vikings

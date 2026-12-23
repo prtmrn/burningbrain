@@ -69,6 +69,7 @@ animation
 biopic
 music
 soundtrack
+opera
 attraction
 classic
 technicolor
@@ -1519,6 +1520,7 @@ freshness
 increasing
 jaded
 shopkeeper
+glass
 tiff
 decoration
 gorgeousness
@@ -1997,5 +1999,3 @@ teems
 cognoscenti
 inception
 hawker
-fusion
-devotee

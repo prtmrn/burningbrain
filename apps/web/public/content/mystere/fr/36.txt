@@ -1876,6 +1876,7 @@ dédale
 lunch
 détaille
 typé
+lunettes
 éclaireur
 bine
 lundi
@@ -1998,4 +1999,3 @@ laissez-passer
 catapulte
 désagrément
 gentiment
-organisées

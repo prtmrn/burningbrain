@@ -1569,6 +1569,7 @@ bebiendo
 descripción
 rodeando
 bote
+cerdo
 costera
 delgada
 revolucionan
@@ -1998,4 +1999,3 @@ inundados
 amarrado
 descomposición
 soltarla
-crío

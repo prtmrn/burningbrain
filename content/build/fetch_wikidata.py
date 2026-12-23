@@ -47,6 +47,11 @@ def city(q: str, pop: int) -> str:
     return f"?x wdt:P1082 ?p . hint:Prior hint:rangeSafe true . FILTER(?p > {pop}) ?x wdt:P17 wd:{q} ."
 
 
+def typed(types: str, q: str, pop: int, up: str = "P17") -> str:
+    """Pays trop vastes pour city() : on part du type de ville, pas de la population."""
+    return f"VALUES ?t {{ {' '.join('wd:' + x for x in types.split())} }} ?x wdt:P31 ?t ; wdt:{up} wd:{q} ; wdt:P1082 ?p . FILTER(?p > {pop})"
+
+
 def commune(q: str, pop: int) -> str:
     where = "" if q == FR else f"wdt:P131+ wd:{q} ;"
     return f"?x wdt:P31 wd:Q484170 ; {where} wdt:P1082 ?p . FILTER(?p > {pop})"
@@ -173,10 +178,12 @@ Q = {
     "ent-musique-03": ("T", 4, "?x wdt:P175 wd:Q15862 . VALUES ?k { wd:Q7366 wd:Q134556 wd:Q105543609 } ?x wdt:P31 ?k ."),
     "ent-musique-07": ("T", 5, "?x wdt:P175 wd:Q1744 . VALUES ?k { wd:Q7366 wd:Q134556 wd:Q105543609 } ?x wdt:P31 ?k ."),
     "art-peinture-12": ("T", 3, "?x wdt:P170 wd:Q5582 ; wdt:P31 wd:Q3305213 ."),
-    "geo-villes-01": ("C", 0, city(IT, 40000)), "geo-villes-02": ("C", 0, city(ES, 45000)), "geo-villes-03": ("C", 0, city(DE, 70000)),
+    "geo-villes-01": ("C", 0, city(IT, 40000)), "geo-villes-02": ("C", 0, city(ES, 45000)), "geo-villes-03": ("C", 0, typed("Q42744322 Q22865 Q1549591 Q707813", DE, 50000)),
     "geo-villes-04": ("C", 0, city(UK, 70000)), "geo-villes-06": ("C", 0, city(JP, 200000)), "geo-villes-07": ("C", 0, city("Q155", 220000)),
-    "geo-villes-08": ("C", 25, city("Q148", 1000000)), "geo-villes-09": ("C", 15, city("Q668", 400000)), "geo-villes-10": ("C", 0, city("Q16", 40000)),
+    "geo-villes-08": ("C", 0, typed("Q748149 Q1549591 Q1637706 Q515 Q12131640", "Q148", 1000000)), "geo-villes-09": ("C", 0, typed("Q1549591 Q515 Q1637706 Q1907114 Q174844", "Q668", 300000)), "geo-villes-10": ("C", 0, city("Q16", 40000)),
     "geo-villes-11": ("C", 0, city("Q159", 170000)), "geo-villes-12": ("C", 0, city("Q96", 170000)), "geo-villes-13": ("C", 0, city("Q55", 45000)),
+    "geo-monde-04": ("C", 0, typed("Q1093829 Q1549591", US, 90000)), "geo-villes-05": ("C", 0, typed("Q1093829 Q1549591", "Q99", 30000, "P131/wdt:P131")),
+    "geo-monde-11": ("C", 0, typed("Q70208 Q54935504", "Q39", 7000)),
     "geo-villes-14": ("C", 0, city("Q408", 25000)), "geo-monde-10": ("C", 0, city(BE, 18000)),
     "geo-monde-12": ("C", 0, city("Q1028", 60000)), "geo-monde-13": ("C", 12, city("Q45", 20000)),
     "geo-monde-14": ("C", 15, city("Q43", 100000)), "geo-monde-15": ("C", 0, city("Q36", 50000)),
@@ -185,6 +192,11 @@ Q = {
     "geo-france-08": ("C", 0, commune(FR, 50000)), "geo-france-14": ("C", 0, commune("Q14112", 700)),
     "geo-france-05": ("C", 0, "VALUES ?d { wd:Q12543 wd:Q12761 wd:Q12788 } ?x wdt:P31 wd:Q484170 ; wdt:P131+ ?d ."),
     "geo-france-15": ("C", 0, commune(FR, 6000) + " ?x rdfs:label ?s . FILTER(LANG(?s) = 'fr' && REGEX(?s, '^Sainte?-'))"),
+    "geo-volcan": ("N", 22, "?x wdt:P31/wdt:P279* wd:Q8072 ."), "geo-archipel": ("N", 22, "?x wdt:P31 wd:Q33837 ."),
+    "geo-detroit": ("N", 20, "?x wdt:P31 wd:Q37901 ."), "geo-golfe": ("N", 20, "?x wdt:P31 wd:Q39594 ."),
+    "geo-pont": ("N", 20, "?x wdt:P31/wdt:P279* wd:Q12280 ."), "geo-desert": ("N", 14, "?x wdt:P31 wd:Q8514 ."),
+    "geo-chaine": ("N", 28, "?x wdt:P31 wd:Q46831 ."), "geo-ile-francaise": ("N", 9, "?x wdt:P31 wd:Q23442 ; wdt:P17 wd:Q142 ."),
+    "geo-fleuve-france": ("N", 9, "?x wdt:P31 wd:Q4022 ; wdt:P17 wd:Q142 ."),
     "geo-lac": ("N", 25, "?x wdt:P31 wd:Q23397 ."),
     "sci-terre-01": ("N", 18, "VALUES ?k { wd:Q8072 wd:Q169358 wd:Q212057 } ?x wdt:P31 ?k ."),
     "sci-terre-03": ("N", 15, "?x wdt:P31 wd:Q8514 ."),

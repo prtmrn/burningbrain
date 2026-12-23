@@ -258,6 +258,7 @@ représentation
 coq
 loutres
 berger
+oiseau
 phoque
 montèrent
 vivant
@@ -505,8 +506,8 @@ sentier
 montagneux
 manouches
 organises
-côtoient
 éphémère
+côtoient
 extra-terrestres
 cruels
 itinérante
@@ -1998,4 +1999,3 @@ reculons
 maquillage
 uniques
 marly
-estomac

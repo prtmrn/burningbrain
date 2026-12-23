@@ -198,6 +198,7 @@ craquant
 encas
 pâte
 chocolaté
+soupe
 caramélisés
 parfumées
 tarama
@@ -1998,4 +1999,3 @@ encre
 fait-on
 ingurgiter
 fêtés
-taurine

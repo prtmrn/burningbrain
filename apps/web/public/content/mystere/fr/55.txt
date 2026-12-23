@@ -328,6 +328,7 @@ lessive
 tomme
 soda
 minérale
+soupe
 gratins
 cuisinez
 aérée
@@ -1998,4 +1999,3 @@ promenant
 dissolvant
 solitude
 faner
-saucisse

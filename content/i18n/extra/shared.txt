@@ -1,0 +1,61 @@
+gen-super-heros|a Marvel superhero|un superhéroe o una superheroína de Marvel
+gen-chanson-beatles|a song recorded by the Beatles before 1967|una canción grabada por los Beatles antes de 1967
+gen-tennis|a tennis player who has won a Grand Slam title|un o una tenista que ha ganado un Grand Slam
+gen-marque-sport|a sportswear or sports equipment brand|una marca deportiva
+gen-starwars-perso|a Star Wars character|un personaje de Star Wars
+gen-got-perso|a Game of Thrones character|un personaje de Juego de tronos
+gen-real-us|an American film director|un director de cine estadounidense
+gen-acteur-us|an American actor or actress|un actor o una actriz estadounidense
+gen-rock-70|a rock band from the 1970s|un grupo de rock de los años 70
+gen-chanteur-us|an American singer|un cantante o una cantante estadounidense
+gen-langage-prog|a programming language|un lenguaje de programación
+gen-pilote-f1|a Formula 1 driver|un piloto de Fórmula 1
+gen-cycliste-tdf|a Tour de France winner|un ganador del Tour de Francia
+ent-pop-uk|a British pop act|un grupo o artista pop británico
+ent-metal|a heavy metal band|un grupo de heavy metal
+ent-jazz|a jazz musician or singer|un músico o cantante de jazz
+ent-anim-15|a character from The Hunger Games|un personaje de Los juegos del hambre
+ent-celebs-04|a famous model|una modelo o un modelo famoso
+ent-cinema-03|an actor or actress who has won the Oscar for best leading role|un actor o una actriz con el Óscar al mejor papel protagonista
+ent-jeux-03|a video game console|una consola de videojuegos
+ent-jeux-04|a playable character from Street Fighter|un personaje jugable de Street Fighter
+ent-jeux-05|a video game studio or publisher|un estudio o una editora de videojuegos
+ent-jeux-09|a DC Comics character|un personaje de DC Comics
+ent-jeux-12|a racing video game|un videojuego de carreras
+ent-jeux-13|a Dragon Ball character|un personaje de Dragon Ball
+ent-jeux-14|a playable character from Super Smash Bros.|un personaje jugable de Super Smash Bros.
+ent-jeux-15|a first-person shooter|un videojuego de disparos en primera persona
+ent-musique-01|a Michael Jackson solo song|una canción de Michael Jackson en solitario
+ent-musique-02|a Rolling Stones song|una canción de los Rolling Stones
+ent-musique-03|a Queen song|una canción de Queen
+ent-musique-05|a song that won the Eurovision Song Contest|una canción ganadora de Eurovisión
+ent-musique-06|a DJ, producer or electronic music act|un DJ, productor o grupo de música electrónica
+ent-musique-07|a Madonna song|una canción de Madonna
+ent-musique-09|a K-pop group or solo artist|un grupo o solista de K-pop
+ent-musique-10|a reggae singer or band|un cantante o grupo de reggae
+ent-musique-13|a singer or band that performs mainly in Spanish|un cantante o grupo que canta sobre todo en español
+ent-musique-14|a punk rock band or artist|un grupo o artista de punk rock
+geo-villes-14|a city in Australia|una ciudad de Australia
+geo-villes-06|a city in Japan|una ciudad de Japón
+geo-villes-05|a city in California|una ciudad de California
+geo-monde-04|a city in the United States|una ciudad de Estados Unidos
+geo-villes-04|a city or large town in the United Kingdom|una ciudad del Reino Unido
+geo-villes-02|a city in Spain|una ciudad de España
+geo-villes-12|a city in Mexico|una ciudad de México
+geo-reliefs-02|a US national park|un parque nacional de Estados Unidos
+spo-nba-joueur|an NBA player|un jugador de la NBA
+spo-collectifs-01|an NBA or WNBA team, past or present|un equipo de la NBA o la WNBA, actual o desaparecido
+spo-collectifs-06|an NHL team, past or present|un equipo de la NHL, actual o desaparecido
+spo-collectifs-07|an NFL team, past or present|un equipo de la NFL, actual o desaparecido
+spo-football-02|a club that has played in the Premier League|un club que ha jugado en la Premier League
+spo-football-03|a footballer who has played for Manchester United|un futbolista que ha jugado en el Manchester United
+spo-football-11|a footballer who has played for Real Madrid|un futbolista que ha jugado en el Real Madrid
+spo-football-12|a footballer who has played for FC Barcelona|un futbolista que ha jugado en el FC Barcelona
+spo-football-08|a footballer who has won the men's World Cup|un futbolista campeón del mundo
+spo-foot-sudam|a Brazilian or Argentinian footballer|un futbolista brasileño o argentino
+spo-rugby|a famous rugby player|un jugador o una jugadora de rugby famosos
+spo-nageur|a famous swimmer|un nadador o una nadadora famosos
+sci-techno-02|a technology company or brand|una empresa o marca de tecnología
+sci-techno-04|a computer file extension|una extensión de archivo informático
+sci-techno-11|a car model (without the brand)|un modelo de coche (sin la marca)
+his-xixe-04|a figure from the American Civil War|un personaje de la guerra de Secesión estadounidense

@@ -300,6 +300,7 @@ raisin
 pizzeria
 shop
 grocery
+glass
 tablecloth
 fruitcake
 cloakroom
@@ -1998,4 +1999,3 @@ marveling
 chirp
 antebellum
 tickling
-thinking
