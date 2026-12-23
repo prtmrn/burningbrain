@@ -15,6 +15,11 @@ export function worldTemp(score: number, rounds: number): number {
   return (score * 700) / maxHeat(rounds);
 }
 
+/** Décor du mode Brain : la part du cerveau remplie (0 → 1) parcourt les mêmes paliers. */
+export function brainTemp(ratio: number): number {
+  return Math.max(0, Math.min(1, ratio)) * 700;
+}
+
 /** Indice du palier (0 → 9) pour une température en °C. */
 export function stageFor(temp: number): number {
   let s = 0;

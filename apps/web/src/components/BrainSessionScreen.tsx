@@ -18,8 +18,8 @@ import { AnswerInput } from './AnswerInput';
 import { CountdownBar } from './CountdownBar';
 import { BrainMeter } from './BrainMeter';
 import { GameBar } from './GameBar';
-import { Embers } from './Embers';
-import { WorldBackdrop, WORLD_SCALE } from './WorldBackdrop';
+import { PixelWorld } from './PixelWorld';
+import { brainTemp } from '../pixelworld/stages';
 import { useT } from '../i18n';
 
 export interface BrainSessionScreenProps {
@@ -121,7 +121,7 @@ export function BrainSessionScreen({
     return (
       <>
         {bar}
-        <Embers heat={0.15} />
+        <PixelWorld temp={0} ambient={false} />
         <main className="summary panel-screen" data-testid="intro">
           <h1>{t('intro.brain.title')}</h1>
           <p className="lead">
@@ -151,8 +151,7 @@ export function BrainSessionScreen({
     return (
       <>
         {bar}
-        <WorldBackdrop heat={unlimited ? pct(banked) / 100 : banked / WORLD_SCALE} />
-        <Embers heat={Math.min(1, banked / goal)} />
+        <PixelWorld temp={brainTemp(unlimited ? pct(banked) / 100 : banked / goal)} ambient={false} />
         <main className="summary" data-testid="brain-summary">
           <h1 className={`brain-verdict${won ? ' won' : ''}`} data-testid="brain-verdict">
             {won ? t('brain.won') : t('brain.notyet')}
@@ -234,8 +233,7 @@ export function BrainSessionScreen({
   return (
     <>
       {bar}
-      <WorldBackdrop heat={unlimited ? pct(total) / 100 : total / WORLD_SCALE} />
-      <Embers heat={Math.min(1, total / goal)} />
+      <PixelWorld temp={brainTemp(unlimited ? pct(total) / 100 : total / goal)} muted={soundOff} />
       <div className="session brain-session" data-testid="session-root">
         <div className="session-main">
           <div className="hud">

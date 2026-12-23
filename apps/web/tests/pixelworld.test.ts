@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { BIG_STAGES, STAGE_TEMPS, stageFor, worldTemp } from '../src/pixelworld/stages';
+import { BIG_STAGES, brainTemp, STAGE_TEMPS, stageFor, worldTemp } from '../src/pixelworld/stages';
 import { drawScene, hash, WORLD_H } from '../src/pixelworld/scene';
 import {
   ASH, BONES, PAL_ASH, PAL_BONES, PAL_PENGUIN, PAL_PENGUIN_HOT, PENGUIN_A, PENGUIN_B, PENGUIN_H, PENGUIN_HOT_A, PENGUIN_W,
@@ -24,6 +24,14 @@ describe('paliers du décor Boiling', () => {
       expect(stageFor(worldTemp(rounds * 100, rounds))).toBe(9);
     }
     expect(worldTemp(412, 7)).toBe(412); // la partie du jour ne change pas
+  });
+
+  it('Brain : banquise cerveau vide, enfer avant qu’il soit plein, borné au-delà de l’objectif', () => {
+    expect(stageFor(brainTemp(0))).toBe(0);
+    expect(stageFor(brainTemp(0.5))).toBe(7);
+    expect(stageFor(brainTemp(0.8))).toBe(9);
+    expect(brainTemp(1.4)).toBe(700);
+    expect(brainTemp(-1)).toBe(0);
   });
 
   it('secousse et flash : 100 °C, 450 °C et 550 °C', () => {

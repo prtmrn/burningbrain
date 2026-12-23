@@ -8,9 +8,8 @@
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
-import { Embers } from './Embers';
 import { PixelWorld } from './PixelWorld';
-import { worldTemp } from '../pixelworld/stages';
+import { brainTemp, worldTemp } from '../pixelworld/stages';
 import { storedMuted, useSoundPref } from '../hooks/useSoundPref';
 import { CountdownBar } from './CountdownBar';
 import { BrainMeter } from './BrainMeter';
@@ -296,11 +295,14 @@ export function MultiRoom({ code }: { code: string }) {
   return (
     <>
       {bar}
-      {state.mode === 'brain' ? (
-        <Embers heat={phase.kind === 'answering' ? 0.6 : 0.25} />
-      ) : (
-        <PixelWorld temp={worldTemp(state.ranking.find((r) => r.playerId === state.me)?.score ?? 0, state.rounds)} muted={soundOff} />
-      )}
+      <PixelWorld
+        temp={
+          state.mode === 'brain'
+            ? brainTemp(brainUnlimited ? pctOfTotal(myTotal) / 100 : myTotal / (state.brainGoal ?? 500))
+            : worldTemp(state.ranking.find((r) => r.playerId === state.me)?.score ?? 0, state.rounds)
+        }
+        muted={soundOff}
+      />
       <main className="summary" data-testid="multi-room">
         {error && <p className="feedback rejected" role="alert">{error}</p>}
 
@@ -353,12 +355,11 @@ export function MultiRoom({ code }: { code: string }) {
               </ol>
             )}
             <h2 className="prompt-text">{state.current.text}</h2>
-            {brainUnlimited && <BrainMeter value={pctOfTotal(myTotal)} goal={100} percent />}
-            <p className="lead" data-testid="multi-brain-total">
-              {brainUnlimited
-                ? `${formatPercent(pctOfTotal(myTotal), lang)} %`
-                : t('multi.brain.total', { total: myTotal, goal: state.brainGoal ?? 500 })}
-            </p>
+            <BrainMeter
+              value={brainUnlimited ? pctOfTotal(myTotal) : myTotal}
+              goal={brainUnlimited ? 100 : state.brainGoal ?? 500}
+              percent={brainUnlimited}
+            />
             <form onSubmit={submit} className="answer-row">
               <input
                 type="text"

@@ -64,7 +64,7 @@ export function BrainMeter({
           </>
         ) : (
           <>
-            <strong>{value}</strong> / {goal} neurones
+            <strong>{value}</strong>{t('brain.hud', { total: '', goal })}
           </>
         )}
       </p>

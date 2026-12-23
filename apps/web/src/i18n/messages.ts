@@ -225,7 +225,6 @@ export const MESSAGES: Record<string, Entry> = {
   'multi.pass.waiting': { fr: 'Tu passes cette question. En attente des autres joueurs ({n}/{total}).', en: 'You pass this question. Waiting for the other players ({n}/{total}).', es: 'Pasas esta pregunta. Esperando a los demás jugadores ({n}/{total}).' },
   'multi.showscores': { fr: 'Voir les points des autres joueurs', en: 'Show other players’ points', es: 'Ver los puntos de los demás jugadores' },
   'multi.v.duplicate': { fr: 'Déjà compté.', en: 'Already counted.', es: 'Ya contada.' },
-  'multi.brain.total': { fr: '{total} / {goal} neurones', en: '{total} / {goal} neurons', es: '{total} / {goal} neuronas' },
   'multi.brain.yours': { fr: 'Tes réponses', en: 'Your answers', es: 'Tus respuestas' },
   'multi.brain.goal': { fr: 'Objectif : {goal} neurones', en: 'Goal: {goal} neurons', es: 'Objetivo: {goal} neuronas' },
   'multi.winner': { fr: '{name} a atteint l’objectif !', en: '{name} reached the goal!', es: '¡{name} alcanzó el objetivo!' },
