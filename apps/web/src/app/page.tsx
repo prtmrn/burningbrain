@@ -10,8 +10,9 @@ import { dateLoc, dayNumber } from '@hotbrain/engine';
 import { hotbrainConfig } from '../config';
 import { createLocalStorageKV } from '../state/local-storage-kv';
 import { dailyStatus, getStats } from '../state/stats-store';
-import { isOver } from '../familles/game';
-import { loadFamilles } from '../state/familles-store';
+import { isOver as famillesOver } from '../familles/game';
+import { isOver as enversOver } from '../envers/game';
+import { enversStore, famillesStore, type PuzzleStore } from '../state/puzzle-store';
 import { usePrefs } from '../hooks/usePrefs';
 import { StreakBadge } from '../components/StreakBadge';
 import { BrainStage } from '../components/BrainStage';
@@ -47,14 +48,16 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
   const hotStatus = dailyStatus(kv, 'hot', 'general', today, hotbrainConfig);
   const brainStatus = dailyStatus(kv, 'brain', 'general', today, hotbrainConfig);
 
-  const grid = loadFamilles().daily[lang];
-  const gridPlayed = grid?.day === dayNumber(nowWall, hotbrainConfig) && isOver(grid.game);
+  const puzzlePlayed = <G,>(store: PuzzleStore<G>, over: (g: G) => boolean): boolean => {
+    const d = store.load().daily[lang];
+    return d?.day === dayNumber(nowWall, hotbrainConfig) && over(d.game);
+  };
 
-  const daily = (mode: 'boiling' | 'brain' | 'familles', played: boolean) =>
+  const daily = (mode: 'boiling' | 'brain' | 'familles' | 'envers', played: boolean) =>
     played ? (
       <span className="btn done" data-testid={`play-${mode}-done`}>{t('home.done')}</span>
     ) : (
-      <Link href={mode === 'familles' ? '/familles' : `/${mode}/daily`} className="btn" data-testid={`play-${mode}`}>{t('home.daily')}</Link>
+      <Link href={mode === 'boiling' || mode === 'brain' ? `/${mode}/daily` : `/${mode}`} className="btn" data-testid={`play-${mode}`}>{t('home.daily')}</Link>
     );
 
   return (
@@ -87,7 +90,11 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
           </GameRow>
           <GameRow title={t('fam.title')} desc={t('home.familles.desc')}>
             <Link href="/familles?libre=1" className="btn secondary" data-testid="play-familles-free">{t('home.classic')}</Link>
-            {daily('familles', gridPlayed)}
+            {daily('familles', puzzlePlayed(famillesStore, famillesOver))}
+          </GameRow>
+          <GameRow title={t('env.title')} desc={t('home.envers.desc')}>
+            <Link href="/envers?libre=1" className="btn secondary" data-testid="play-envers-free">{t('home.classic')}</Link>
+            {daily('envers', puzzlePlayed(enversStore, enversOver))}
           </GameRow>
           <GameRow title={t('home.themes')} desc={t('home.themes.desc')}>
             <Link href="/themes" className="btn secondary" data-testid="choose-theme">{t('home.choose')}</Link>

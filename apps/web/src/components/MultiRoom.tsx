@@ -11,9 +11,7 @@ import { GameBar } from './GameBar';
 import { Embers } from './Embers';
 import { PixelWorld } from './PixelWorld';
 import { worldTemp } from '../pixelworld/stages';
-import { useSoundPref } from '../hooks/useSoundPref';
-import { createLocalStorageKV } from '../state/local-storage-kv';
-import { loadPrefs } from '../state/prefs-store';
+import { storedMuted, useSoundPref } from '../hooks/useSoundPref';
 import { CountdownBar } from './CountdownBar';
 import { BrainMeter } from './BrainMeter';
 import { formatPercent, percentOf } from '../percent';
@@ -92,15 +90,6 @@ function nextPollMs(s: RoomState): number {
   const p = s.phase;
   const end = p.kind === 'countdown' ? p.startsAt : p.kind === 'preview' || p.kind === 'answering' ? p.endsAt : Infinity;
   return Math.max(250, Math.min(POLL_MS[p.kind], end - s.now + 50));
-}
-
-/** Préférence « son coupé » enregistrée (faux si le stockage est indisponible). */
-function storedMuted(): boolean {
-  try {
-    return loadPrefs(createLocalStorageKV(window.localStorage)).muted;
-  } catch {
-    return false;
-  }
 }
 
 export function MultiRoom({ code }: { code: string }) {

@@ -5,51 +5,32 @@
 // au hasard (/familles?libre=1). La partie en cours survit au rechargement.
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useState } from 'react';
-import { dayNumber, fisherYatesShuffle } from '@hotbrain/engine';
-import { hotbrainConfig } from '../config';
+import { fisherYatesShuffle } from '@hotbrain/engine';
 import { GameBar } from './GameBar';
 import { ShareButton } from './ShareButton';
 import { resetLabel } from './GamePlay';
-import { useT, type Lang } from '../i18n';
+import { usePuzzle } from '../hooks/usePuzzle';
+import { useT } from '../i18n';
 import { POOL } from '../familles/pool';
-import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, isOver, isWon, newGame, remaining, submit, type Family, type Game, type Outcome } from '../familles/game';
-import { loadFamilles, saveFamilles, type FamillesSave } from '../state/familles-store';
-
-const freeGame = (lang: Lang): Game => newGame(buildPuzzle(POOL[lang], Math.random));
+import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, isOver, isWon, newGame, remaining, submit, type Family, type Outcome } from '../familles/game';
+import { famillesStore } from '../state/puzzle-store';
 
 export function Familles() {
   const [t, lang] = useT();
-  const [save, setSave] = useState<FamillesSave | null>(null);
-  const [free, setFree] = useState(false);
+  const puzzle = usePuzzle(famillesStore, lang, {
+    daily: (day) => newGame(dailyPuzzle(POOL[lang], day)),
+    free: () => newGame(buildPuzzle(POOL[lang], Math.random)),
+    isOver,
+  });
   const [picked, setPicked] = useState<string[]>([]);
   const [last, setLast] = useState<{ outcome: Outcome; n: number } | null>(null);
-  const day = dayNumber(Date.now(), hotbrainConfig);
-
-  // Reprend la grille en cours dans cette langue, ou en prépare une.
   useEffect(() => {
-    const s = loadFamilles();
-    const wantsFree = new URLSearchParams(window.location.search).has('libre');
-    const daily = s.daily[lang]?.day === day ? s.daily[lang] : { day, game: newGame(dailyPuzzle(POOL[lang], day)) };
-    const current = s.free[lang];
-    setFree(wantsFree);
     setPicked([]);
     setLast(null);
-    setSave({
-      daily: { ...s.daily, [lang]: daily },
-      free: wantsFree && (!current || isOver(current)) ? { ...s.free, [lang]: freeGame(lang) } : s.free,
-    });
-    // `day` n'est lu qu'à l'ouverture : passer minuit ne retire pas la grille en cours.
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [lang]);
-  useEffect(() => {
-    if (save) saveFamilles(save);
-  }, [save]);
+  if (!puzzle) return null;
+  const { game, free, day, setGame } = puzzle;
 
-  const game = free ? save?.free[lang] : save?.daily[lang]?.game;
-  if (!save || !game) return null;
-
-  const setGame = (g: Game): void =>
-    setSave(free ? { ...save, free: { ...save.free, [lang]: g } } : { ...save, daily: { ...save.daily, [lang]: { ...save.daily[lang]!, game: g } } });
   const toggle = (w: string): void => {
     setLast(null);
     setPicked(picked.includes(w) ? picked.filter((p) => p !== w) : picked.length < 4 ? [...picked, w] : picked);
@@ -61,9 +42,7 @@ export function Familles() {
     if (r.outcome === 'found' || isOver(r.game)) setPicked([]);
   };
   const next = (): void => {
-    window.history.replaceState(null, '', '/familles?libre=1');
-    setSave({ ...save, free: { ...save.free, [lang]: freeGame(lang) } });
-    setFree(true);
+    puzzle.next();
     setPicked([]);
     setLast(null);
   };
@@ -72,12 +51,11 @@ export function Familles() {
   const won = isWon(game);
   const found = game.found.map((l) => game.puzzle.groups[l - 1]!);
   const left = MAX_MISTAKES - game.missed.length;
-  const dayShown = save.daily[lang]!.day;
   const message = last && last.outcome !== 'found' ? t(`fam.${last.outcome}`) : '';
 
   return (
     <>
-      <GameBar icon="familles" title={t('fam.title')} subtitle={free ? t('fam.free') : t('fam.day', { day: dayShown })} />
+      <GameBar icon="familles" title={t('fam.title')} subtitle={free ? t('fam.free') : t('fam.day', { day })} />
       <main className="fam" data-testid={over ? 'fam-end' : 'fam-play'}>
         <h1>{over ? t(won ? 'fam.won' : 'fam.lost') : t('fam.lead')}</h1>
         {found.map((f) => (
@@ -119,7 +97,7 @@ export function Familles() {
             </p>
             <div className="fam-actions">
               {!free && (
-                <ShareButton text={`${t('fam.title')} · ${t('fam.day', { day: dayShown })}\n${t('fam.score', { found: found.length, missed: game.missed.length })}\n${window.location.origin}/familles`} />
+                <ShareButton text={`${t('fam.title')} · ${t('fam.day', { day })}\n${t('fam.score', { found: found.length, missed: game.missed.length })}\n${window.location.origin}/familles`} />
               )}
               <button type="button" className={free ? '' : 'secondary'} onClick={next} data-testid="fam-next">{t('fam.next')}</button>
             </div>

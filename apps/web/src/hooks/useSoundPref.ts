@@ -17,3 +17,12 @@ export function useSoundPref(initialMuted: boolean): [boolean, () => void] {
   };
   return [soundOff, toggle];
 }
+
+/** Préférence « son coupé » enregistrée (faux si le stockage est indisponible). */
+export function storedMuted(): boolean {
+  try {
+    return loadPrefs(createLocalStorageKV(window.localStorage)).muted;
+  } catch {
+    return false;
+  }
+}

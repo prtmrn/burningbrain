@@ -3,10 +3,11 @@
 // Ajouter un jeu ici suffit pour qu'il soit recommandé dans /multi.
 // ─────────────────────────────────────────────────────────────
 import { MAX_PLAYERS as INFILTRE_MAX, MIN_PLAYERS as INFILTRE_MIN } from './infiltre/game';
+import { MAX_PLAYERS as BOMBE_MAX, MIN_PLAYERS as BOMBE_MIN } from './bombe/game';
 import { MAX_PLAYERS as ROOM_MAX } from './server/multi/phase';
 
 export interface GroupGame {
-  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles';
+  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe';
   /** Nombres de joueurs acceptés. */
   min: number;
   max: number;
@@ -19,6 +20,7 @@ export interface GroupGame {
 /** À intérêt égal, l'ordre de cette liste décide. */
 export const GROUP_GAMES: readonly GroupGame[] = [
   { id: 'infiltre', min: INFILTRE_MIN, max: INFILTRE_MAX, best: [5, 10], onePhone: true, href: (n) => (n === null ? '/infiltre' : `/infiltre?joueurs=${n}`) },
+  { id: 'bombe', min: BOMBE_MIN, max: BOMBE_MAX, best: [2, 12], onePhone: true, href: (n) => (n === null ? '/bombe' : `/bombe?joueurs=${n}`) },
   { id: 'multi-hot', min: 2, max: ROOM_MAX, best: [2, 8], onePhone: false, href: () => '/multi/salon' },
   { id: 'multi-brain', min: 2, max: ROOM_MAX, best: [2, 4], onePhone: false, href: () => '/multi/salon?mode=brain' },
   { id: 'familles', min: 2, max: 4, best: [2, 2], onePhone: true, href: () => '/familles' },

@@ -53,3 +53,28 @@ for (const src of files) {
   count++;
 }
 console.log(`\n${count} banque(s) publiée(s).`);
+
+// ── Fichier léger pour La Bombe et À l'envers (express-<langue>.v1.json) ──
+// Par question : le texte sans « Nomme », jusqu'à 3 réponses par palier de la
+// plus rare à la plus connue, et les questions trop proches pour servir de
+// mauvaise réponse (elles acceptent aussi au moins deux de ces réponses).
+const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g, '');
+for (const [lang, file] of [['fr', 'general'], ['en', 'general-en'], ['es', 'general-es']]) {
+  const manifest = JSON.parse(readFileSync(join(outDir, 'manifest.json'), 'utf8'));
+  const bank = JSON.parse(readFileSync(join(outDir, `${file}.v${manifest[file].contentVersion}.json`), 'utf8'));
+  const picked = bank.prompts.filter((p) => p.difficulty !== 'hard').flatMap((p) => {
+    const entries = bank.sheets[p.id].entries;
+    const of = (tier) => entries.filter((e) => e.tier === tier).slice(0, 3).map((e) => e.answer[0].toUpperCase() + e.answer.slice(1));
+    const clues = [of('t5').length ? of('t5') : of('t6'), of('t4'), of('t3'), of('t2'), of('t1')];
+    if (clues.some((c) => c.length === 0)) return [];
+    const text = p.text.replace(/^(Nomme|Name|Nombra a|Nombra) /, '');
+    const known = new Set(entries.flatMap((e) => [e.answer, ...e.aliases].map(norm)));
+    return [{ id: p.id, text: text[0].toUpperCase() + text.slice(1), easy: p.difficulty === 'easy' && entries.length >= 40, clues, known }];
+  }).filter((p, i, all) => all.findIndex((o) => o.text === p.text) === i); // la banque a quelques questions en double
+  const prompts = picked.map(({ known, ...p }, i) => ({
+    ...p,
+    near: picked.flatMap((o, j) => (j !== i && p.clues.flat().filter((a) => o.known.has(norm(a))).length >= 2 ? [j] : [])),
+  }));
+  writeFileSync(join(outDir, `express-${lang}.v1.json`), JSON.stringify(prompts));
+  console.log(`✓ express-${lang}.v1.json (${prompts.length} questions, ${prompts.filter((p) => p.easy).length} pour La Bombe)`);
+}

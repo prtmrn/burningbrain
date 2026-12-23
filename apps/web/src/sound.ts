@@ -62,3 +62,15 @@ export function playMiss(muted: boolean): void {
   if (muted) return;
   blip(160, 0.4, 'sawtooth', 0.03);
 }
+
+/** La Bombe : tic-tac. */
+export function playTick(muted: boolean): void {
+  if (muted) return;
+  blip(1200, 0.04, 'square', 0.05);
+}
+
+/** La Bombe : explosion. */
+export function playBoom(muted: boolean): void {
+  if (muted) return;
+  [110, 70, 45].forEach((f, i) => blip(f, 0.7, 'sawtooth', 0.16, i * 0.07));
+}

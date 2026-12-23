@@ -17,8 +17,8 @@ const KEY = 'boilingbrain:infiltre:v1';
 export const DEFAULT_SAVE: InfiltreSave = { names: ['', '', '', ''], infiltres: 1, amnesique: true, seen: {}, game: null };
 
 /** Ajuste la liste au nombre annoncé sur l'accueil, sans jamais effacer un nom saisi. */
-export function fitNames(names: string[], wanted: number): string[] {
-  if (!Number.isInteger(wanted) || wanted < MIN_PLAYERS || wanted > MAX_PLAYERS) return names;
+export function fitNames(names: string[], wanted: number, min = MIN_PLAYERS, max = MAX_PLAYERS): string[] {
+  if (!Number.isInteger(wanted) || wanted < min || wanted > max) return names;
   const kept = names.filter((n) => n.trim() !== '');
   return [...kept, ...Array<string>(Math.max(0, wanted - kept.length)).fill('')];
 }

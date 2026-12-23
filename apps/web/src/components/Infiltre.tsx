@@ -8,6 +8,7 @@
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
+import { PlayerNames, hasDuplicate } from './PlayerNames';
 import { useT } from '../i18n';
 import { PAIRS } from '../infiltre/pairs';
 import {
@@ -98,9 +99,7 @@ function Setup({ save, onChange, onStart }: { save: InfiltreSave; onChange(s: In
   const { names } = save;
   const setup = clampSetup(names.length, save.infiltres, save.amnesique);
   const max = maxIntrus(names.length);
-  const typed = names.map((n) => n.trim().toLowerCase()).filter(Boolean);
-  const duplicate = new Set(typed).size !== typed.length;
-  const setNames = (next: string[]): void => onChange({ ...save, names: next });
+  const duplicate = hasDuplicate(names);
 
   return (
     <form
@@ -120,39 +119,7 @@ function Setup({ save, onChange, onStart }: { save: InfiltreSave; onChange(s: In
         </ol>
       </details>
 
-      <section className="setup-group">
-        <h2>{t('inf.players', { n: names.length })}</h2>
-        <ul className="inf-names">
-          {names.map((name, i) => (
-            <li key={i}>
-              <input
-                type="text"
-                value={name}
-                maxLength={16}
-                placeholder={t('inf.player', { n: i + 1 })}
-                aria-label={t('inf.player', { n: i + 1 })}
-                autoComplete="off"
-                onChange={(e) => setNames(names.map((n, k) => (k === i ? e.target.value : n)))}
-                onKeyDown={(e) => {
-                  if (e.key !== 'Enter') return;
-                  e.preventDefault(); // Entrée passe au nom suivant, sans lancer la partie
-                  e.currentTarget.closest('li')?.nextElementSibling?.querySelector('input')?.focus();
-                }}
-              />
-              {names.length > MIN_PLAYERS && (
-                <button type="button" className="secondary" aria-label={t('inf.remove', { name: name.trim() || t('inf.player', { n: i + 1 }) })} onClick={() => setNames(names.filter((_, k) => k !== i))}>
-                  ×
-                </button>
-              )}
-            </li>
-          ))}
-        </ul>
-        {names.length < MAX_PLAYERS && (
-          <button type="button" className="secondary" onClick={() => setNames([...names, ''])} data-testid="inf-add">
-            {t('inf.add')}
-          </button>
-        )}
-      </section>
+      <PlayerNames names={names} min={MIN_PLAYERS} max={MAX_PLAYERS} onChange={(next) => onChange({ ...save, names: next })} />
 
       {max > 1 && (
         <section className="setup-group">
