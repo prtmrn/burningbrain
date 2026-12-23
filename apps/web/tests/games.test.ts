@@ -16,11 +16,13 @@ describe('recommend', () => {
   });
 
   it('classe du plus au moins pertinent', () => {
-    expect(ids(2)).toEqual(['bombe', 'multi-hot', 'multi-brain', 'familles']);
-    expect(ids(4)).toEqual(['bombe', 'multi-hot', 'multi-brain', 'infiltre', 'familles']);
-    expect(ids(6)).toEqual(['infiltre', 'bombe', 'multi-hot', 'multi-brain']);
-    expect(ids(12)).toEqual(['bombe', 'infiltre']);
-    expect(recommend(4).map((r) => r.ideal)).toEqual([true, true, true, false, false]);
+    for (let n = MIN_GROUP; n <= MAX_GROUP; n++) {
+      const ideal = recommend(n).map((r) => r.ideal);
+      expect(ideal[0], `${n} joueurs`).toBe(true);
+      expect(ideal, `${n} joueurs`).toEqual([...ideal].sort((x, y) => Number(y) - Number(x)));
+    }
+    expect(ids(2)).not.toContain('loup');
+    expect(ids(12).slice(0, 2)).toEqual(['loup', 'bombe']);
     expect(recommend(null)).toHaveLength(GROUP_GAMES.length);
   });
 

@@ -4,10 +4,17 @@
 // ─────────────────────────────────────────────────────────────
 import { MAX_PLAYERS as INFILTRE_MAX, MIN_PLAYERS as INFILTRE_MIN } from './infiltre/game';
 import { MAX_PLAYERS as BOMBE_MAX, MIN_PLAYERS as BOMBE_MIN } from './bombe/game';
+import { MAX_PLAYERS as ONDE_MAX, MIN_PLAYERS as ONDE_MIN } from './onde/game';
+import { MAX_PLAYERS as CAMELEON_MAX, MIN_PLAYERS as CAMELEON_MIN } from './cameleon/game';
+import { MAX_PLAYERS as DEFINITION_MAX, MIN_PLAYERS as DEFINITION_MIN } from './definition/game';
+import { MAX_PLAYERS as ENCHERES_MAX, MIN_PLAYERS as ENCHERES_MIN } from './encheres/game';
+import { MAX_PLAYERS as LOUP_MAX, MIN_PLAYERS as LOUP_MIN } from './loup/game';
+import { MAX_PLAYERS as FRISE_MAX, MIN_PLAYERS as FRISE_MIN } from './frise/game';
+import { MAX_PLAYERS as TOUTPILE_MAX, MIN_PLAYERS as TOUTPILE_MIN } from './toutpile/game';
 import { MAX_PLAYERS as ROOM_MAX } from './server/multi/phase';
 
 export interface GroupGame {
-  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe';
+  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe' | 'onde' | 'cameleon' | 'definition' | 'encheres' | 'loup' | 'frise' | 'toutpile';
   /** Nombres de joueurs acceptés. */
   min: number;
   max: number;
@@ -17,10 +24,20 @@ export interface GroupGame {
   href(players: number | null): string;
 }
 
+/** `joueurs` ouvre aussi la version de groupe des jeux qui se jouent seul. */
+const onPhone = (path: string) => (n: number | null): string => `/${path}?joueurs=${n ?? ''}`;
+
 /** À intérêt égal, l'ordre de cette liste décide. */
 export const GROUP_GAMES: readonly GroupGame[] = [
-  { id: 'infiltre', min: INFILTRE_MIN, max: INFILTRE_MAX, best: [5, 10], onePhone: true, href: (n) => (n === null ? '/infiltre' : `/infiltre?joueurs=${n}`) },
-  { id: 'bombe', min: BOMBE_MIN, max: BOMBE_MAX, best: [2, 12], onePhone: true, href: (n) => (n === null ? '/bombe' : `/bombe?joueurs=${n}`) },
+  { id: 'infiltre', min: INFILTRE_MIN, max: INFILTRE_MAX, best: [5, 10], onePhone: true, href: onPhone('infiltre') },
+  { id: 'loup', min: LOUP_MIN, max: LOUP_MAX, best: [8, 12], onePhone: true, href: onPhone('loup') },
+  { id: 'onde', min: ONDE_MIN, max: ONDE_MAX, best: [4, 8], onePhone: true, href: onPhone('onde') },
+  { id: 'cameleon', min: CAMELEON_MIN, max: CAMELEON_MAX, best: [4, 8], onePhone: true, href: onPhone('cameleon') },
+  { id: 'definition', min: DEFINITION_MIN, max: DEFINITION_MAX, best: [4, 6], onePhone: true, href: onPhone('definition') },
+  { id: 'encheres', min: ENCHERES_MIN, max: ENCHERES_MAX, best: [2, 6], onePhone: true, href: onPhone('encheres') },
+  { id: 'toutpile', min: TOUTPILE_MIN, max: TOUTPILE_MAX, best: [2, 8], onePhone: true, href: onPhone('toutpile') },
+  { id: 'frise', min: FRISE_MIN, max: FRISE_MAX, best: [2, 4], onePhone: true, href: onPhone('frise') },
+  { id: 'bombe', min: BOMBE_MIN, max: BOMBE_MAX, best: [2, 12], onePhone: true, href: onPhone('bombe') },
   { id: 'multi-hot', min: 2, max: ROOM_MAX, best: [2, 8], onePhone: false, href: () => '/multi/salon' },
   { id: 'multi-brain', min: 2, max: ROOM_MAX, best: [2, 4], onePhone: false, href: () => '/multi/salon?mode=brain' },
   { id: 'familles', min: 2, max: 4, best: [2, 2], onePhone: true, href: () => '/familles' },

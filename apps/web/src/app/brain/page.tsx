@@ -6,7 +6,7 @@ export default function BrainGallery() {
   return (
     <main className="summary">
       <h1>Le cerveau, de calme à fusion</h1>
-      <div className="theme-grid">
+      <div className="inf-choices">
         {[0.05, 0.35, 0.7, 0.95].map((h) => (
           <div key={h} style={{ '--heat': String(h) } as React.CSSProperties}>
             <BrainStage heat={h} />

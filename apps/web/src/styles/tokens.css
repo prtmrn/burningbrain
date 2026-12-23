@@ -1169,3 +1169,96 @@ button.link:disabled { visibility: hidden; }
   .infiltre .inf-choices { width: 100%; }
   .infiltre { overflow-x: clip; }
 }
+
+/* ═════════ Jeux ajoutés : Longueur d'onde, Caméléon, Définition, Enchères, Frise, Tout pile, Mot mystère ═════════ */
+.infiltre textarea { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.1rem; padding: 0.7rem 0.9rem; resize: none; color: var(--text); background: #101012; border: 1px solid var(--line-strong); border-radius: var(--radius); }
+
+.onde { width: 100%; max-width: 560px; margin: 1.6rem auto; }
+.onde-ends { display: flex; justify-content: space-between; gap: 1rem; font-size: 1.15rem; margin-bottom: 0.7rem; }
+.onde-ends :last-child { text-align: right; }
+.onde-bar { position: relative; height: 4.2rem; background: var(--bg-raised); border-radius: var(--radius); }
+.onde-band { position: absolute; top: 0; bottom: 0; background: color-mix(in srgb, var(--accent) 22%, var(--bg-raised)); }
+.onde-band.b2 { background: color-mix(in srgb, var(--accent) 42%, var(--bg-raised)); }
+.onde-band.b3 { background: color-mix(in srgb, var(--accent) 66%, var(--bg-raised)); }
+.onde-band.b4 { background: var(--accent); }
+.onde-target, .onde-cursor { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: #0e0e10; }
+.onde-cursor { top: -0.6rem; bottom: -0.6rem; width: 6px; margin-left: -3px; border-radius: 3px; background: var(--text); }
+.onde-bar input { -webkit-appearance: none; appearance: none; position: absolute; inset: 0; left: -1.4rem; width: calc(100% + 2.8rem); height: 100%; margin: 0; background: none; cursor: grab; touch-action: none; }
+.onde-bar input::-webkit-slider-thumb { -webkit-appearance: none; width: 2.8rem; height: 5.2rem; border: 0; background: linear-gradient(var(--text), var(--text)) center / 8px 100% no-repeat; }
+.onde-bar input::-moz-range-thumb { width: 2.8rem; height: 5.2rem; border: 0; border-radius: 0; background: linear-gradient(var(--text), var(--text)) center / 8px 100% no-repeat; }
+
+.cam { width: 100%; max-width: 560px; margin: 0.4rem auto; }
+.cam h2 { margin: 0 0 0.5rem; font-family: var(--font-body); font-size: 1rem; font-weight: 600; color: var(--text-dim); }
+.cam ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.35rem; }
+.cam li { display: flex; align-items: center; justify-content: center; min-height: 2.7rem; padding: 0.15rem 0.25rem; font-size: 0.95rem; line-height: 1.1; font-weight: 600; text-align: center; overflow-wrap: anywhere; background: var(--bg-raised); border-radius: var(--radius); }
+.cam li.on { background: var(--accent); color: #0e0e10; }
+.cam li:has(button) { padding: 0; background: none; }
+.cam li button { width: 100%; min-height: 2.9rem; padding: 0.15rem 0.25rem; font-size: 0.95rem; line-height: 1.1; overflow-wrap: anywhere; }
+
+.def-list { list-style: none; margin: 0.6rem auto; padding: 0; width: 100%; max-width: 560px; display: grid; gap: 0.45rem; }
+.def-list li, .def-list button { display: block; width: 100%; box-sizing: border-box; padding: 0.7rem 0.9rem; text-align: left; font-weight: 500; font-size: 1rem; line-height: 1.3; overflow-wrap: anywhere; }
+.def-list li { background: var(--bg-raised); border-radius: var(--radius); }
+.def-list li.truth { background: var(--accent); color: #0e0e10; }
+.def-list small { display: block; margin-top: 0.25rem; color: var(--text-dim); }
+.def-list .truth small { color: inherit; }
+
+.stepper { display: flex; align-items: center; justify-content: center; gap: 1rem; margin: 1rem 0 0; }
+.stepper button { width: 3.4rem; height: 3.4rem; padding: 0; font-size: 1.6rem; }
+.stepper output { min-width: 4.5rem; font-family: var(--font-pixel); font-size: 2.4rem; }
+.encheres-count { margin: 0.4rem 0; font-family: var(--font-pixel); font-size: clamp(3rem, 16vw, 5rem); line-height: 1; }
+.encheres-count span { font-size: 0.45em; color: var(--text-dim); }
+
+.frise-card { position: sticky; top: var(--bar, 3.7rem); z-index: 4; padding: 0.7rem 0.9rem; background: var(--bg-card); border: 1px solid var(--line-strong); border-radius: var(--radius-card); }
+.frise-card p { margin: 0; color: var(--text-dim); font-size: 0.95rem; }
+.frise-card h1, .fam .frise-card h1 { margin: 0.15rem 0; font-family: var(--font-body); font-size: 1.3rem; font-weight: 700; line-height: 1.2; }
+.frise-line { list-style: none; width: 100%; max-width: 560px; margin: 0.6rem auto; padding: 0; text-align: left; display: grid; gap: 0.35rem; }
+.frise-line li { padding: 0.5rem 0.8rem; background: var(--bg-raised); border-radius: var(--radius); line-height: 1.3; scroll-margin-top: 9rem; }
+.frise-line li strong { color: var(--accent); margin-right: 0.3rem; }
+.frise-line li.new { outline: 2px solid var(--accent); }
+.frise-line li.wrong { outline-color: var(--err); }
+.frise-line li.slot { padding: 0; background: none; }
+.frise-line .slot button { width: 100%; min-height: 2.75rem; padding: 0.2rem; font-size: 0.95rem; font-weight: 500; border-style: dashed; color: var(--text-dim); }
+.fam-status strong.wrong { color: var(--err); }
+
+.fam .tp-question { font-family: var(--font-body); font-size: clamp(1.4rem, 6vw, 2rem); font-weight: 700; line-height: 1.2; margin: 1rem 0 1.4rem; }
+.tp-answer, .fam h1.tp-answer { margin: 0.4rem 0; font-family: var(--font-pixel); font-size: clamp(2.4rem, 12vw, 4rem); line-height: 1.1; color: var(--accent); overflow-wrap: anywhere; }
+.env-recap b { white-space: nowrap; }
+.bom-lives .win { color: var(--accent); font-weight: 700; }
+.infiltre .answer-row { width: 100%; max-width: 420px; margin: 0.4rem auto; }
+
+.mys-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.3rem; }
+.mys-list li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0.8rem; border-radius: var(--radius); background: var(--bg-raised); font-weight: 600; }
+.mys-list li span:last-child { flex: none; font-variant-numeric: tabular-nums; }
+.mys-list .cold { color: var(--text-dim); font-weight: 500; }
+.mys-list .warm { background: color-mix(in srgb, var(--accent) 24%, #0e0e10); }
+.mys-list .hot { background: var(--accent); color: #0e0e10; }
+.mys-list .last { outline: 2px solid var(--text); outline-offset: -2px; }
+.mys-list small { font-weight: 500; opacity: 0.8; }
+@media (max-width: 720px) {
+  [data-testid='mystere-play'] .fam-actions { position: sticky; bottom: 0; padding: 0.5rem 0 0; background: var(--bg); }
+  .tp .fam-actions button { width: 100%; }
+}
+
+/* Accueil : nom et boutons sur une ligne, phrase dessous ; deux colonnes sur grand écran */
+.start .game-row, .start .game-row:has(.btn + .btn) { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.15rem 0.6rem; padding: 0.6rem 0; }
+.start .game-row-text { display: contents; }
+.start .game-row p { grid-area: 2 / 1 / auto / -1; margin: 0; font-size: 0.9rem; }
+.start .game-row-actions { gap: 0.4rem; }
+.start .game-row-actions .btn { flex: none; min-height: 2.6rem; box-sizing: border-box; padding: 0.3rem 0.75rem; font-size: 0.92rem; }
+@media (min-width: 1000px) {
+  .start .solo { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+  .start .solo .game-row:nth-last-child(2) { border-bottom: 0; }
+}
+@media (max-width: 380px) { .start .game-row h3 { font-size: 1.05rem; } .start .game-row-actions .btn { padding: 0.3rem 0.55rem; } }
+@media (min-width: 1000px) {
+  .start .solo .game-row h3 { font-size: 1.08rem; white-space: nowrap; }
+  .start .solo .game-row-actions .btn { padding: 0.3rem 0.6rem; font-size: 0.88rem; }
+}
+/* Partie en cours sur un seul téléphone : changer de langue l'arrêterait */
+.game-bar:has(+ .infiltre:not([data-testid$='-setup'])) .lang-switch { display: none; }
+@media (min-width: 721px) { .infiltre .inf-choices[role='radiogroup'] { grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 640px; } }
+@media (max-width: 720px) {
+  .cam ul { gap: 0.25rem; }
+  .cam li, .cam li button { padding: 0.1rem; font-size: clamp(0.7rem, 3.25vw, 0.95rem); letter-spacing: -0.02em; overflow-wrap: break-word; }
+}
+@media (max-width: 720px) { [data-testid='frise-end'] .fam-actions { position: sticky; bottom: 0; padding: 0.5rem 0 0; background: var(--bg); } }
