@@ -6,10 +6,12 @@
 // ─────────────────────────────────────────────────────────────
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
-import { dateLoc } from '@hotbrain/engine';
+import { dateLoc, dayNumber } from '@hotbrain/engine';
 import { hotbrainConfig } from '../config';
 import { createLocalStorageKV } from '../state/local-storage-kv';
 import { dailyStatus, getStats } from '../state/stats-store';
+import { isOver } from '../familles/game';
+import { loadFamilles } from '../state/familles-store';
 import { usePrefs } from '../hooks/usePrefs';
 import { StreakBadge } from '../components/StreakBadge';
 import { BrainStage } from '../components/BrainStage';
@@ -45,11 +47,14 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
   const hotStatus = dailyStatus(kv, 'hot', 'general', today, hotbrainConfig);
   const brainStatus = dailyStatus(kv, 'brain', 'general', today, hotbrainConfig);
 
-  const daily = (mode: 'boiling' | 'brain', played: boolean) =>
+  const grid = loadFamilles().daily[lang];
+  const gridPlayed = grid?.day === dayNumber(nowWall, hotbrainConfig) && isOver(grid.game);
+
+  const daily = (mode: 'boiling' | 'brain' | 'familles', played: boolean) =>
     played ? (
       <span className="btn done" data-testid={`play-${mode}-done`}>{t('home.done')}</span>
     ) : (
-      <Link href={`/${mode}/daily`} className="btn" data-testid={`play-${mode}`}>{t('home.daily')}</Link>
+      <Link href={mode === 'familles' ? '/familles' : `/${mode}/daily`} className="btn" data-testid={`play-${mode}`}>{t('home.daily')}</Link>
     );
 
   return (
@@ -79,6 +84,10 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
           <GameRow title="Brain" desc={t('home.brain.desc')}>
             <Link href="/brain/play" className="btn secondary" data-testid="play-brain-classic">{t('home.classic')}</Link>
             {daily('brain', brainStatus === 'played')}
+          </GameRow>
+          <GameRow title={t('fam.title')} desc={t('home.familles.desc')}>
+            <Link href="/familles?libre=1" className="btn secondary" data-testid="play-familles-free">{t('home.classic')}</Link>
+            {daily('familles', gridPlayed)}
           </GameRow>
           <GameRow title={t('home.themes')} desc={t('home.themes.desc')}>
             <Link href="/themes" className="btn secondary" data-testid="choose-theme">{t('home.choose')}</Link>

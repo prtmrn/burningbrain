@@ -16,11 +16,11 @@ describe('recommend', () => {
   });
 
   it('classe du plus au moins pertinent', () => {
-    expect(ids(2)).toEqual(['multi-hot', 'multi-brain']);
-    expect(ids(4)).toEqual(['multi-hot', 'multi-brain', 'infiltre']);
+    expect(ids(2)).toEqual(['multi-hot', 'multi-brain', 'familles']);
+    expect(ids(4)).toEqual(['multi-hot', 'multi-brain', 'infiltre', 'familles']);
     expect(ids(6)).toEqual(['infiltre', 'multi-hot', 'multi-brain']);
     expect(ids(12)).toEqual(['infiltre']);
-    expect(recommend(4).map((r) => r.ideal)).toEqual([true, true, false]);
+    expect(recommend(4).map((r) => r.ideal)).toEqual([true, true, false, false]);
     expect(recommend(null)).toHaveLength(GROUP_GAMES.length);
   });
 
