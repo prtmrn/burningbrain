@@ -2,6 +2,7 @@
 // validate.ts — pipeline de validation (mecaniques §B.6, §B.5.2)
 //   1. garde longueur → 2. normalize (6 étapes) → 3. rejet muet si vide
 //   → 4. exact O(1) via Map pré-calculée (answer + aliases)
+//        puis au singulier : « mules » vaut « mule », sans hésiter avec « moules »
 //   → 5. fuzzy Damerau borné, seuil 0/1/2 selon |n| ≤ 3 / ≤ 7 / ≥ 8,
 //        filtre longueur, early-exit, UNICITÉ du meilleur candidat exigée
 //        → D-21 (2026-11-11) : candidat unique = ACCEPTÉ D'OFFICE avec trace
@@ -20,7 +21,17 @@ import type { AcceptedAnswer, AnswerSheet, AnswerSheetEntry, PlayerPreferences }
 
 export interface SheetIndex {
   exact: Map<string, AnswerSheetEntry>;          // normalized → entry
+  singular: Map<string, AnswerSheetEntry | null>; // clé au singulier → entry (null : deux réponses possibles)
   keys: { key: string; entry: AnswerSheetEntry }[]; // toutes les clés (fuzzy)
+}
+
+/** Singulier approximatif, mot à mot : « feux de camp » → « feu de camp ». */
+function singularOf(key: string): string {
+  return key.replace(/([a-z]{3})[sx](?= |$)/g, '$1');
+}
+
+function lookup(n: string, index: SheetIndex): AnswerSheetEntry | undefined {
+  return index.exact.get(n) ?? index.singular.get(singularOf(n)) ?? undefined;
 }
 
 /** Construit l'index d'une feuille (answer + aliases normalisés).
@@ -28,16 +39,20 @@ export interface SheetIndex {
  *  validateur de banque (CI) garantit l'unicité en amont. */
 export function buildSheetIndex(sheet: AnswerSheet): SheetIndex {
   const exact = new Map<string, AnswerSheetEntry>();
+  const singular = new Map<string, AnswerSheetEntry | null>();
   const keys: { key: string; entry: AnswerSheetEntry }[] = [];
   for (const entry of sheet.entries) {
     for (const raw of [entry.answer, ...entry.aliases]) {
       const key = normalize(raw);
       if (key === '') continue;
       if (!exact.has(key)) exact.set(key, entry);
+      const one = singularOf(key);
+      const seen = singular.get(one);
+      singular.set(one, seen === undefined || seen === entry ? entry : null);
       keys.push({ key, entry });
     }
   }
-  return { exact, keys };
+  return { exact, singular, keys };
 }
 
 // ── Distance de Damerau-Levenshtein (OSA — transposition = 1), early-exit ──
@@ -146,7 +161,7 @@ export function validateAnswer(
   const n = normalize(input);
   if (n === '') return { kind: 'none' };                     // rejet muet
   const idx = index ?? buildSheetIndex(sheet);
-  const hit = idx.exact.get(n);
+  const hit = lookup(n, idx);
   if (hit) return { kind: 'accept', entry: hit };            // O(1)
   // D-21 : candidat fuzzy UNIQUE → accepté d'office (trace `corrected`) ;
   // préférence off → simple suggestion à confirmer.
@@ -181,7 +196,7 @@ export function validateListing(
   // la chaîne saisie — un alias d'une réponse déjà donnée = doublon.
   const alreadyGiven = new Set(currentAnswers.map((a) => a.answer));
 
-  const hit = idx.exact.get(n);
+  const hit = lookup(n, idx);
   if (hit) {
     return alreadyGiven.has(hit.answer)
       ? { kind: 'duplicate', entry: hit }

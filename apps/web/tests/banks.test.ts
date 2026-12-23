@@ -60,6 +60,7 @@ describe('contenu — validateur CI bloquant (spec §B.2)', () => {
     const version = (JSON.parse(src) as { contentVersion: number }).contentVersion;
     const pub = join(PUBLIC_DIR, `general.v${version}.json`);
     expect(existsSync(pub)).toBe(true);
-    expect(readFileSync(pub, 'utf8')).toBe(src);
+    // même contenu, sans les espaces ; comparé d'un bloc, un écart afficherait des Mo
+    expect(readFileSync(pub, 'utf8') === JSON.stringify(JSON.parse(src))).toBe(true);
   });
 });

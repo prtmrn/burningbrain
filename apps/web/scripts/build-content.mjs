@@ -7,7 +7,7 @@
 // La VALIDATION MÉTIER complète (mêmes règles que l'exécution) est assurée
 // par tests/banks.test.ts via engine/validateBanks — CI bloquante.
 // ─────────────────────────────────────────────────────────────
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -41,7 +41,7 @@ for (const src of files) {
     process.exit(1);
   }
   const out = join(outDir, `${raw.theme}.v${raw.contentVersion}.json`);
-  copyFileSync(src, out);
+  writeFileSync(out, JSON.stringify(raw)); // sans espaces : moitié moins lourd à lire sur un téléphone
   // Manifeste pour le chargeur (theme → version courante)
   const manifestPath = join(outDir, 'manifest.json');
   const manifest = existsSync(manifestPath)

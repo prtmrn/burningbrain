@@ -182,7 +182,7 @@ export const MESSAGES: Record<string, Entry> = {
   'brain.stage.aria': { fr: 'Cerveau : {label}', en: 'Brain: {label}', es: 'Cerebro: {label}' },
   'feedback.correction.maybe': { fr: 'Tu voulais peut-être dire', en: 'Did you perhaps mean', es: '¿Quizá querías decir' },
   'feedback.apply': { fr: 'Appliquer « {to} »', en: 'Apply “{to}”', es: 'Aplicar «{to}»' },
-  'feedback.rejected.retry': { fr: "« {input} » n'est pas reconnu — réessaie, le chrono tourne encore.", en: '“{input}” is not recognised — try again, the clock is still running.', es: '«{input}» no se reconoce: inténtalo, el reloj sigue corriendo.' },
+  'feedback.rejected.retry': { fr: "« {input} » n'est pas reconnu, réessaie.", en: '“{input}” is not recognised, try again.', es: '«{input}» no se reconoce, inténtalo de nuevo.' },
   'var.button': { fr: 'VAR : contester', en: 'VAR: challenge', es: 'VAR: impugnar' },
   'var.checking': { fr: 'Le VAR vérifie…', en: 'VAR is checking…', es: 'El VAR está revisando…' },
   'var.accepted': { fr: 'VAR : « {answer} » est valable ! {reason}', en: 'VAR: “{answer}” is valid! {reason}', es: 'VAR: «{answer}» es válida. {reason}' },

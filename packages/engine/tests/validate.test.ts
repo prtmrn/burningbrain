@@ -96,6 +96,22 @@ describe('validate — fuzzy & exact', () => {
   });
 });
 
+describe('validate — singulier et pluriel', () => {
+  const entry = (answer: string) => ({ answer, tier: 't3' as const, aliases: [] });
+  const accept = (input: string, ...answers: string[]) =>
+    validateAnswer(input, { promptId: 'p', entries: answers.map(entry) } as never, { answerCorrections: false } as never);
+
+  it('« mules » vaut « Mule » sans hésiter avec « Moule »', () => {
+    expect(accept('mules', 'Mule', 'Moule')).toMatchObject({ kind: 'accept', entry: { answer: 'Mule' } });
+    expect(accept('feu de camp', 'Feux de camp')).toMatchObject({ kind: 'accept' });
+  });
+
+  it('ne tranche pas entre deux réponses qui ont le même singulier', () => {
+    expect(accept('cours', 'Cour', 'Cours')).toMatchObject({ entry: { answer: 'Cours' } }); // exact d'abord
+    expect(accept('courx', 'Cour', 'Cours').kind).not.toBe('accept');
+  });
+});
+
 describe('normalize — 6 étapes, ordre exact', () => {
   it('U-35 — pliage des diacritiques, formes NFC et combinées', () => {
     expect(normalize('Éléphant')).toBe('elephant');
