@@ -12,7 +12,7 @@ import { resetLabel } from './GamePlay';
 import { usePuzzle } from '../hooks/usePuzzle';
 import { useT } from '../i18n';
 import { POOL } from '../familles/pool';
-import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, isOver, isWon, newGame, remaining, submit, type Family, type Outcome } from '../familles/game';
+import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, hint, hinted, isOver, isWon, newGame, remaining, submit, type Family, type Outcome } from '../familles/game';
 import { famillesStore } from '../state/puzzle-store';
 
 export function Familles() {
@@ -78,6 +78,9 @@ export function Familles() {
                 </button>
               ))}
             </div>
+            {hinted(game).map((f) => (
+              <p key={f.level} className="fam-hint" data-testid="fam-hint">{t('fam.hinted', { title: f.title })}</p>
+            ))}
             <p className="fam-status" role="status" data-testid="fam-status">
               {message && <strong>{message} </strong>}
               {t(left === 1 ? 'fam.left.one' : 'fam.left', { n: left })}
@@ -87,6 +90,7 @@ export function Familles() {
               <button type="button" className="secondary" disabled={picked.length === 0} onClick={() => { setPicked([]); setLast(null); }}>{t('fam.clear')}</button>
               <button type="button" disabled={picked.length !== 4} onClick={check} data-testid="fam-submit">{t('fam.submit')}</button>
             </div>
+            <button type="button" className="link" disabled={hint(game) === game} onClick={() => { setLast(null); setGame(hint(game)); }} data-testid="fam-hint-button">{t('fam.hint')}</button>
           </>
         )}
         {over && (

@@ -9,7 +9,7 @@ import { useT } from '../../i18n';
 import { useEffect, useState } from 'react';
 import { THEMES } from '../../themes';
 import { GameBar } from '../../components/GameBar';
-import { Embers } from '../../components/Embers';
+import { GameRow } from '../../components/GameRow';
 
 export default function ThemesPage() {
   const [tr, lang] = useT();
@@ -34,11 +34,9 @@ export default function ThemesPage() {
   return (
     <>
       <GameBar title={tr('themes.bar')} />
-      <Embers heat={0.3} />
-      <main className="summary" data-testid="themes">
+      <main className="hub" data-testid="themes">
         <h1>{tr('themes.title')}</h1>
-        <p className="muted">{tr('themes.lead')}</p>
-        <div className="theme-grid">
+        <ul className="game-list">
           {THEMES.map((t) => {
             const key = lang === 'fr' ? t.id : (t.id === 'general' ? `general-${lang}` : null);
             const n = key ? available?.[key] : undefined;
@@ -46,25 +44,23 @@ export default function ThemesPage() {
             const hotHref = t.id === 'general' ? '/boiling/play' : `/themes/${t.id}`;
             const brainHref = t.id === 'general' ? '/brain/play' : `/themes/${t.id}/brain`;
             return (
-              <div
+              <GameRow
                 key={t.id}
-                className={`theme-card${ready ? '' : ' disabled'}`}
-                data-testid={`theme-${t.id}`}
+                testId={`theme-${t.id}`}
+                title={<><span className="theme-mark" aria-hidden="true" style={{ background: t.accent }} /> {tr(`theme.${t.id}`)}</>}
+                desc={tr(`theme.${t.id}.blurb`)}
+                note={ready ? tr('themes.count', { n }) : available === null ? '…' : tr('themes.soon')}
               >
-                <span className="theme-mark big" aria-hidden="true" style={{ background: t.accent }} />
-                <strong>{tr(`theme.${t.id}`)}</strong>
-                <span className="muted">{tr(`theme.${t.id}.blurb`)}</span>
-                <span className="muted">{ready ? tr('themes.count', { n }) : available === null ? '…' : tr('themes.soon')}</span>
                 {ready && (
-                  <span className="theme-actions">
-                    <Link href={hotHref}><button type="button">{tr('mode.boiling')}</button></Link>
-                    <Link href={brainHref}><button type="button" className="secondary">{tr('mode.brain')}</button></Link>
-                  </span>
+                  <>
+                    <Link href={hotHref} className="btn secondary">{tr('mode.boiling')}</Link>
+                    <Link href={brainHref} className="btn secondary">{tr('mode.brain')}</Link>
+                  </>
                 )}
-              </div>
+              </GameRow>
             );
           })}
-        </div>
+        </ul>
       </main>
     </>
   );

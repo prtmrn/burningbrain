@@ -423,26 +423,6 @@ html.low-power *::after {
 html.low-power .bubble, html.low-power .steam, html.low-power .brain-svg { animation: none !important; }
 
 /* ── Choix de thème (chrome : accent par thème, jamais sur la jauge — R5) ── */
-.theme-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
-  gap: 0.9rem;
-  margin: 1.2rem 0;
-}
-.theme-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.3rem;
-  padding: 1rem;
-  background: var(--bg-card);
-  border: 3px solid var(--bg-raised);
-  border-radius: var(--radius);
-  color: var(--text);
-  text-decoration: none;
-  box-shadow: 0 4px 0 #061018;
-}
-.theme-card:hover:not(.disabled) { transform: translateY(-2px); }
-.theme-card.disabled { opacity: 0.5; }
 .theme-icon-big { font-size: 2rem; }
 
 /* ── Design : visage, gain flottant, chrono chiffré, accueil, cadres pixel, mobile ── */
@@ -541,24 +521,7 @@ button.big:disabled { width: 100%; }
 .panel-screen { text-align: center; padding-top: 2rem; }
 .panel-screen .lead, .lead { font-family: var(--font-pixel); color: var(--heat-45); font-size: 1.15rem; }
 
-/* Braises et lueur */
 body { background: #0c0614 radial-gradient(circle, rgba(255, 150, 120, 0.06) 1px, transparent 1.6px) 0 0 / 18px 18px; }
-.embers { position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
-.heat-glow {
-  position: absolute; left: -10%; right: -10%; bottom: -20vh; height: 70vh;
-  background: radial-gradient(ellipse at 50% 100%, rgba(255, 90, 30, calc(0.18 + var(--heat, 0.3) * 0.4)), rgba(255, 40, 20, 0.05) 45%, transparent 70%);
-}
-.ember {
-  position: absolute; bottom: -12px; background: #ffb347;
-  box-shadow: 0 0 6px 2px rgba(255, 110, 20, 0.8);
-  animation-name: ember-rise; animation-timing-function: linear; animation-iteration-count: infinite;
-}
-@keyframes ember-rise {
-  0% { transform: translate(0, 0); opacity: 0; }
-  10% { opacity: 1; }
-  50% { transform: translate(12px, -50vh); }
-  100% { transform: translate(-8px, -105vh); opacity: 0; }
-}
 .session, .summary { position: relative; z-index: 1; }
 
 /* Scène : cerveau dans la marmite */
@@ -604,8 +567,6 @@ body { background: #0c0614 radial-gradient(circle, rgba(255, 150, 120, 0.06) 1px
 }
 
 .theme-btn { max-width: 420px; }
-.theme-actions { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
-.theme-actions button { padding: 0.45rem 0.9rem; }
 .found-list { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.8rem 0; }
 .found-list em { color: var(--heat-45); font-style: normal; }
 .feedback.accepted { border-color: #ffb02e; }
@@ -694,15 +655,8 @@ body::after { background: repeating-linear-gradient(to bottom, transparent 0 3px
   .summary { padding: 0.75rem; }
   .summary .total { font-size: 2.4rem; }
   .round-row .round-head { flex-direction: column; align-items: flex-start; gap: 0.3rem; }
-  .theme-grid { grid-template-columns: 1fr 1fr; gap: 0.6rem; }
-  .theme-card { padding: 0.7rem; }
-  .theme-actions { flex-direction: column; width: 100%; }
-  .theme-actions a, .theme-actions button { width: 100%; }
   footer { flex-wrap: wrap; }
   .choice { min-width: 60px; }
-}
-@media (max-width: 380px) {
-  .theme-grid { grid-template-columns: 1fr; }
 }
 
 /* Saisie : champ + bouton Valider toujours visibles (D-40) */
@@ -718,8 +672,6 @@ body::after { background: repeating-linear-gradient(to bottom, transparent 0 3px
 .heat-bar-fill { height: 100%; background: linear-gradient(90deg, #ffb02e, #ff6a1a 60%, #ff2a1a); transition: width 0.35s ease-out; box-shadow: 0 0 12px rgba(255, 90, 20, 0.7); }
 .heat-bar-label { display: block; text-align: right; margin-top: 0.2rem; font-family: var(--font-pixel); font-size: 1.1rem; color: var(--text); }
 
-.theme-card { display: flex; flex-direction: column; gap: 0.35rem; }
-.theme-card .theme-actions { margin-top: auto; }
 
 /* Multijoueur */
 .field { display: flex; flex-direction: column; gap: 0.35rem; margin: 0.8rem 0; text-align: left; }
@@ -750,11 +702,6 @@ body::after { background: repeating-linear-gradient(to bottom, transparent 0 3px
   .brain-svg { height: 150px; }
 }
 
-/* Cartes de thème : même hauteur, boutons Boiling / Brain alignés en bas */
-.theme-card { display: flex; flex-direction: column; gap: 0.35rem; }
-.theme-actions { margin-top: auto; display: flex; gap: 0.5rem; }
-.theme-actions a { flex: 1; display: flex; text-decoration: none; }
-.theme-actions button { width: 100%; }
 
 /* Bouton « Passer la question » : centré sous la saisie, sur tous les modes */
 .skip-row { display: flex; justify-content: center; margin-top: 0.6rem; }
@@ -842,7 +789,6 @@ html.pixel-world-on .thermometer { background: rgba(8, 12, 26, 0.6); border-radi
 }
 body { background: var(--bg); }
 body::after { display: none; }
-.embers { display: none; }
 
 /* Typo : Rubik pour tout le texte, pixel pour le logo et les °C */
 button, .round-pill, .game-bar-title, .lead, .choice, .brain-meter-label,
@@ -903,13 +849,12 @@ input[type='text'], .field input, .field select { background: #101012; border: 1
 .theme-mark.big { width: 20px; height: 20px; }
 
 /* Cartes et surfaces : filet fin, pas d'ombre dure */
-.prompt-card, .round-row, .feedback, .theme-card {
+.prompt-card, .round-row, .feedback {
   background: var(--bg-card);
   border: 1px solid var(--line);
   border-radius: var(--radius-card);
   box-shadow: none;
 }
-.theme-card:hover:not(.disabled) { transform: none; background: var(--bg-raised); }
 .feedback.rejected { border-color: var(--err); }
 .feedback.correction { border-color: var(--warn); }
 .feedback.accepted { border-color: var(--ok); }
@@ -1037,8 +982,8 @@ html.pixel-world-on .thermometer { background: rgba(14, 14, 16, 0.7); border-rad
 @media (max-width: 720px) {
   .menu-head { flex-wrap: wrap; gap: 0 1rem; }
   .menu-head p { text-align: left; }
-  .start .game-row:has(.btn + .btn) { flex-direction: column; align-items: stretch; gap: 0.7rem; }
-  .start .btn + .btn, .start .btn:has(+ .btn) { flex: 1; }
+  .game-row:has(.btn + .btn) { flex-direction: column; align-items: stretch; gap: 0.7rem; }
+  .btn + .btn, .btn:has(+ .btn) { flex: 1; }
   .count-row { grid-template-columns: repeat(6, minmax(0, 1fr)); }
   .hub-code { flex-wrap: wrap; }
   .hub-code label { flex: 1 0 100%; }
@@ -1119,4 +1064,108 @@ html.pixel-world-on .thermometer { background: rgba(14, 14, 16, 0.7); border-rad
   .infiltre .end-actions { justify-content: center; }
   .inf-names { grid-template-columns: 1fr 1fr; }
   .bom-lives { display: grid; grid-template-columns: 1fr 1fr; column-gap: 1.5rem; margin-top: 0.9rem; }
+}
+
+/* Fin de partie */
+.summary-head { text-align: center; margin-bottom: 1rem; }
+.summary-head p { margin: 0.2rem 0; }
+.summary-head .total { line-height: 1.1; }
+
+/* Salon : code lisible de loin, joueurs, question comme en solo */
+[data-testid='multi-lobby'] { text-align: center; }
+.room-code { font-size: clamp(2.6rem, 14vw, 4rem); letter-spacing: 0.08em; margin: 0 0 0.8rem; color: var(--accent); }
+ul.found-list { list-style: none; padding: 0; justify-content: center; }
+[data-testid='multi-players'] .sheet-chip { font-size: 1rem; padding: 0.35rem 0.8rem; color: var(--text); }
+h2.prompt-text { font-family: var(--font-body); font-size: 1.3rem; font-weight: 700; line-height: 1.25; }
+.mp-ranking li.me { outline: 1px solid var(--accent); }
+
+/* Les Familles : nom d'un groupe donné en indice */
+.fam-hint { margin: 0.6rem 0 0; color: var(--accent); font-weight: 600; }
+button.link { background: none; border-color: transparent; color: var(--text-dim); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; min-height: 2.75rem; margin-top: 0.3rem; }
+button.link:hover:not(:disabled) { background: none; color: var(--text); }
+button.link:disabled { visibility: hidden; }
+.bom-starter { font-weight: 600; font-size: 1.15rem; }
+.game-row h3 .theme-mark { margin-right: 0.35rem; }
+
+/* ═════════ Téléphone : une main, le pouce en bas ═════════
+   Les actions principales restent collées en bas de l'écran, les choix forment des
+   colonnes égales, et la barre de jeu laisse la place au titre. */
+@media (max-width: 720px) {
+  :root { --bar: calc(3.6rem + env(safe-area-inset-top)); --thumb: max(0.75rem, env(safe-area-inset-bottom)); }
+  button { touch-action: manipulation; }
+
+  .game-bar { box-sizing: border-box; min-height: var(--bar); padding: calc(0.35rem + env(safe-area-inset-top)) 0.6rem 0.35rem; }
+  .pixel-btn { width: 44px; height: 44px; }
+  .game-bar .theme-mark { display: none; }
+  .game-bar-title { display: block; flex: 1; }
+  /* En pleine partie, la langue ne se change plus : elle se choisit sur l'accueil. */
+  .game-bar-right:has(.round-pill, [data-testid='sound-toggle']) .lang-switch { display: none; }
+  .lang-btn, .game-bar .lang-btn { min-width: 40px; min-height: 36px; padding: 0.2rem 0.4rem; font-size: 0.8rem; }
+
+  .start { padding: calc(0.6rem + env(safe-area-inset-top)) 1rem var(--thumb); }
+  .start .brain-stage { height: 84px; width: 100px; margin-bottom: 0.3rem; }
+  .start .tagline { margin: 0.15rem 0 0.6rem; }
+  .start-menu { margin-top: 0.9rem; }
+  .menu-head { flex-wrap: nowrap; }
+  .menu-head p { text-align: right; font-size: 0.85rem; }
+  .game-row { padding: 0.7rem 0; }
+  .game-row:has(.btn + .btn) { gap: 0.5rem; }
+
+  .choice-row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.5rem; }
+  .choice-row .choice { min-width: 0; min-height: 2.9rem; padding: 0.3rem 0.2rem; font-size: 1rem; }
+  .choice-row:has(> :nth-child(2):last-child), .choice-grid { grid-template-columns: 1fr 1fr; }
+  .choice-row:has(> :nth-child(6)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  /* « Illimité » puis quatre durées */
+  .choice-row:has(> :nth-child(5):last-child) > :first-child { grid-column: 1 / -1; }
+  .infiltre .choice-row { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .infiltre .choice-row:has(> :nth-child(5):last-child) > :first-child { grid-column: auto; }
+
+  .panel-screen { padding-top: 1.1rem; }
+  .setup-group { margin: 1.1rem auto; }
+  .panel-screen button.big { position: sticky; bottom: var(--thumb); z-index: 5; min-height: 3.4rem; }
+
+  /* Jeux sur un seul téléphone : l'écran entier, le bouton sous le pouce */
+  .infiltre { min-height: calc(100dvh - var(--bar)); box-sizing: border-box; display: flex; flex-direction: column; }
+  .infiltre button.big { margin-top: auto; }
+  .infiltre button.big, .room-form button.big { box-shadow: 0 0 0 0.75rem var(--bg); }
+  .bom-lives { width: 100%; }
+  .infiltre form button.big { margin-top: 1rem; }
+  .inf-quit { margin: 1rem 0 0; }
+
+  .fam { min-height: calc(100dvh - var(--bar)); box-sizing: border-box; display: flex; flex-direction: column; padding-bottom: var(--thumb); }
+  .fam-grid { flex: 1; max-height: 28rem; grid-auto-rows: minmax(4.6rem, 1fr); gap: 0.45rem; }
+  .fam-actions { margin-top: auto; }
+  .fam-actions button { min-height: 3.2rem; }
+  .env-clues { gap: 0.4rem; }
+  .env-clues li { min-height: 2.5rem; }
+  .env-options { gap: 0.5rem; }
+  .env-options button { min-height: 3.4rem; }
+  .fam-actions button[data-testid^='env-'] { width: 100%; }
+  [data-testid='env-play'] .fam-actions { position: sticky; bottom: var(--thumb); background: var(--bg); box-shadow: 0 0 0 0.6rem var(--bg); }
+
+  /* Fin de partie : rejouer et partager restent visibles */
+  .round-row { padding: 0.7rem 0.8rem; }
+  .round-row .round-head { flex-direction: row; align-items: flex-start; justify-content: space-between; gap: 0.8rem; }
+  .round-row .round-head > :last-child { flex: none; }
+  .end-actions { position: sticky; bottom: 0; z-index: 5; flex-wrap: nowrap; gap: 0.5rem; margin: 1rem -0.75rem 0; padding: 0.6rem 0.75rem var(--thumb); background: var(--bg-card); border-top: 1px solid var(--line-strong); }
+  .end-actions > * { flex: 1; min-width: 0; }
+  .end-actions button { width: 100%; min-height: 3rem; padding: 0.3rem 0.4rem; font-size: 0.95rem; line-height: 1.15; }
+  .infiltre .end-actions { margin-top: auto; }
+}
+@media (max-width: 720px) and (max-height: 700px) {
+  .env-clues { gap: 0.25rem; }
+  .env-clues li { min-height: 1.9rem; }
+  .env-options button { min-height: 2.9rem; }
+  .fam h1 { font-size: 1rem; }
+}
+
+/* Phrases d'introduction : en police de texte, Bungee est réservée aux titres */
+.lead, .panel-screen .lead { font-family: var(--font-body); font-weight: 600; font-size: 1.1rem; }
+
+@media (max-width: 720px) {
+  /* Mèche allumée : la catégorie se lit de loin, au milieu de l'écran */
+  [data-testid='bom-lit'] { justify-content: center; }
+  .bom-category { font-size: clamp(1.8rem, 9vw, 2.6rem); }
+  .infiltre .inf-choices { width: 100%; }
+  .infiltre { overflow-x: clip; }
 }

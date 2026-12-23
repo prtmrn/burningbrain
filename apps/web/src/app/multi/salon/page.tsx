@@ -8,7 +8,6 @@ import { DIFFICULTY_OPTIONS } from '../../../config';
 import type { DifficultyChoice } from '@hotbrain/engine';
 import { useRouter } from 'next/navigation';
 import { GameBar } from '../../../components/GameBar';
-import { Embers } from '../../../components/Embers';
 import { saveMulti } from '../../../state/multi-store';
 import { THEMES } from '../../../themes';
 import { useT, useLang, type Lang } from '../../../i18n';
@@ -54,7 +53,6 @@ export default function CreateRoom() {
   return (
     <>
       <GameBar icon="multi" title={t('multi.title')} />
-      <Embers heat={0.3} />
       <main className="summary panel-screen" data-testid="multi-home">
         <h1>{t('multi.create.title')}</h1>
 

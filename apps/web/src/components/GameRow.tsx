@@ -1,7 +1,7 @@
 // GameRow.tsx — une ligne de menu : nom du jeu, phrase courte, actions à droite.
 import type { ReactNode } from 'react';
 
-export function GameRow({ title, desc, note, children, testId }: { title: string; desc: string; note?: ReactNode; children: ReactNode; testId?: string }) {
+export function GameRow({ title, desc, note, children, testId }: { title: ReactNode; desc: string; note?: ReactNode; children: ReactNode; testId?: string }) {
   return (
     <li className="game-row" data-testid={testId}>
       <div className="game-row-text">

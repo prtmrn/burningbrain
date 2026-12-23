@@ -134,7 +134,7 @@ export function BrainSessionScreen({
               : t('intro.brain.lead', { n: cfg.rounds, s: cfg.roundMs / 1000 })}
           </p>
           <p>
-            {t('intro.brain.body', { goal })}
+            {t(isUnlimitedRound(cfg.roundMs) ? 'intro.brain.body.unlimited' : 'intro.brain.body', { goal })}
           </p>
           {!isUnlimitedRound(cfg.roundMs) && <p className="muted">{t('intro.clock')}</p>}
           <button type="button" className="big" autoFocus onClick={session.startSession} data-testid="start-button">
@@ -285,7 +285,7 @@ export function BrainSessionScreen({
                     <>
                       {t('feedback.correction.ask')} <strong>{fb.to}</strong> ?{' '}
                       <button type="button" onClick={session.applyCorrection} data-testid="apply-correction">
-                        Oui
+                        {t('feedback.correction.yes')}
                       </button>
                     </>
                   )}

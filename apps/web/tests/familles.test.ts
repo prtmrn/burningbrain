@@ -1,7 +1,7 @@
 // Les Familles — réserve de mots, tirage des grilles et règles.
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '@hotbrain/engine';
-import { LEVELS, buildPuzzle, countSolutions, dailyPuzzle, isOver, isWon, newGame, remaining, submit, type Puzzle } from '../src/familles/game';
+import { LEVELS, buildPuzzle, countSolutions, dailyPuzzle, hint, hinted, isOver, isWon, newGame, remaining, submit, type Puzzle } from '../src/familles/game';
 import { POOL } from '../src/familles/pool';
 import { LANGS } from '../src/i18n';
 
@@ -27,6 +27,8 @@ describe.each(LANGS)('réserve %s', (lang) => {
       const p = dailyPuzzle(POOL[lang], day);
       expect(new Set(p.words).size).toBe(16);
       expect(countSolutions(p.words, familiesOf(p, lang)), `jour ${day}`).toBe(1);
+      // Aucune famille absente de la grille n'y a quatre mots : ce serait un groupe juste, mais refusé.
+      for (const f of POOL[lang]) if (!p.groups.some((g) => g.title === f.title)) expect(f.words.filter((w) => p.words.includes(w)).length, `jour ${day}, ${f.title}`).toBeLessThan(4);
       if (traps(p, lang) > 0) withTraps++;
       seen.add(p.groups.map((g) => g.title).join('|'));
     }
@@ -72,5 +74,14 @@ describe('partie', () => {
     for (const w of b.words.slice(1)) g = submit(g, [...a.words.slice(0, 3), w]).game;
     expect(g.missed).toHaveLength(4);
     expect(isOver(g) && !isWon(g)).toBe(true);
+  });
+
+  it('un indice nomme le groupe le plus dur et compte une erreur, jamais la dernière', () => {
+    let g = hint(newGame(p));
+    expect(hinted(g).map((f) => f.level)).toEqual([4]);
+    g = hint(hint(g));
+    expect(g.missed).toHaveLength(3);
+    expect(hint(g)).toBe(g);
+    expect(hinted(submit(g, p.groups[3]!.words).game).map((f) => f.level)).toEqual([2, 3]);
   });
 });

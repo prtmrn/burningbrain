@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import '../styles/tokens.css';
 
@@ -14,7 +14,11 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: { card: 'summary_large_image' },
+  // Ajouté à l'écran d'accueil d'un iPhone, le site s'ouvre en plein écran.
+  appleWebApp: { capable: true, title: 'BoilingBrain', statusBarStyle: 'black' },
 };
+
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, viewportFit: 'cover', themeColor: '#0e0e10' };
 
 // Daltonien / basse-énergie appliqués AVANT hydratation (spec §A.6) :
 // script inline bloquant lisant hotbrain:prefs:v1 ; parse invalide → rien.

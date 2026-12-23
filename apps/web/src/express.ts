@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────
-// express.ts — questions légères (La Bombe, À l'envers), produites par
+// express.ts — questions légères (À l'envers), produites par
 // scripts/build-content.mjs dans public/content/express-<langue>.v1.json.
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useState } from 'react';
@@ -8,8 +8,6 @@ import type { Lang } from './i18n';
 export interface ExpressPrompt {
   id: string;
   text: string;
-  /** Assez facile et assez fournie pour La Bombe. */
-  easy: boolean;
   /** Cinq paliers, du plus rare au plus connu, 1 à 3 réponses chacun. */
   clues: string[][];
   /** Questions trop proches pour servir de mauvaise réponse. */

@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { mulberry32 } from '@hotbrain/engine';
 import * as bombe from '../src/bombe/game';
+import { CATEGORIES } from '../src/bombe/categories';
 import * as envers from '../src/envers/game';
 import type { ExpressPrompt } from '../src/express';
 import { LANGS } from '../src/i18n';
@@ -13,7 +14,7 @@ const load = (lang: string): ExpressPrompt[] => JSON.parse(readFileSync(join(__d
 describe.each(LANGS)('questions express %s', (lang) => {
   const prompts = load(lang);
   it('assez de questions, bien formées', () => {
-    expect(prompts.filter((p) => p.easy).length).toBeGreaterThanOrEqual(60);
+    expect(prompts.length).toBeGreaterThanOrEqual(90);
     for (const p of prompts) {
       expect(p.text, p.id).not.toMatch(/^(Nomme|Name|Nombra) /);
       expect(p.clues, p.id).toHaveLength(5);
@@ -55,6 +56,18 @@ describe('À l\'envers', () => {
 
 describe('La Bombe', () => {
   const pool = ['a', 'b', 'c'];
+  it.each(LANGS)('catégories %s : nombreuses, courtes, sans doublon', (lang) => {
+    expect(CATEGORIES[lang].length).toBeGreaterThanOrEqual(75);
+    expect(new Set(CATEGORIES[lang]).size).toBe(CATEGORIES[lang].length);
+    expect(CATEGORIES[lang].filter((c) => c.length === 0 || c.length > 45)).toEqual([]);
+  });
+  it('celui qui a sauté relance, ou son voisin s\'il est éliminé', () => {
+    const boom = (g: bombe.Game, i: number) => bombe.loseLife(bombe.explode(bombe.light(g)), i, pool);
+    let g = boom(bombe.createGame(['Ana', 'Bob', 'Cléo'], pool), 2);
+    expect(g.starter).toBe(2);
+    g = boom(boom(g, 2), 2);
+    expect(g.starter).toBe(0);
+  });
   it('mèche entre 15 et 45 s', () => {
     expect(bombe.fuseMs(() => 0)).toBe(15_000);
     expect(bombe.fuseMs(() => 0.999)).toBeLessThan(45_000);

@@ -2,7 +2,8 @@
 // familles/game.ts — Les Familles : 16 mots à ranger en 4 groupes de 4 (pur).
 // Les grilles sont tirées d'une réserve de familles qui se recoupent
 // (« Orange » : fruit et couleur) ; une grille n'est gardée que si elle n'a
-// qu'une seule solution possible d'après la réserve.
+// qu'une seule solution possible d'après la réserve, et si aucune autre famille
+// de la réserve n'y forme par hasard un groupe complet.
 // ─────────────────────────────────────────────────────────────
 import { fisherYatesShuffle, mulberry32 } from '@hotbrain/engine';
 
@@ -31,7 +32,7 @@ export interface Game {
   puzzle: Puzzle;
   /** Niveaux trouvés, dans l'ordre. */
   found: Level[];
-  /** Essais ratés (mots triés, joints). */
+  /** Essais ratés (mots triés, joints) et indices pris (« indice:niveau »), qui comptent comme une erreur. */
   missed: string[];
 }
 
@@ -71,7 +72,8 @@ function pickWords(family: Family, others: readonly Family[], used: ReadonlySet<
   return [...bait, ...shuffled.filter((w) => !shared(w))].slice(0, 4);
 }
 
-export function buildPuzzle(pool: readonly Family[], rng: Rng): Puzzle {
+/** `all` : réserve complète, quand on ne tire que dans une partie. */
+export function buildPuzzle(pool: readonly Family[], rng: Rng, all: readonly Family[] = pool): Puzzle {
   let best: { puzzle: Puzzle; traps: number } | null = null;
   for (let n = 0; n < ATTEMPTS; n++) {
     const chosen = LEVELS.map((level) => {
@@ -92,6 +94,7 @@ export function buildPuzzle(pool: readonly Family[], rng: Rng): Puzzle {
     const traps = words.filter((w) => chosen.filter((f) => f.words.includes(w)).length > 1).length;
     if (traps > MAX_TRAPS || (best && traps <= best.traps)) continue;
     if (countSolutions(words, chosen) !== 1) continue;
+    if (all.some((f) => !chosen.includes(f) && f.words.filter((w) => words.includes(w)).length >= 4)) continue;
     best = { puzzle: { groups, words: fisherYatesShuffle(words, rng) }, traps };
     if (traps >= TARGET_TRAPS) break;
   }
@@ -104,7 +107,7 @@ export function dailyPuzzle(pool: readonly Family[], day: number): Puzzle {
   const cycle = Math.floor(day / 3);
   const order = fisherYatesShuffle(pool, mulberry32(cycle * 7919 + 17));
   const slice = LEVELS.flatMap((level) => order.filter((f) => f.level === level).filter((_, i) => i % 3 === ((day % 3) + 3) % 3));
-  return buildPuzzle(slice, mulberry32(day * 104729 + 5));
+  return buildPuzzle(slice, mulberry32(day * 104729 + 5), pool);
 }
 
 export function newGame(puzzle: Puzzle): Game {
@@ -113,6 +116,15 @@ export function newGame(puzzle: Puzzle): Game {
 
 export const isWon = (g: Game): boolean => g.found.length === 4;
 export const isOver = (g: Game): boolean => isWon(g) || g.missed.length >= MAX_MISTAKES;
+
+/** Familles dont l'indice a donné le nom et qui restent à trouver. */
+export const hinted = (g: Game): Family[] => g.puzzle.groups.filter((f) => g.missed.includes(`indice:${f.level}`) && !g.found.includes(f.level));
+
+/** Donne le nom du groupe le plus dur encore caché, contre une erreur ; jamais la dernière. */
+export function hint(g: Game): Game {
+  const target = [...g.puzzle.groups].reverse().find((f) => !g.found.includes(f.level) && !g.missed.includes(`indice:${f.level}`));
+  return !target || isOver(g) || g.missed.length + 1 >= MAX_MISTAKES ? g : { ...g, missed: [...g.missed, `indice:${target.level}`] };
+}
 
 /** Mots encore à ranger, dans l'ordre d'affichage. */
 export function remaining(g: Game): string[] {

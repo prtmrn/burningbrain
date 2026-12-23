@@ -11,10 +11,12 @@ export interface InfiltreSave {
   amnesique: boolean;
   seen: Partial<Record<Lang, string[]>>;
   game: Game | null;
+  /** Points cumulés par nom, remis à zéro quand on change les joueurs. */
+  scores: Record<string, number>;
 }
 
 const KEY = 'boilingbrain:infiltre:v1';
-export const DEFAULT_SAVE: InfiltreSave = { names: ['', '', '', ''], infiltres: 1, amnesique: true, seen: {}, game: null };
+export const DEFAULT_SAVE: InfiltreSave = { names: ['', '', '', ''], infiltres: 1, amnesique: true, seen: {}, game: null, scores: {} };
 
 /** Ajuste la liste au nombre annoncé sur l'accueil, sans jamais effacer un nom saisi. */
 export function fitNames(names: string[], wanted: number, min = MIN_PLAYERS, max = MAX_PLAYERS): string[] {

@@ -32,7 +32,6 @@ export default function HomePage() {
     return (
       <main className="summary">
         <h1>BoilingBrain</h1>
-        <p className="muted">Le mercure monte…</p>
       </main>
     );
 

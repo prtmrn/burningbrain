@@ -58,7 +58,6 @@ export function GameSetupScreen({
       <PixelWorld temp={0} ambient={false} />
       <main className="summary panel-screen" data-testid="game-setup">
         <h1>{tr('setup.title')}</h1>
-        <p className="lead">{tr('setup.lead')}</p>
         <section className="setup-group">
           <h2>{tr('setup.rounds')}</h2>
           <div className="choice-row" role="radiogroup" aria-label={tr('setup.rounds')}>

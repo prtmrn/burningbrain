@@ -22,6 +22,7 @@ import {
   guessWord,
   maxIntrus,
   nextRound,
+  points,
   speakingOrder,
   wordOf,
   type Game,
@@ -34,8 +35,8 @@ export function Infiltre() {
   useEffect(() => {
     const loaded = loadInfiltre();
     const wanted = Number(new URLSearchParams(window.location.search).get('joueurs'));
-    // Une partie en cours reprend ; une partie finie laisse place au nombre annoncé sur l'accueil.
-    const resume = loaded.game !== null && (loaded.game.phase !== 'end' || !wanted);
+    // Une partie en cours reprend ; une partie finie laisse place à la liste des joueurs.
+    const resume = loaded.game !== null && loaded.game.phase !== 'end';
     setSave(resume ? loaded : { ...loaded, game: null, names: fitNames(loaded.names, wanted) });
   }, []);
   useEffect(() => {
@@ -49,7 +50,11 @@ export function Infiltre() {
   }, [game?.phase, game?.dealIndex, game?.round]);
   if (!save) return null;
 
-  const setGame = (g: Game | null): void => setSave({ ...save, game: g });
+  const setGame = (g: Game | null): void => {
+    const scores = { ...save.scores };
+    if (g?.phase === 'end' && game?.phase !== 'end') points(g).forEach((n, i) => (scores[g.players[i]!.name] = (scores[g.players[i]!.name] ?? 0) + n));
+    setSave({ ...save, game: g, scores });
+  };
   const start = (): void => {
     const names = save.names.map((n, i) => n.trim() || t('inf.player', { n: i + 1 }));
     const { pair, seen } = drawPair(PAIRS[lang], save.seen[lang] ?? []);
@@ -81,7 +86,7 @@ export function Infiltre() {
         {game?.phase === 'clues' && <Clues key={game.round} game={game} onVote={() => setGame({ ...game, phase: 'vote' })} />}
         {game?.phase === 'vote' && <Vote game={game} onOut={(i) => setGame(eliminate(game, i))} onTie={() => setGame(nextRound(game))} />}
         {game?.phase === 'reveal' && <Reveal game={game} onGuess={(w) => setGame(guessWord(game, w))} onNext={() => setGame(nextRound(game))} />}
-        {game?.phase === 'end' && <End game={game} onReplay={start} onPlayers={() => setGame(null)} />}
+        {game?.phase === 'end' && <End game={game} scores={save.scores} onReplay={start} onPlayers={() => setSave({ ...save, game: null, scores: {} })} />}
         {game && game.phase !== 'end' && (
           <p className="inf-quit">
             <button type="button" className="secondary" onClick={() => window.confirm(t('inf.quit.confirm')) && setGame(null)} data-testid="inf-quit">
@@ -254,7 +259,7 @@ function Reveal({ game, onGuess, onNext }: { game: Game; onGuess(w: string): voi
   );
 }
 
-function End({ game, onReplay, onPlayers }: { game: Game; onReplay(): void; onPlayers(): void }) {
+function End({ game, scores, onReplay, onPlayers }: { game: Game; scores: Record<string, number>; onReplay(): void; onPlayers(): void }) {
   const [t] = useT();
   return (
     <>
@@ -265,10 +270,11 @@ function End({ game, onReplay, onPlayers }: { game: Game; onReplay(): void; onPl
       </dl>
       <table className="ranking">
         <tbody>
-          {game.players.map((p) => (
+          {[...game.players].sort((a, b) => (scores[b.name] ?? 0) - (scores[a.name] ?? 0)).map((p) => (
             <tr key={p.name} className={p.role === 'civil' ? undefined : 'me'}>
               <td>{p.name}</td>
               <td>{t(`inf.role.${p.role}`)}</td>
+              <td>{t('inf.points', { n: scores[p.name] ?? 0 })}</td>
             </tr>
           ))}
         </tbody>

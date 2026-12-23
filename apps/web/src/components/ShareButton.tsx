@@ -9,13 +9,25 @@ import { useState } from 'react';
 
 export interface ShareButtonProps {
   text: string;
+  /** Autre libellé que « Partager mon score ». */
+  label?: string;
+  className?: string;
 }
 
-export function ShareButton({ text }: ShareButtonProps) {
+export function ShareButton({ text, label, className }: ShareButtonProps) {
   const [t] = useT();
   const [copied, setCopied] = useState(false);
 
   const copy = async (): Promise<void> => {
+    // Sur téléphone, la feuille de partage du système (Messages, WhatsApp…).
+    if (typeof navigator.share === 'function' && window.matchMedia?.('(pointer: coarse)').matches) {
+      try {
+        await navigator.share({ text });
+        return;
+      } catch (e) {
+        if ((e as Error).name === 'AbortError') return; // partage annulé
+      }
+    }
     try {
       await navigator.clipboard.writeText(text);
     } catch {
@@ -32,8 +44,8 @@ export function ShareButton({ text }: ShareButtonProps) {
   };
 
   return (
-    <button type="button" onClick={copy} data-testid="share-button">
-      {copied ? t('share.copied') : t('share.button')}
+    <button type="button" className={className} onClick={copy} data-testid="share-button">
+      {copied ? t('share.copied') : label ?? t('share.button')}
     </button>
   );
 }

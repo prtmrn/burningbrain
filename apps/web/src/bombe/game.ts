@@ -14,6 +14,8 @@ export interface Game {
   /** Catégories déjà tirées ; la dernière est celle en cours. */
   drawn: string[];
   phase: 'ready' | 'lit' | 'boom' | 'end';
+  /** Joueur qui commence la manche (absent des parties enregistrées avant cet ajout). */
+  starter?: number;
 }
 
 /** Tire une catégorie jamais vue dans la partie ; toutes vues, on repart de zéro. */
@@ -24,7 +26,7 @@ function draw(drawn: readonly string[], pool: readonly string[], rng: Rng): stri
 }
 
 export function createGame(names: readonly string[], pool: readonly string[], drawn: readonly string[] = [], rng: Rng = Math.random): Game {
-  return { players: names.map((name) => ({ name, lives: LIVES })), drawn: draw(drawn, pool, rng), phase: 'ready' };
+  return { players: names.map((name) => ({ name, lives: LIVES })), drawn: draw(drawn, pool, rng), phase: 'ready', starter: Math.floor(rng() * names.length) };
 }
 
 export const category = (g: Game): string => g.drawn.at(-1)!;
@@ -40,6 +42,8 @@ export const explode = (g: Game): Game => (g.phase === 'lit' ? { ...g, phase: 'b
 /** Le joueur qui tenait le téléphone perd une vie ; il ne reste qu'un joueur : fin. */
 export function loseLife(g: Game, i: number, pool: readonly string[], rng: Rng = Math.random): Game {
   if (g.phase !== 'boom' || !g.players[i] || g.players[i].lives === 0) return g;
+  // Il relance la manche, ou son voisin s'il est éliminé.
   const hit = { ...g, players: g.players.map((p, k) => (k === i ? { ...p, lives: p.lives - 1 } : p)) };
-  return alive(hit).length <= 1 ? { ...hit, phase: 'end' } : { ...hit, phase: 'ready', drawn: draw(g.drawn, pool, rng) };
+  const left = alive(hit);
+  return left.length <= 1 ? { ...hit, phase: 'end' } : { ...hit, phase: 'ready', drawn: draw(g.drawn, pool, rng), starter: left.find((k) => k >= i) ?? left[0]! };
 }

@@ -36,7 +36,7 @@ function makeQuestion(prompts: readonly ExpressPrompt[], i: number, rng: Rng): Q
   // Ni la question voisine de celle-ci, ni une question dont celle-ci est voisine.
   const usable = fisherYatesShuffle(prompts.flatMap((o, j) => (j === i || p.near.includes(j) || o.near.includes(i) ? [] : [o])), rng);
   const close = usable.filter((o) => family(o) === family(p)).slice(0, 1);
-  const theme = usable.filter((o) => !close.includes(o) && o.id.split('-')[0] === p.id.split('-')[0]).slice(0, 1);
+  const theme = usable.filter((o) => !close.includes(o) && o.id.split('-')[0] === p.id.split('-')[0]).slice(0, 2);
   const rest = usable.filter((o) => !close.includes(o) && !theme.includes(o));
   const wrong = [...close, ...theme, ...rest].slice(0, 3);
   const options = fisherYatesShuffle([p, ...wrong], rng).map((o) => o.text);

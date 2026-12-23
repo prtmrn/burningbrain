@@ -1,7 +1,7 @@
 // L'Infiltré — règles pures et qualité des paires.
 import { describe, expect, it } from 'vitest';
 import { normalize } from '@hotbrain/engine';
-import { clampSetup, createGame, dealNext, drawPair, eliminate, guessWord, nextRound, speakingOrder, winnerOf, wordOf, type Game } from '../src/infiltre/game';
+import { clampSetup, createGame, dealNext, drawPair, eliminate, guessWord, nextRound, points, speakingOrder, winnerOf, wordOf, type Game } from '../src/infiltre/game';
 import { PAIRS } from '../src/infiltre/pairs';
 
 const NAMES = ['Ana', 'Bob', 'Cleo', 'Dan', 'Eve', 'Flo'];
@@ -99,5 +99,13 @@ describe('paires', () => {
     for (let i = 0; i < pairs.length; i++) ({ seen } = drawPair(pairs, seen));
     expect(new Set(seen).size).toBe(pairs.length);
     expect(drawPair(pairs, seen).seen).toHaveLength(1);
+  });
+});
+
+describe('points', () => {
+  it('2 par civil, 4 par intrus, 6 pour l\'amnésique seul', () => {
+    const g = createGame(['a', 'b', 'c', 'd', 'e'], 1, true, ['x', 'y']);
+    const sum = (winner: 'civils' | 'intrus' | 'amnesique') => points({ ...g, winner }).reduce((a, b) => a + b, 0);
+    expect([sum('civils'), sum('intrus'), sum('amnesique')]).toEqual([6, 8, 6]);
   });
 });

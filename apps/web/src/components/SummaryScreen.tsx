@@ -52,7 +52,7 @@ export function SummaryScreen({
 
   return (
     <main className="summary" data-testid="summary">
-      <header>
+      <header className="summary-head">
         <p className="muted">{t('summary.reached')}</p>
         <p className="total" data-testid="summary-score">
           {completion.score} °C
@@ -64,7 +64,7 @@ export function SummaryScreen({
         {percentileText !== undefined && (
           <p data-testid="summary-percentile">{percentileText}</p>
         )}
-        <StreakBadge streak={streak} />
+        {streak > 0 && <StreakBadge streak={streak} />}
       </header>
 
       <section aria-label={t('summary.rounds.aria')}>

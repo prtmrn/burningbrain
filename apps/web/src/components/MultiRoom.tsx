@@ -8,6 +8,7 @@
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
+import { ShareButton } from './ShareButton';
 import { HeatBar } from './HeatBar';
 import { PixelWorld } from './PixelWorld';
 import { Thermometer } from './Thermometer';
@@ -312,11 +313,16 @@ export function MultiRoom({ code }: { code: string }) {
 
         {phase.kind === 'lobby' && (
           <section data-testid="multi-lobby">
-            <h1>{t('multi.room', { code: C })}</h1>
-            <p className="lead">
-              {themeName(state.theme)} · {state.rounds} · {state.roundSec === 0 ? t('setup.unlimited') : t('setup.seconds', { s: state.roundSec })}
+            <p className="muted">{t('multi.code')}</p>
+            <h1 className="room-code">{C}</h1>
+            <ShareButton
+              text={t('multi.invite.text', { code: C, url: `${window.location.origin}/multi/${C}` })}
+              label={t('multi.invite')}
+              className="secondary"
+            />
+            <p className="muted">
+              {t(isBrain ? 'mode.brain' : 'mode.boiling')} · {themeName(state.theme)} · {t('multi.lobby.settings', { n: state.rounds, time: state.roundSec === 0 ? t('setup.unlimited').toLowerCase() : t('setup.seconds', { s: state.roundSec }) })}
             </p>
-            <p className="muted">{t('multi.share.code')} <strong>{C}</strong></p>
             <h2>{t('multi.players', { n: state.players.length })}</h2>
             <ul className="found-list" data-testid="multi-players">
               {state.players.map((p) => (
@@ -347,23 +353,18 @@ export function MultiRoom({ code }: { code: string }) {
 
         {phase.kind === 'answering' && state.current && state.mode === 'brain' && (
           <section data-testid="multi-answering">
-            <p className="prompt-label">{t('multi.question', { n: state.current.round + 1, total: state.rounds })} · {state.roundSec === 0 ? t('setup.unlimited') : `${secs(phase.endsAt - serverNow)} s`}</p>
+            <p className="prompt-label">{t('multi.question', { n: state.current.round + 1, total: state.rounds })}{state.roundSec === 0 && ` · ${t('setup.unlimited')}`}</p>
             {state.roundSec !== 0 && (
               <CountdownBar remainingMs={phase.endsAt - serverNow} totalMs={state.roundMs ?? state.roundSec * 1000} />
             )}
             {state.ranking.length > 0 && (
               <ol className="mp-ranking" data-testid="multi-ranking">
                 {state.ranking.map((r) => (
-                  <li key={r.playerId}><span>{r.name}</span> <strong>{r.score}</strong></li>
+                  <li key={r.playerId} className={r.playerId === state.me ? 'me' : undefined}><span>{r.name}</span> <strong>{brainUnlimited ? `${formatPercent(pctOfTotal(r.score), lang)} %` : r.score}</strong></li>
                 ))}
               </ol>
             )}
             <h2 className="prompt-text">{state.current.text}</h2>
-            <BrainMeter
-              value={brainUnlimited ? pctOfTotal(myTotal) : myTotal}
-              goal={brainUnlimited ? 100 : state.brainGoal ?? 500}
-              percent={brainUnlimited}
-            />
             <form onSubmit={submit} className="answer-row">
               <input
                 type="text"
@@ -396,32 +397,24 @@ export function MultiRoom({ code }: { code: string }) {
                 </span>
               ))}
             </div>
-            {state.showScores && (
-              <table className="ranking" data-testid="multi-live-ranking">
-                <tbody>
-                  {state.ranking.map((row, i) => (
-                    <tr key={row.playerId} className={row.playerId === state.me ? 'me' : undefined}>
-                      <td>{i + 1}</td>
-                      <td>{row.name}</td>
-                      <td>{brainUnlimited ? `${formatPercent(pctOfTotal(row.score), lang)} %` : `${row.score} ${t('brain.summary.stats.unit')}`}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            )}
+            <BrainMeter
+              value={brainUnlimited ? pctOfTotal(myTotal) : myTotal}
+              goal={brainUnlimited ? 100 : state.brainGoal ?? 500}
+              percent={brainUnlimited}
+            />
           </section>
         )}
 
         {phase.kind === 'answering' && state.current && state.mode !== 'brain' && (
           <section data-testid="multi-answering">
-            <p className="prompt-label">{t('multi.question', { n: state.current.round + 1, total: state.rounds })} · {state.roundSec === 0 ? t('setup.unlimited') : `${secs(phase.endsAt - serverNow)} s`}</p>
+            <p className="prompt-label">{t('multi.question', { n: state.current.round + 1, total: state.rounds })}{state.roundSec === 0 && ` · ${t('setup.unlimited')}`}</p>
             {state.roundSec !== 0 && (
               <CountdownBar remainingMs={phase.endsAt - serverNow} totalMs={state.roundMs ?? state.roundSec * 1000} />
             )}
             {state.ranking.length > 0 && (
               <ol className="mp-ranking" data-testid="multi-ranking">
                 {state.ranking.map((r) => (
-                  <li key={r.playerId}><span>{r.name}</span> <strong>{r.score}</strong></li>
+                  <li key={r.playerId} className={r.playerId === state.me ? 'me' : undefined}><span>{r.name}</span> <strong>{brainUnlimited ? `${formatPercent(pctOfTotal(r.score), lang)} %` : r.score}</strong></li>
                 ))}
               </ol>
             )}
@@ -500,7 +493,8 @@ export function MultiRoom({ code }: { code: string }) {
 
         {phase.kind === 'done' && (
           <section data-testid="multi-done">
-            {state.winnerId && (
+            {/* Un vainqueur seulement s'il a marqué et qu'il est seul en tête. */}
+            {state.winnerId && (state.ranking[0]?.score ?? 0) > (state.ranking[1]?.score ?? 0) && (
               <p className="lead" data-testid="multi-winner">
                 {t('multi.winner', { name: state.ranking.find((r) => r.playerId === state.winnerId)?.name ?? '' })}
               </p>
@@ -534,10 +528,12 @@ export function MultiRoom({ code }: { code: string }) {
                 </details>
               </article>
             ))}
-            {state.isHost && (
-              <button type="button" className="big" onClick={replay} data-testid="multi-replay">{t('multi.replay')}</button>
-            )}
-            <a href="/multi"><button type="button" className="big secondary">{t('multi.back')}</button></a>
+            <footer className="end-actions">
+              {state.isHost && (
+                <button type="button" onClick={replay} data-testid="multi-replay">{t('multi.replay')}</button>
+              )}
+              <a href="/multi" className="btn secondary">{t('multi.back')}</a>
+            </footer>
           </section>
         )}
       </main>

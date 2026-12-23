@@ -11,7 +11,7 @@ export const PAIRS: Record<Lang, readonly Pair[]> = {
   fr: [
     // À table
     ['Croissant', 'Pain au chocolat'], ['Raclette', 'Fondue'], ['Crêpe', 'Gaufre'], ['Ketchup', 'Mayonnaise'],
-    ['Thé', 'Café'], ['Vin rouge', 'Champagne'], ['Pizza', 'Quiche'], ['Sushi', 'Huître'], ['Burger', 'Kebab'],
+    ['Thé', 'Café'], ['Vin rouge', 'Champagne'], ['Pizza', 'Quiche'], ['Sushi', 'Tartare'], ['Burger', 'Kebab'],
     ['Nutella', 'Confiture'], ['Camembert', 'Roquefort'], ['Citron', 'Pamplemousse'], ['Fraise', 'Framboise'],
     ['Carotte', 'Radis'], ['Oignon', 'Ail'], ['Riz', 'Pâtes'], ['Frites', 'Chips'], ['Glace', 'Sorbet'],
     ['Miel', 'Sirop d\'érable'], ['Pastèque', 'Melon'], ['Bière', 'Cidre'], ['Biscuit', 'Gâteau'],
@@ -24,21 +24,21 @@ export const PAIRS: Record<Lang, readonly Pair[]> = {
     ['Cochon', 'Sanglier'], ['Perroquet', 'Paon'], ['Souris', 'Hamster'], ['Dragon', 'Dinosaure'],
     // Maison et objets
     ['Canapé', 'Lit'], ['Douche', 'Piscine'], ['Couteau', 'Ciseaux'], ['Fourchette', 'Peigne'], ['Miroir', 'Fenêtre'],
-    ['Bougie', 'Lampe torche'], ['Oreiller', 'Peluche'], ['Frigo', 'Climatisation'], ['Four', 'Cheminée'],
+    ['Bougie', 'Lampe torche'], ['Oreiller', 'Couette'], ['Frigo', 'Congélateur'], ['Four', 'Cheminée'],
     ['Balai', 'Aspirateur'], ['Parapluie', 'Parasol'], ['Montre', 'Réveil'], ['Lunettes', 'Jumelles'],
     ['Valise', 'Sac à dos'], ['Clé', 'Mot de passe'], ['Stylo', 'Crayon'], ['Livre', 'Magazine'], ['Marteau', 'Hache'],
-    ['Télécommande', 'Manette'], ['Brosse à dents', 'Rouge à lèvres'], ['Savon', 'Dentifrice'], ['Ascenseur', 'Escalator'],
-    ['Échelle', 'Escalier'], ['Poubelle', 'Boîte aux lettres'], ['Cadeau', 'Colis'], ['Briquet', 'Allumette'],
-    ['Ballon de baudruche', 'Bulle de savon'], ['Puzzle', 'Lego'], ['Masque', 'Perruque'], ['Couverture', 'Écharpe'],
+    ['Télécommande', 'Manette'], ['Brosse à dents', 'Brosse à cheveux'], ['Savon', 'Dentifrice'], ['Ascenseur', 'Escalator'],
+    ['Échelle', 'Escalier'], ['Placard', 'Tiroir'], ['Cadeau', 'Colis'], ['Briquet', 'Allumette'],
+    ['Ballon de baudruche', 'Bulle de savon'], ['Puzzle', 'Lego'], ['Masque', 'Perruque'], ['Plaid', 'Écharpe'],
     // Vêtements
     ['Chaussettes', 'Gants'], ['Chapeau', 'Casque'], ['Jupe', 'Short'], ['Cravate', 'Collier'], ['Pyjama', 'Peignoir'],
     ['Tongs', 'Pantoufles'], ['Maillot de bain', 'Sous-vêtements'], ['Bague', 'Boucle d\'oreille'], ['Tatouage', 'Piercing'],
     // Lieux et voyages
-    ['Plage', 'Désert'], ['Hôtel', 'Camping'], ['Aéroport', 'Gare'], ['Hôpital', 'Pharmacie'], ['Prison', 'Pensionnat'],
-    ['Cimetière', 'Musée'], ['Cinéma', 'Théâtre'], ['Boîte de nuit', 'Concert'], ['Église', 'Château'],
+    ['Plage', 'Désert'], ['Hôtel', 'Camping'], ['Aéroport', 'Gare'], ['Hôpital', 'Pharmacie'], ['Prison', 'Caserne'],
+    ['Musée', 'Galerie d\'art'], ['Cinéma', 'Théâtre'], ['Boîte de nuit', 'Concert'], ['Église', 'Château'],
     ['Zoo', 'Aquarium'], ['Bibliothèque', 'Librairie'], ['Supermarché', 'Marché'], ['Paris', 'Londres'],
     ['Tour Eiffel', 'Statue de la Liberté'], ['Île déserte', 'Oasis'], ['Montagne', 'Volcan'], ['Forêt', 'Jungle'],
-    ['Lac', 'Rivière'], ['Ferme', 'Jardin'], ['Pôle Nord', 'Station de ski'], ['Coiffeur', 'Dentiste'], ['École', 'Colonie de vacances'],
+    ['Lac', 'Rivière'], ['Ferme', 'Jardin'], ['Pôle Nord', 'Station de ski'], ['Coiffeur', 'Esthéticienne'], ['École', 'Colonie de vacances'],
     // Transports
     ['Vélo', 'Trottinette'], ['Avion', 'Hélicoptère'], ['Métro', 'Bus'], ['Bateau', 'Sous-marin'], ['Moto', 'Quad'],
     ['Ambulance', 'Camion de pompiers'], ['Fusée', 'Montgolfière'], ['Taxi', 'Limousine'], ['Tracteur', 'Tank'],
@@ -50,21 +50,21 @@ export const PAIRS: Record<Lang, readonly Pair[]> = {
     ['Princesse', 'Mariée'], ['Ninja', 'Samouraï'], ['Voisin', 'Colocataire'], ['Belle-mère', 'Grand-mère'],
     // Sports et loisirs
     ['Football', 'Rugby'], ['Tennis', 'Ping-pong'], ['Ski', 'Patinage'], ['Boxe', 'Escrime'], ['Pétanque', 'Bowling'],
-    ['Surf', 'Skateboard'], ['Yoga', 'Sieste'], ['Échecs', 'Dames'], ['Poker', 'Loto'], ['Guitare', 'Violon'],
-    ['Karaoké', 'Chorale'], ['Tir à l\'arc', 'Fléchettes'], ['Escalade', 'Parachute'], ['Pêche', 'Chasse'],
+    ['Surf', 'Skateboard'], ['Yoga', 'Méditation'], ['Échecs', 'Dames'], ['Poker', 'Loto'], ['Guitare', 'Violon'],
+    ['Karaoké', 'Chorale'], ['Tir à l\'arc', 'Fléchettes'], ['Parachute', 'Saut à l\'élastique'], ['Pêche', 'Chasse'],
     ['Danse', 'Gymnastique'], ['Marathon', 'Randonnée'], ['Manège', 'Balançoire'],
     // Fêtes et moments
     ['Mariage', 'Enterrement'], ['Anniversaire', 'Nouvel An'], ['Noël', 'Pâques'], ['Halloween', 'Carnaval'],
     ['Premier baiser', 'Premier rendez-vous'], ['Vacances', 'Week-end'], ['Examen', 'Entretien d\'embauche'],
-    ['Déménagement', 'Grand ménage'], ['Coup de foudre', 'Coup de soleil'], ['Rêve', 'Souvenir'], ['Secret', 'Mensonge'],
+    ['Déménagement', 'Grand ménage'], ['Coup de foudre', 'Amour de vacances'], ['Rêve', 'Souvenir'], ['Secret', 'Mensonge'],
     // Nature et corps
     ['Pluie', 'Neige'], ['Orage', 'Feu d\'artifice'], ['Soleil', 'Lune'], ['Arc-en-ciel', 'Aurore boréale'],
-    ['Étoile', 'Planète'], ['Rose', 'Tulipe'], ['Cactus', 'Sapin'], ['Barbe', 'Moustache'], ['Rire', 'Éternuement'],
-    ['Rhume', 'Allergie'], ['Larme', 'Transpiration'],
+    ['Étoile', 'Planète'], ['Rose', 'Tulipe'], ['Cactus', 'Sapin'], ['Barbe', 'Moustache'], ['Hoquet', 'Éternuement'],
+    ['Rhume', 'Allergie'], ['Larme', 'Goutte de pluie'],
     // Écrans
-    ['Instagram', 'TikTok'], ['Netflix', 'YouTube'], ['SMS', 'Mail'], ['Selfie', 'Photo d\'identité'], ['Wifi', 'Batterie'],
+    ['Instagram', 'TikTok'], ['Netflix', 'YouTube'], ['SMS', 'Mail'], ['Selfie', 'Photo d\'identité'], ['Wifi', 'Bluetooth'],
     ['Dessin animé', 'Bande dessinée'], ['Harry Potter', 'Le Seigneur des anneaux'], ['Star Wars', 'Star Trek'],
-    ['Mario', 'Sonic'], ['Pikachu', 'Bob l\'éponge'], ['Titanic', 'Avatar'], ['Télé-réalité', 'Journal télévisé'],
+    ['Mario', 'Sonic'], ['Pikachu', 'Totoro'], ['Titanic', 'Pirates des Caraïbes'], ['Télé-réalité', 'Jeu télévisé'],
   ],
   en: [
     ['Tea', 'Coffee'], ['Pancake', 'Waffle'], ['Ketchup', 'Mayonnaise'], ['Pizza', 'Pie'], ['Burger', 'Hot dog'],

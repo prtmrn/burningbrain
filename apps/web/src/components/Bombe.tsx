@@ -7,24 +7,23 @@
 import { useEffect, useState } from 'react';
 import { GameBar } from './GameBar';
 import { PlayerNames, hasDuplicate } from './PlayerNames';
-import { useExpress } from '../express';
 import { storedMuted, useSoundPref } from '../hooks/useSoundPref';
 import { useT } from '../i18n';
 import { playBoom, playTick } from '../sound';
 import { fitNames } from '../state/infiltre-store';
 import { loadBombe, saveBombe, type BombeSave } from '../state/bombe-store';
+import { CATEGORIES } from '../bombe/categories';
 import { MAX_PLAYERS, MIN_PLAYERS, alive, category, changeCategory, createGame, explode, fuseMs, light, loseLife, type Game } from '../bombe/game';
 
 export function Bombe() {
   const [t, lang] = useT();
-  const prompts = useExpress(lang);
   const [save, setSave] = useState<BombeSave | null>(null);
   const [soundOff, toggleSound] = useSoundPref(storedMuted());
 
   useEffect(() => {
     const s = loadBombe();
     const wanted = Number(new URLSearchParams(window.location.search).get('joueurs'));
-    const resume = s.game !== null && s.lang === lang && (s.game.phase !== 'end' || !wanted);
+    const resume = s.game !== null && s.lang === lang && s.game.phase !== 'end';
     setSave(resume ? s : { ...s, game: null, names: fitNames(s.names, wanted, MIN_PLAYERS, MAX_PLAYERS) });
   }, [lang]);
   useEffect(() => {
@@ -36,15 +35,9 @@ export function Bombe() {
     window.scrollTo(0, 0);
   }, [game?.phase]);
 
-  if (!save || prompts === null || prompts === 'error')
-    return (
-      <>
-        <GameBar icon="bombe" title={t('bom.title')} />
-        <main className="fam"><p className="fam-status" role="status">{t(prompts === 'error' ? 'express.error' : 'express.loading')}</p></main>
-      </>
-    );
+  if (!save) return null;
 
-  const pool = prompts.filter((p) => p.easy).map((p) => p.text);
+  const pool = CATEGORIES[lang];
   const duplicate = hasDuplicate(save.names);
   const setGame = (g: Game | null): void => setSave({ ...save, lang, game: g });
   const start = (): void =>
@@ -73,6 +66,7 @@ export function Bombe() {
             <p className="lead">{t('bom.category')}</p>
             <h1 className="bom-category">{category(game)}</h1>
             <p>{t('bom.how')}</p>
+            {game.starter !== undefined && <p className="bom-starter" data-testid="bom-starter">{t('bom.starter', { name: game.players[game.starter]!.name })}</p>}
             <button type="button" className="big" onClick={() => setGame(light(game))} data-testid="bom-light">{t('bom.light')}</button>
             <p><button type="button" className="secondary" onClick={() => setGame(changeCategory(game, pool))} data-testid="bom-change">{t('bom.change')}</button></p>
             <Lives game={game} />

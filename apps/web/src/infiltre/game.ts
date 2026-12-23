@@ -132,6 +132,15 @@ export function nextRound(g: Game, rng: Rng = Math.random): Game {
   return { ...g, phase: 'clues', round: g.round + 1, first: pickFirst(g.players, rng), lastOut: null, guess: null };
 }
 
+/** Points de fin de partie : 2 par civil, 4 par intrus encore en jeu ou non, 6 pour l'amnésique qui gagne seul. */
+export function points(g: Game): number[] {
+  return g.players.map(({ role }) => {
+    if (g.winner === 'civils') return role === 'civil' ? 2 : 0;
+    if (g.winner === 'intrus') return role === 'civil' ? 0 : 4;
+    return g.winner === 'amnesique' && role === 'amnesique' ? 6 : 0;
+  });
+}
+
 /** Tire une paire jamais vue ; quand tout est vu, on repart de zéro. */
 export function drawPair(pairs: readonly Pair[], seen: string[], rng: Rng = Math.random): { pair: Pair; seen: string[] } {
   const fresh = pairs.filter((p) => !seen.includes(p[0]));
