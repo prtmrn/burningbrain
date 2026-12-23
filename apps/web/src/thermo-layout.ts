@@ -3,16 +3,13 @@
 // Pur (aucun DOM) : évite que 0 / 29,8 / 37 °C se superposent.
 // ─────────────────────────────────────────────────────────────
 
-/** Hauteurs (px depuis le bas) des jalons, écartées d'au moins `minGap`.
- *  Entrée triée croissante ; l'ordre est conservé, seule la position bouge
- *  vers le haut, le long de la colonne. */
-export function spreadLabels(heights: number[], minGap: number): number[] {
-  const out = [...heights];
-  for (let i = 1; i < out.length; i++) {
-    const prev = out[i - 1] as number;
-    if ((out[i] as number) - prev < minGap) out[i] = prev + minGap;
-  }
-  return out;
+const LABEL_GAP_PX = 18;
+
+/** Position CSS du i-ème jalon : sa hauteur en % du tube, repoussée vers le haut pour
+ *  rester à au moins 18 px de chacun des précédents. En %, elle suit le tube quand la
+ *  fenêtre change de hauteur. `heights` : % croissants. */
+export function labelBottom(heights: number[], i: number): string {
+  return `max(${heights.slice(0, i + 1).map((h, j) => `${h.toFixed(2)}% + ${(i - j) * LABEL_GAP_PX}px`).join(', ')})`;
 }
 
 /** Format français : 29.8 → "29,8". */

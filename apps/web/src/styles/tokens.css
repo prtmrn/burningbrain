@@ -659,7 +659,6 @@ body::after { background: repeating-linear-gradient(to bottom, transparent 0 3px
 .brain-meter-label { margin: 0.3rem 0 0; font-size: 1.5rem; }
 .brain-meter-label strong { color: #ff8fb4; }
 .brain-meter .float-score { position: absolute; left: 50%; top: 20%; transform: translateX(-50%); }
-.brain-session { grid-template-columns: 1fr; max-width: 760px; }
 .brain-verdict { text-align: center; }
 .brain-verdict.won { color: #ffe08a; text-shadow: 0 0 16px rgba(255, 200, 80, 0.7); }
 
@@ -791,7 +790,7 @@ body::after { background: repeating-linear-gradient(to bottom, transparent 0 3px
 /* Ordinateur : écran de jeu centré verticalement sous la barre, tube adapté à la hauteur */
 @media (min-width: 721px) {
   .session { min-height: calc(100vh - 62px); align-content: center; }
-  .thermo-tube { height: clamp(300px, calc(100vh - 300px), 620px); }
+  .thermo-tube, .thermo-scale { height: clamp(300px, calc(100vh - 300px), 620px); }
 }
 /* Boiling : le total est déjà affiché par le thermomètre (pas de doublon) ; le HUD reste pour les tests et Brain */
 .session:not(.brain-session) .hud { display: none; }
@@ -939,6 +938,7 @@ html.colorblind .tier-badge { border-style: none; }
 [data-testid='multi-answering'] .brain-meter { width: auto; margin: 0 auto 0.4rem; }
 [data-testid='multi-answering'] .brain-meter-svg { width: 130px; margin: 0 auto; }
 [data-testid='multi-answering'] .brain-meter-label { font-size: 1.1rem; }
+@media (min-width: 721px) and (max-height: 720px) { .brain-session .brain-meter-svg { width: 130px; margin: 0 auto; } }
 .brain-verdict.won { text-shadow: none; }
 
 /* Panneaux devant le décor pixel */

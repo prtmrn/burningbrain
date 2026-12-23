@@ -8,7 +8,6 @@
 import { useEffect, useRef, useState, type CSSProperties } from 'react';
 import type { GameConfig, HotCompletion, HotDiveState, LoadedBank } from '@hotbrain/engine';
 import type { DiveSession } from '../hooks/useDiveSession';
-import { MILESTONES } from '../content';
 import { riseDurationMs, T_FEEDBACK } from '../motion';
 import { hotbrainConfig, isUnlimitedRound } from '../config';
 import { playFusion, playMiss, playTier } from '../sound';
@@ -368,7 +367,7 @@ export function SessionScreen({
           )}
         </div>
 
-        <Thermometer score={score} max={maxScore} milestones={MILESTONES.map((m, i) => ({ ...m, label: t(`ms.${i}`) })).filter((m) => m.temperature <= maxScore)} riseMs={riseMs} />
+        <Thermometer score={score} max={maxScore} riseMs={riseMs} />
       </div>
     </>
   );

@@ -15,9 +15,10 @@ export function worldTemp(score: number, rounds: number): number {
   return (score * 700) / maxHeat(rounds);
 }
 
-/** Décor du mode Brain : la part du cerveau remplie (0 → 1) parcourt les mêmes paliers. */
-export function brainTemp(ratio: number): number {
-  return Math.max(0, Math.min(1, ratio)) * 700;
+/** Température du mode Brain : 700 °C à l'objectif de neurones. En durée illimitée, l'objectif
+ *  vaut par question : le % de toutes les réponses possibles laisserait le jeu sur la banquise. */
+export function brainTemp(neurons: number, goal: number, unlimitedRounds?: number): number {
+  return Math.round(Math.min(1, neurons / (goal * (unlimitedRounds ?? 1))) * 700);
 }
 
 /** Indice du palier (0 → 9) pour une température en °C. */

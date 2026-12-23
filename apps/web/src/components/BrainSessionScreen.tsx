@@ -10,7 +10,7 @@ import { sheetCeiling, type BrainDiveState, type GameConfig, type LoadedBank, ty
 import { formatPercent, percentOf } from '../percent';
 import type { DiveSession } from '../hooks/useDiveSession';
 import { useSoundPref } from '../hooks/useSoundPref';
-import { TIER_ICONS, TIER_LABELS } from '../content';
+import { MAX_TEMPERATURE, TIER_ICONS, TIER_LABELS } from '../content';
 import { BRAIN_GOAL, hotbrainConfig, isUnlimitedRound } from '../config';
 import { playMiss, playTier } from '../sound';
 import { PromptCard } from './PromptCard';
@@ -18,7 +18,9 @@ import { AnswerInput } from './AnswerInput';
 import { CountdownBar } from './CountdownBar';
 import { BrainMeter } from './BrainMeter';
 import { GameBar } from './GameBar';
+import { HeatBar } from './HeatBar';
 import { PixelWorld } from './PixelWorld';
+import { Thermometer } from './Thermometer';
 import { brainTemp } from '../pixelworld/stages';
 import { useT } from '../i18n';
 
@@ -60,11 +62,13 @@ export function BrainSessionScreen({
   const lastAccepted = s?.currentAnswers[s.currentAnswers.length - 1];
   const goal = config.modes.brain.winScore ?? BRAIN_GOAL;
   const unlimited = isUnlimitedRound(config.modes.brain.roundMs);
-  const ceilingNow = promptIds.reduce((a, id) => {
+  // partie finie : ses propres questions (rouverte plus tard, le tirage de promptIds a changé)
+  const ceilingNow = (s?.phase === 'done' ? s.results.map((r) => r.promptId) : promptIds).reduce((a, id) => {
     const sh = bank.sheets.get(id);
     return a + (sh ? sheetCeiling(sh) : 0);
   }, 0);
   const pct = (pts: number): number => percentOf(pts, ceilingNow);
+  const temp = brainTemp(total, goal, unlimited ? config.modes.brain.rounds : undefined);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -142,23 +146,20 @@ export function BrainSessionScreen({
   }
 
   if (phase === 'done') {
-    const ceiling = promptIds.reduce((a, id) => {
-      const sh = bank.sheets.get(id);
-      return a + (sh ? sheetCeiling(sh) : 0);
-    }, 0);
     const found = s.results.reduce((a, r) => a + r.answersGiven.length, 0);
     const won = unlimited ? pct(banked) >= 100 : banked >= goal;
     return (
       <>
         {bar}
-        <PixelWorld temp={brainTemp(unlimited ? pct(banked) / 100 : banked / goal)} ambient={false} />
+        <PixelWorld temp={temp} ambient={false} />
         <main className="summary" data-testid="brain-summary">
           <h1 className={`brain-verdict${won ? ' won' : ''}`} data-testid="brain-verdict">
             {won ? t('brain.won') : t('brain.notyet')}
           </h1>
+          <p className="total brain-verdict" data-testid="brain-temperature">{temp} °C</p>
           <BrainMeter value={unlimited ? pct(banked) : banked} goal={unlimited ? 100 : goal} percent={unlimited} />
           <p className="lead">
-            {t('brain.summary.stats', { found, pct: unlimited ? formatPercent(pct(banked), lang) : ceiling > 0 ? Math.round((100 * banked) / ceiling) : 0 })}
+            {t('brain.summary.stats', { found, pct: unlimited ? formatPercent(pct(banked), lang) : ceilingNow > 0 ? Math.round((100 * banked) / ceilingNow) : 0 })}
           </p>
           {s.results.map((r) => {
             const sheet = bank.sheets.get(r.promptId);
@@ -233,9 +234,10 @@ export function BrainSessionScreen({
   return (
     <>
       {bar}
-      <PixelWorld temp={brainTemp(unlimited ? pct(total) / 100 : total / goal)} muted={soundOff} />
+      <PixelWorld temp={temp} muted={soundOff} />
       <div className="session brain-session" data-testid="session-root">
         <div className="session-main">
+          <HeatBar score={temp} max={MAX_TEMPERATURE} />
           <div className="hud">
             <span className="score" data-testid="hud-score">{unlimited ? `${formatPercent(pct(total), lang)} %` : t('brain.hud', { total, goal })}</span>
             <span className="muted">{t('multi.found.count', { n: s.currentAnswers.length, s: s.currentAnswers.length > 1 ? 's' : '' })}</span>
@@ -304,6 +306,7 @@ export function BrainSessionScreen({
             </div>
           )}
         </div>
+        <Thermometer score={temp} max={MAX_TEMPERATURE} />
       </div>
     </>
   );

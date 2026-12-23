@@ -26,12 +26,16 @@ describe('paliers du décor Boiling', () => {
     expect(worldTemp(412, 7)).toBe(412); // la partie du jour ne change pas
   });
 
-  it('Brain : banquise cerveau vide, enfer avant qu’il soit plein, borné au-delà de l’objectif', () => {
-    expect(stageFor(brainTemp(0))).toBe(0);
-    expect(stageFor(brainTemp(0.5))).toBe(7);
-    expect(stageFor(brainTemp(0.8))).toBe(9);
-    expect(brainTemp(1.4)).toBe(700);
-    expect(brainTemp(-1)).toBe(0);
+  it('Brain : banquise sans neurone, enfer avant l’objectif, borné au-delà', () => {
+    expect(stageFor(brainTemp(0, 500))).toBe(0);
+    expect(brainTemp(250, 500)).toBe(350);
+    expect(stageFor(brainTemp(400, 500))).toBe(9);
+    expect(brainTemp(1225, 500)).toBe(700);
+  });
+
+  it('Brain illimité : l’objectif vaut par question', () => {
+    expect(brainTemp(500, 500, 5)).toBe(140);
+    expect(brainTemp(2500, 500, 5)).toBe(700);
   });
 
   it('secousse et flash : 100 °C, 450 °C et 550 °C', () => {

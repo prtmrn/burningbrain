@@ -8,14 +8,16 @@
 // ─────────────────────────────────────────────────────────────
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
+import { HeatBar } from './HeatBar';
 import { PixelWorld } from './PixelWorld';
-import { brainTemp, worldTemp } from '../pixelworld/stages';
+import { Thermometer } from './Thermometer';
+import { brainTemp, maxHeat, worldTemp } from '../pixelworld/stages';
 import { storedMuted, useSoundPref } from '../hooks/useSoundPref';
 import { CountdownBar } from './CountdownBar';
 import { BrainMeter } from './BrainMeter';
 import { formatPercent, percentOf } from '../percent';
 import { loadMulti, saveMulti, type MultiMe } from '../state/multi-store';
-import { TIER_ICONS } from '../content';
+import { MAX_TEMPERATURE, TIER_ICONS } from '../content';
 import { useT, useLang, type Lang } from '../i18n';
 import { errorText } from '../i18n/errors';
 
@@ -291,20 +293,22 @@ export function MultiRoom({ code }: { code: string }) {
   const brainUnlimited = state.mode === 'brain' && state.roundSec === 0;
   const ceilingTotal = state.ceiling ?? 0;
   const pctOfTotal = (pts: number): number => percentOf(pts, ceilingTotal);
+  const isBrain = state.mode === 'brain';
+  const inGame = phase.kind !== 'lobby' && phase.kind !== 'done';
+  // Boiling : le score est la température ; Brain : elle monte avec les neurones
+  const temp = isBrain
+    ? brainTemp(myTotal, state.brainGoal ?? 500, brainUnlimited ? state.rounds : undefined)
+    : state.ranking.find((r) => r.playerId === state.me)?.score ?? 0;
+  const maxTemp = isBrain ? MAX_TEMPERATURE : maxHeat(state.rounds);
 
   return (
     <>
       {bar}
-      <PixelWorld
-        temp={
-          state.mode === 'brain'
-            ? brainTemp(brainUnlimited ? pctOfTotal(myTotal) / 100 : myTotal / (state.brainGoal ?? 500))
-            : worldTemp(state.ranking.find((r) => r.playerId === state.me)?.score ?? 0, state.rounds)
-        }
-        muted={soundOff}
-      />
+      <PixelWorld temp={isBrain ? temp : worldTemp(temp, state.rounds)} muted={soundOff} />
+      <div className={inGame ? 'session' : undefined}>
       <main className="summary" data-testid="multi-room">
         {error && <p className="feedback rejected" role="alert">{error}</p>}
+        {inGame && <HeatBar score={temp} max={maxTemp} />}
 
         {phase.kind === 'lobby' && (
           <section data-testid="multi-lobby">
@@ -508,7 +512,7 @@ export function MultiRoom({ code }: { code: string }) {
                   <tr key={row.playerId} className={row.playerId === state.me ? 'me' : undefined}>
                     <td>{i + 1}</td>
                     <td>{row.name}</td>
-                    <td>{brainUnlimited ? `${formatPercent(pctOfTotal(row.score), lang)} %` : `${row.score} °C`}</td>
+                    <td>{brainUnlimited ? `${formatPercent(pctOfTotal(row.score), lang)} %` : `${row.score} ${isBrain ? t('brain.summary.stats.unit') : '°C'}`}</td>
                     <td>{t('multi.found.count', { n: row.answers, s: row.answers > 1 ? 's' : '' })}</td>
                   </tr>
                 ))}
@@ -537,6 +541,8 @@ export function MultiRoom({ code }: { code: string }) {
           </section>
         )}
       </main>
+      {inGame && <Thermometer score={temp} max={maxTemp} />}
+      </div>
     </>
   );
 }
