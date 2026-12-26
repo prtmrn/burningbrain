@@ -4,7 +4,7 @@
 // foot/Shell.tsx — coque des jeux de foot : base chargée, partie du jour ou
 // libre, fin de partie, saisie d'un joueur, chronomètre, clavier.
 // ─────────────────────────────────────────────────────────────
-import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { fnv1a32, mulberry32, normalize } from '@hotbrain/engine';
 import { GameBar } from '../GameBar';
 import { ShareButton } from '../ShareButton';
@@ -53,6 +53,8 @@ export interface SoloProps<G> {
   isOver(g: G): boolean;
   /** Titre de fin, repris dans le texte partagé : ne doit pas révéler la réponse. */
   score(p: Play<G>): string;
+  /** Points dans un salon : le plus haut gagne. */
+  points(g: G, db: Db): number;
   /** Repère dans la barre : « 2/8 ». */
   pill?(p: Play<G>): string | null;
   /** Fin de partie : les réponses. */
@@ -62,7 +64,69 @@ export interface SoloProps<G> {
 }
 
 export function SoloGame<G>(props: SoloProps<G>) {
-  return <WithDb id={props.id}>{(db) => <Loaded {...props} db={db} />}</WithDb>;
+  const room = useContext(RoomContext);
+  return <WithDb id={props.id}>{(db) => (room ? <InRoom {...props} db={db} room={room} /> : <Loaded {...props} db={db} />)}</WithDb>;
+}
+
+/** Partie jouée dans un salon : même tirage pour tous, points envoyés à chaque coup. */
+export interface Room {
+  /** Change à chaque partie : la sauvegarde suit. */
+  key: string;
+  seed: number;
+  /** Langue du tirage, celle de l'hôte. */
+  lang: Lang;
+  title: string;
+  closed: boolean;
+  /** Chrono et classement, au-dessus du jeu. */
+  top: ReactNode;
+  onScore(score: number, done: boolean): void;
+}
+export const RoomContext = createContext<Room | null>(null);
+
+const ROOM_KEY = 'footybrain:room';
+function savedGame<G>(key: string): G | null {
+  try {
+    const s = JSON.parse(window.sessionStorage.getItem(ROOM_KEY) ?? 'null') as { key: string; game: G } | null;
+    return s?.key === key ? s.game : null;
+  } catch {
+    return null;
+  }
+}
+
+function InRoom<G>({ id, create, isOver, points, score, pill, recap, children, db, room }: SoloProps<G> & { db: Db; room: Room }) {
+  const [t, lang] = useT();
+  const [game, setGame] = useState<G>(() => savedGame<G>(room.key) ?? create(db, room.lang, mulberry32(room.seed)));
+  useEffect(() => {
+    try {
+      window.sessionStorage.setItem(ROOM_KEY, JSON.stringify({ key: room.key, game }));
+    } catch {
+      /* stockage indisponible : la partie repart de zéro si la page se recharge */
+    }
+  }, [room.key, game]);
+  const done = isOver(game);
+  const over = done || room.closed;
+  const n = points(game, db);
+  const { onScore } = room;
+  useEffect(() => onScore(n, done), [onScore, n, done]);
+  useEffect(() => {
+    if (over) window.scrollTo(0, 0);
+  }, [over, room.closed]);
+  const play: Play<G> = { db, lang, t, game, setGame };
+  const label = !over && pill?.(play);
+  return (
+    <>
+      <GameBar icon={id} title={t(`game.${id}`)} subtitle={room.title} right={label && <span className="round-pill">{label}</span>} />
+      <main className="fam foot" data-testid={`${id}-${over ? 'end' : 'play'}`}>
+        {room.top}
+        {over ? (
+          <>
+            {done && <h1>{score(play)}</h1>}
+            {recap(play)}
+          </>
+        ) : children(play)}
+      </main>
+    </>
+  );
 }
 
 function Loaded<G>({ id, create, isOver, score, pill, recap, children, db }: SoloProps<G> & { db: Db }) {

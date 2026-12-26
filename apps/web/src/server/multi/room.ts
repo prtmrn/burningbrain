@@ -22,6 +22,7 @@ import { DEFAULT_PREFERENCES } from '../../state/prefs-store';
 import { getJson, getKv, hgetallJson, setJson, ROOM_TTL_S, type Kv } from './kv';
 import { loadBank } from './bank';
 import { allowedPromptIds } from './pool';
+import { startFoot, type FootRoom } from './foot';
 import { COUNTDOWN_MS, MAX_PLAYERS, makeCode, phaseAt, type RoomPhase } from './phase';
 
 export interface RoomMeta {
@@ -35,8 +36,9 @@ export interface RoomMeta {
   hostId: string;
   createdAt: number;
   startAt: number | null;
-  /** 'hot' (une réponse par question) ou 'brain' (plusieurs réponses, neurones). */
-  mode?: 'hot' | 'brain';
+  /** 'hot' (une réponse par question), 'brain' (plusieurs réponses, neurones) ou 'foot' (voir foot.ts). */
+  mode?: 'hot' | 'brain' | 'foot';
+  foot?: FootRoom;
   brainGoal?: number;
   showScores?: boolean;
   /** Niveau de difficulté du salon (absent = auto). */
@@ -79,7 +81,7 @@ export type Verdict =
 
 const metaKey = (code: string): string => `mp:room:${code}`;
 const playersKey = (code: string): string => `mp:room:${code}:players`;
-const answersKey = (code: string): string => `mp:room:${code}:answers`;
+export const answersKey = (code: string): string => `mp:room:${code}:answers`;
 
 function randomId(): string {
   const a = new Uint32Array(2);
@@ -87,7 +89,7 @@ function randomId(): string {
   return `${a[0]!.toString(36)}${a[1]!.toString(36)}`;
 }
 
-function rand(): number {
+export function rand(): number {
   const a = new Uint32Array(1);
   crypto.getRandomValues(a);
   return a[0]! / 4294967296;
@@ -128,7 +130,6 @@ export interface CreateInput {
 }
 
 export async function createRoom(input: CreateInput): Promise<{ code: string; playerId: string }> {
-  const kv = getKv();
   if (input.lang !== 'fr' && input.theme !== 'general') throw new Error('Ce thème n\'est pas disponible dans cette langue');
   const bank = await loadBank(input.theme, input.origin);
   const mode: 'hot' | 'brain' = input.mode === 'brain' ? 'brain' : 'hot';
@@ -137,6 +138,26 @@ export async function createRoom(input: CreateInput): Promise<{ code: string; pl
   if (filterByDifficulty(bank.prompts, input.difficulty).length < input.rounds) {
     throw new Error('banque trop petite pour ce niveau de difficulté');
   }
+  return openRoom(input.name, input.lang, {
+    theme: input.theme,
+    rounds: input.rounds,
+    roundSec: input.roundSec,
+    previewMs: cfg.modes[mode].previewMs,
+    roundMs: cfg.modes[mode].roundMs,
+    mode,
+    brainGoal: BRAIN_GOALS.includes(input.brainGoal as never) ? (input.brainGoal as number) : 500,
+    showScores: input.showScores === true,
+    difficulty: input.difficulty ?? 'auto',
+  });
+}
+
+/** Réserve un code et y installe l'hôte. */
+export async function openRoom(
+  name: string,
+  lang: string,
+  settings: Omit<RoomMeta, 'code' | 'hostId' | 'createdAt' | 'promptIds' | 'startAt'>,
+): Promise<{ code: string; playerId: string }> {
+  const kv = getKv();
   let code = '';
   for (let i = 0; i < 6; i++) {
     const c = makeCode(rand);
@@ -147,29 +168,19 @@ export async function createRoom(input: CreateInput): Promise<{ code: string; pl
   }
   if (!code) throw new Error('aucun code libre');
   const playerId = randomId();
-  const meta: RoomMeta = {
-    code,
-    theme: input.theme,
-    rounds: input.rounds,
-    roundSec: input.roundSec,
-    previewMs: cfg.modes[mode].previewMs,
-    roundMs: cfg.modes[mode].roundMs,
-    promptIds: [],
-    hostId: playerId,
-    createdAt: Date.now(),
-    startAt: null,
-    mode,
-    brainGoal: BRAIN_GOALS.includes(input.brainGoal as never) ? (input.brainGoal as number) : 500,
-    showScores: input.showScores === true,
-    difficulty: input.difficulty ?? 'auto',
-    endedAt: null,
-    winnerId: null,
-  };
+  const meta: RoomMeta = { ...settings, code, promptIds: [], hostId: playerId, createdAt: Date.now(), startAt: null, endedAt: null, winnerId: null };
   await setJson(kv, metaKey(code), meta);
-  await kv.cmd(['HSET', playersKey(code), playerId, JSON.stringify({ id: playerId, name: cleanName(input.name), lang: input.lang })]);
+  await kv.cmd(['HSET', playersKey(code), playerId, JSON.stringify({ id: playerId, name: cleanName(name), lang })]);
   await kv.cmd(['EXPIRE', playersKey(code), ROOM_TTL_S]);
   return { code, playerId };
 }
+
+/** Réécrit le salon ; les lectures suivantes voient le changement. */
+export async function saveMeta(kv: Kv, meta: RoomMeta): Promise<void> {
+  await setJson(kv, metaKey(meta.code), meta);
+  snapshots.delete(meta.code);
+}
+export const forget = (code: string): void => void snapshots.delete(code);
 
 export function cleanName(name: string): string {
   return name.trim().replace(/\s+/g, ' ').slice(0, 20) || 'Joueur';
@@ -198,6 +209,7 @@ export async function startRoom(code: string, playerId: string, origin: string):
   if (meta.hostId !== playerId) return { error: 'Seul l\'hôte peut lancer la partie' };
   if (meta.startAt !== null) return { ok: true };
   const players = await getPlayers(kv, c);
+  if (meta.foot) return startFoot(kv, meta, players);
   const langs = players.map((p) => p.lang ?? 'fr');
   const bank = await loadBank(meta.theme, origin);
   // Règle : les questions très françaises ne sortent que dans un salon 100 % français.
@@ -249,6 +261,7 @@ export async function submitAnswer(
   if (phase.kind !== 'answering') return { kind: 'late' };
   if (now > phase.endsAt) return { kind: 'late' };
 
+  if (meta.foot) return { kind: 'unknown' };
   if (meta.mode === 'brain') return submitBrain(kv, c, meta, player, playerId, input, origin, phase.round, phase.endsAt, now);
 
   const field = `${phase.round}:${playerId}`;
@@ -508,6 +521,7 @@ async function loadRoom(c: string, now: number): Promise<RoomSnapshot | null> {
   if (meta.startAt === null) return { meta, players, answers: [], flags: [], passed: [] };
   const phase = phaseAt(meta, now);
   const answers = await hgetallJson<AnswerRec>(kv, answersKey(c));
+  if (meta.foot) return { meta, players, answers: Object.values(answers), flags: [], passed: [] };
   const flags = await resolveFlags(kv, c, meta, players, answers, now);
   const passed = phase.kind === 'answering' ? await getPassed(kv, c, phase.round) : [];
   return { meta, players, answers: Object.values(answers), flags, passed };
@@ -574,6 +588,7 @@ export async function replayRoom(code: string, playerId: string): Promise<{ ok: 
     goalFirstId: null,
     bonusUsedBy: null,
     bonusUntil: null,
+    ...(meta.foot && { foot: { ...meta.foot, board: null } }),
   });
   snapshots.delete(c);
   return { ok: true };

@@ -18,6 +18,7 @@ export function VraiFaux() {
       id="foot-vraifaux"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g) => g.score}
       score={({ t, game }) => t(game.score === 1 ? 'foot.vraifaux.score.one' : 'foot.vraifaux.score', { n: game.score })}
       recap={({ db, lang, t, game }) => (
         <>

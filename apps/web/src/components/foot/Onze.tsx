@@ -12,6 +12,7 @@ export function Onze() {
       id="foot-onze"
       create={(_db, _lang, rng) => createOnze(rng)}
       isOver={onzeOver}
+      points={points}
       score={({ t, game }) => t('foot.onze.score', { n: points(game) })}
       pill={({ game }) => `${points(game)}/11`}
       recap={(p) => (

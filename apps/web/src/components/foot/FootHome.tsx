@@ -43,11 +43,14 @@ export function FootHome() {
   const today = dayNumber(now, hotbrainConfig);
   return (
     <div className="start-menu">
-      <div className="menu-head"><h2>{t('home.group')}</h2></div>
+      <div className="menu-head foot-online">
+        <h2>{t('home.group')}</h2>
+        <Link href="/foot/salon" className="btn" data-testid="foot-online">{t('foot.room.title')}</Link>
+      </div>
       <ul className="game-list solo">
         {FOOT_GROUP.map((g) => (
           <GameRow key={g.id} art={g.id} title={t(`game.${g.id}`)} desc={t(g.desc ?? `game.${g.id}.desc`)}>
-            <Link href={g.href(null)} className="btn" data-testid={`${g.id}-group`}>{t('count.play')}</Link>
+            <Link href={g.href(null)} className="btn secondary" data-testid={`${g.id}-group`}>{t('count.play')}</Link>
           </GameRow>
         ))}
       </ul>

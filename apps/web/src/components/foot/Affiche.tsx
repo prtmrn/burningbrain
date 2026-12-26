@@ -15,6 +15,7 @@ export function Affiche() {
       id="foot-affiche"
       create={(db, _, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={points}
       score={({ t, game }) => t(points(game) === 1 ? 'foot.affiche.score.one' : 'foot.affiche.score', { n: points(game), max: MAX })}
       pill={({ game }) => `${game.given.length + 1}/${TRIES}`}
       recap={(p) => (

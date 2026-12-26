@@ -13,6 +13,7 @@ export function Radar() {
       id="foot-radar"
       create={(db, _, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g, db) => 100 * g.given.length - total(db, g)}
       score={({ t, db, game }) => t('foot.radar.score', { n: total(db, game) })}
       pill={({ game }) => `${game.given.length + 1}/${ANSWERS}`}
       recap={(p) => <Recap {...p} />}

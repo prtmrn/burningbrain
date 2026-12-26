@@ -35,8 +35,8 @@
 .foot-tabs .choice { min-width: 0; min-height: 2.75rem; padding: 0.3rem 0.2rem; font-size: 0.98rem; }
 .foot-source { margin: 0.6rem 0 0; font-size: 0.8rem; color: var(--text-dim); }
 /* Trois lignes de haut quelle que soit la famille : la page ne saute pas en passant de l'une à l'autre. */
-@media (min-width: 1000px) { .foot-tabs + .game-list { min-height: 15.4rem; align-content: start; } }
-@media (min-width: 1000px) and (max-height: 640px) {
+@media (min-width: 1140px) { .foot-tabs + .game-list { min-height: 15.4rem; align-content: start; } }
+@media (min-width: 1140px) and (max-height: 640px) {
   .start-menu:has(.foot-tabs) .game-row { padding: 0.4rem 0; }
   .foot-tabs { margin: 0.5rem 0 0; }
   .foot-tabs + .game-list { min-height: 14.2rem; }
@@ -51,3 +51,7 @@ html.low-power :is(.boot-body, .boot-ball, .moved *) { animation: none; }
   .start-hero { padding-top: 3.1rem; }
   .start-hero .lang-switch { position: absolute; top: calc(0.8rem + env(safe-area-inset-top)); right: 1rem; min-height: 2.75rem; display: flex; align-items: center; }
 }
+
+.foot-online { align-items: center; padding-bottom: 0.4rem; }
+.foot-online .btn { min-height: 2.4rem; padding: 0.2rem 1rem; }
+@media (min-width: 1140px) and (max-height: 640px) { .foot-online { padding-bottom: 0.25rem; } .foot-online .btn { min-height: 2.1rem; padding-block: 0; } }

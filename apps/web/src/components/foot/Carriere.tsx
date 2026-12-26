@@ -15,6 +15,7 @@ export function Carriere() {
       id="foot-carriere"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={total}
       score={({ t, game }) => t('foot.carriere.score', { n: total(game), max: ROUNDS * MAX_POINTS })}
       pill={({ game }) => `${game.points.length + (game.answer ? 0 : 1)}/${ROUNDS}`}
       recap={({ db, lang, t, game }) => (
@@ -22,7 +23,7 @@ export function Carriere() {
           {game.secrets.map((id, i) => (
             <li key={id}>
               <span><strong>{playerName(db, id, lang)}</strong><small>{db.byId.get(id)!.clubs.map(([c]) => clubName(db, c, lang)).join(', ')}</small></span>
-              <span>{pts(t, game.points[i]!)}</span>
+              <span>{pts(t, game.points[i] ?? 0)}</span>
             </li>
           ))}
         </ol>

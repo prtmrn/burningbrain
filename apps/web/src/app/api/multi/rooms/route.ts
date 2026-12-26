@@ -1,6 +1,7 @@
 // POST /api/multi/rooms — crée un salon (l'appelant en devient l'hôte).
 import { isDifficultyChoice, type DifficultyChoice } from '@hotbrain/engine';
 import { createRoom } from '../../../../server/multi/room';
+import { createFootRoom } from '../../../../server/multi/foot';
 
 export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
@@ -15,6 +16,13 @@ export async function POST(req: Request): Promise<Response> {
   const rounds = Number(body['rounds'] ?? 7);
   const roundSec = Number(body['roundSec'] ?? 30);
   const lang = typeof body['lang'] === 'string' && ['fr', 'en', 'es'].includes(body['lang']) ? body['lang'] : 'fr';
+  if (body['mode'] === 'foot') {
+    try {
+      return Response.json(await createFootRoom(name, lang));
+    } catch (e) {
+      return Response.json({ error: e instanceof Error ? e.message : 'Erreur' }, { status: 500 });
+    }
+  }
   const mode = body['mode'] === 'brain' ? 'brain' : 'hot';
   const brainGoal = Number(body['brainGoal'] ?? 500);
   const showScores = body['showScores'] === true;

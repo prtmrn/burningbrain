@@ -2,6 +2,7 @@
 import { publicId, rankingOf, readRoom } from '../../../../../server/multi/room';
 import { loadBank } from '../../../../../server/multi/bank';
 import { phaseAt } from '../../../../../server/multi/phase';
+import { seats, type FootScore } from '../../../../../server/multi/foot';
 import { sheetCeiling } from '@hotbrain/engine';
 
 export const runtime = 'nodejs';
@@ -19,6 +20,23 @@ export async function GET(req: Request, { params }: { params: Promise<{ code: st
   const phase = phaseAt(meta, now);
   // Les ids d'origine servent de mot de passe : seuls les ids publics sortent d'ici.
   const pub = (id: string | null | undefined): string | null => (id ? publicId(id) : null);
+  if (meta.foot) {
+    const { seed, ...foot } = meta.foot;
+    const scores = answers as unknown as FootScore[];
+    const ranking = players
+      .map((p) => {
+        const s = scores.find((x) => x.playerId === p.id);
+        return { playerId: pub(p.id), name: p.name, score: s?.score ?? 0, done: s?.done === true, at: s?.at ?? 0 };
+      })
+      .sort((a, b) => b.score - a.score || a.at - b.at);
+    return Response.json({
+      now, code, theme: meta.theme, rounds: 1, roundSec: meta.roundSec, isHost: playerId === meta.hostId, me: pub(playerId), phase,
+      players: seats(meta, players).map((p) => ({ id: pub(p.id), name: p.name })),
+      ranking, mode: 'foot', current: null, mine: {}, reveal: null,
+      // La graine donne la partie : pas avant le coup d'envoi.
+      foot: { ...foot, seed: meta.startAt === null ? null : seed },
+    });
+  }
   const viewerLang = players.find((p) => p.id === playerId)?.lang ?? 'fr';
   const bank = await loadBank(meta.theme, url.origin, viewerLang);
 

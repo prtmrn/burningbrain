@@ -13,6 +13,7 @@ export function Nom() {
       id="foot-nom"
       create={createGame}
       isOver={isOver}
+      points={(g) => (found(g) ? TRIES + 1 - g.guesses.length : 0)}
       score={({ t, game }) => (found(game) ? foundIn(t, game.guesses.length) : t('foot.devine.lost'))}
       pill={({ game }) => `${game.guesses.length + 1}/${TRIES}`}
       recap={({ db, game }) => (

@@ -14,6 +14,7 @@ export function Grille() {
       id="foot-grille"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={found}
       score={({ t, game }) => t('foot.grille.score', { n: found(game) })}
       pill={({ game }) => (game.until === null ? null : `${found(game)}/9`)}
       recap={({ db, game }) => (

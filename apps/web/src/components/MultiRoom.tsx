@@ -6,6 +6,8 @@
 // celle du serveur (décalage mesuré à chaque réponse d'état). Chaque joueur
 // voit les questions et son interface dans sa propre langue.
 // ─────────────────────────────────────────────────────────────
+import dynamic from 'next/dynamic';
+import { useRouter } from 'next/navigation';
 import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
 import { ShareButton } from './ShareButton';
@@ -21,6 +23,10 @@ import { loadMulti, saveMulti, type MultiMe } from '../state/multi-store';
 import { MAX_TEMPERATURE, TIER_ICONS } from '../content';
 import { useT, useLang, type Lang } from '../i18n';
 import { errorText } from '../i18n/errors';
+import type { RoomGame } from '../foot/list';
+import { SITES, useSite } from '../hooks/useSite';
+
+const FootRoom = dynamic(() => import('./foot/FootRoom'));
 
 type Phase =
   | { kind: 'lobby' }
@@ -29,7 +35,7 @@ type Phase =
   | { kind: 'answering'; round: number; endsAt: number }
   | { kind: 'done' };
 
-interface RoomState {
+export interface RoomState {
   now: number;
   code: string;
   theme: string;
@@ -42,11 +48,13 @@ interface RoomState {
   me: string | null;
   phase: Phase;
   players: { id: string; name: string }[];
-  ranking: { playerId: string; name: string; score: number; answers: number }[];
+  ranking: { playerId: string; name: string; score: number; answers: number; done?: boolean }[];
   current: { round: number; text: string } | null;
   mine: Record<string, { answer: string; tier: string; score: number }>;
   reveal: { round: number; text: string; entries: { answer: string; tier: string }[] }[] | null;
-  mode?: 'hot' | 'brain';
+  mode?: 'hot' | 'brain' | 'foot';
+  /** Salon FootyBrain. `seed` : après le coup d'envoi seulement. */
+  foot?: { game: RoomGame; minutes: number; lang: Lang; seed: number | null; board: { move: number; turn: number; game: unknown } | null };
   brainGoal?: number;
   showScores?: boolean;
   winnerId?: string | null;
@@ -91,13 +99,17 @@ const POLL_MS: Record<Phase['kind'], number> = { lobby: 2000, countdown: 2500, p
 function nextPollMs(s: RoomState): number {
   const p = s.phase;
   const end = p.kind === 'countdown' ? p.startsAt : p.kind === 'preview' || p.kind === 'answering' ? p.endsAt : Infinity;
-  return Math.max(250, Math.min(POLL_MS[p.kind], end - s.now + 50));
+  // Foot, chacun sa partie : seul le classement bouge, on lit moins souvent.
+  const every = p.kind === 'answering' && s.foot && !s.foot.board && s.foot.game !== 'morpion' ? 2500 : POLL_MS[p.kind];
+  return Math.max(250, Math.min(every, end - s.now + 50));
 }
 
 export function MultiRoom({ code }: { code: string }) {
   const C = code.toUpperCase();
   const [t] = useT();
   const [lang] = useLang();
+  const router = useRouter();
+  const site = useSite();
   const [me, setMe] = useState<MultiMe | null>(null);
   const [ready, setReady] = useState(false);
   const [state, setState] = useState<RoomState | null>(null);
@@ -159,10 +171,17 @@ export function MultiRoom({ code }: { code: string }) {
   }, [C, me]);
 
   // Horloge locale pour les compte à rebours (rafraîchie 4 fois par seconde).
+  // Les écrans du foot ont leur propre chrono : inutile de les redessiner à ce rythme.
+  const foot = state?.mode === 'foot';
   useEffect(() => {
+    if (foot) return;
     const id = setInterval(() => setClock(Date.now()), 250);
     return () => clearInterval(id);
-  }, []);
+  }, [foot]);
+  // Code entré sur l'autre site : on passe du bon côté.
+  useEffect(() => {
+    if (state && foot !== (site === 'foot')) router.replace(foot ? `/foot/salon/${C}` : `/multi/${C}`);
+  }, [state, foot, site, router, C]);
 
   // Un nouveau round remet à zéro le retour de saisie et le brouillon.
   const roundKey = state && (state.phase.kind === 'preview' || state.phase.kind === 'answering') ? state.phase.round : -1;
@@ -286,6 +305,8 @@ export function MultiRoom({ code }: { code: string }) {
     );
   }
 
+  if (state.foot) return <FootRoom state={state} offset={offset} error={error} post={(path, body) => postJson(path, { playerId: me.playerId, ...body })} refresh={() => refresh.current()} />;
+
   const serverNow = clock + offset;
   const secs = (ms: number): number => Math.max(0, Math.ceil(ms / 1000));
   const phase = state.phase;
@@ -316,7 +337,7 @@ export function MultiRoom({ code }: { code: string }) {
             <p className="muted">{t('multi.code')}</p>
             <h1 className="room-code">{C}</h1>
             <ShareButton
-              text={t('multi.invite.text', { code: C, url: `${window.location.origin}/multi/${C}` })}
+              text={t('multi.invite.text', { site: SITES.brain.name, code: C, url: `${window.location.origin}/multi/${C}` })}
               label={t('multi.invite')}
               className="secondary"
             />

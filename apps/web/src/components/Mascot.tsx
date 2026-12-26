@@ -26,7 +26,7 @@ function BootStage() {
 /** Petit dessin du site, pour le bouton de passage. */
 export function SiteIcon({ site }: { site: Site }) {
   return (
-    <svg viewBox={site === 'foot' ? '2 0 30 32' : '0 -4 30 28'} shapeRendering="crispEdges" aria-hidden="true">
+    <svg viewBox={site === 'foot' ? '-2 0 32 32' : '0 -4 30 28'} shapeRendering="crispEdges" aria-hidden="true">
       {site === 'foot' ? pixels(BOOT_PIXELS) : BRAIN_CELLS.map((c) => <rect key={`${c.x}-${c.y}`} x={c.x} y={c.y} width={1} height={1} className={`b-${c.kind}`} />)}
     </svg>
   );

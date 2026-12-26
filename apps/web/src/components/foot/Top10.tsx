@@ -12,6 +12,7 @@ export function Top10() {
       id="foot-top10"
       create={(_db, _lang, rng) => createTop(rng)}
       isOver={topOver}
+      points={(g) => g.found.length}
       score={({ t, game }) => t('foot.top10.score', { n: game.found.length, max: listOf(game).items.length })}
       pill={({ game }) => `${game.found.length}/${listOf(game).items.length}`}
       recap={(p) => (

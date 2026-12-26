@@ -50,7 +50,7 @@ interface Props {
     can(cell: number): boolean;
     /** Null si la case se referme, sinon le message à montrer. */
     answer(cell: number, p: Player): string | null;
-  };
+  } | undefined;
   /** Sous la grille, ou à côté sur grand écran. */
   children?: ReactNode;
 }

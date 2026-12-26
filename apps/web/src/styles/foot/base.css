@@ -21,3 +21,26 @@
 .foot-keys > div { display: flex; justify-content: center; gap: 0.25rem; }
 .foot-keys button { flex: 1; min-width: 0; min-height: 2.9rem; max-width: 3.2rem; padding: 0; font-size: 1.05rem; background: var(--bg-raised); color: var(--text); border-color: var(--line); }
 .foot-keys button.wide { flex: 1.6; max-width: 5rem; }
+
+/* Salon en ligne */
+.foot-lobby { max-width: 1040px; margin: 0 auto; padding: 1rem; display: grid; gap: 1.2rem; text-align: center; }
+.foot-lobby h2 { margin: 0.8rem 0 0.4rem; font-family: var(--font-body); font-size: 1.1rem; }
+.foot-lobby .room-code { font-size: clamp(2.2rem, 11vw, 3.2rem); margin-bottom: 0.4rem; }
+.foot-lobby .found-list { padding: 0; margin: 0; list-style: none; }
+.foot-room-pick { display: flex; align-items: center; gap: 0.9rem; text-align: left; }
+.foot-room-pick h2, .foot-room-pick p { margin: 0; }
+.foot-room-pick p { color: var(--text-dim); font-size: 0.95rem; }
+.foot-room-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: 0.4rem; margin: 0.9rem 0; }
+.foot-room-games .choice, .foot-room-minutes .choice { min-width: 0; min-height: 2.75rem; padding: 0.3rem 0.4rem; font-size: 0.95rem; }
+.foot-room-minutes { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
+.foot-room-minutes span { color: var(--text-dim); margin-right: 0.4rem; }
+.foot-lobby button.big { width: 100%; margin: 0.4rem 0 0; }
+.foot-room-create form:first-of-type { margin-bottom: 2rem; }
+.foot-room-create button.big { width: 100%; }
+.foot-room-wait .game-art { width: 6rem; height: 6rem; }
+.foot-room-wait .foot-timer { font-size: 2.6rem; }
+.foot-room-top .mp-ranking { margin: 0.2rem 0 0.6rem; }
+.foot-room-end { flex-wrap: wrap; align-items: center; margin: 0.6rem 0 1rem; }
+.foot-room-turn { margin: 0 0 0.4rem; color: var(--text-dim); }
+.foot-room-turn.on { color: var(--accent); font-weight: 700; }
+@media (min-width: 721px) { .foot-lobby { grid-template-columns: minmax(0, 2fr) minmax(0, 5fr); gap: 2rem; align-items: start; } }

@@ -120,7 +120,7 @@ tags = collections.defaultdict(list)
 for tag, ids in RAW["cats"].items():
     if tag not in AWARDS:
         for q in ids:
-            tags[q].append(tag.replace("_f", ""))
+            tags[q].append(tag)
 
 # Des robots ont écrit la fiche de presque tous les Japonais dans trente langues : 25 de moins sans titre ni grand championnat.
 players, dropped = [], collections.Counter()

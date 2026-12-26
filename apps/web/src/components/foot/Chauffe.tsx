@@ -15,6 +15,7 @@ export function Chauffe() {
       id="foot-chauffe"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g) => (found(g) ? Math.max(1, 101 - g.tries.length - 5 * hints(g)) : 0)}
       score={({ t, game }) => {
         const n = hints(game);
         const score = found(game) ? foundIn(t, game.tries.length - n) : t('foot.devine.lost');

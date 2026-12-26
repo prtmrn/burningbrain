@@ -13,6 +13,7 @@ export function Qui() {
       id="foot-qui"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g) => (found(g) ? TRIES + 1 - g.guesses.length : 0)}
       score={({ t, game }) => (found(game) ? foundIn(t, game.guesses.length) : t('foot.devine.lost'))}
       pill={({ game }) => `${game.guesses.length + 1}/${TRIES}`}
       recap={(p) => (

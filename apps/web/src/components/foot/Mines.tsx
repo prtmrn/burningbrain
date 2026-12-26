@@ -20,6 +20,7 @@ export function Mines() {
       id="foot-mines"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g) => hits(g).length + (won(g) ? lives(g) : 0)}
       score={({ t, game }) => (won(game) ? t('foot.mines.won', { n: lives(game) }) : t('foot.mines.lost', { n: hits(game).length, max: game.good.length }))}
       pill={({ game }) => `${hits(game).length}/${game.good.length}`}
       recap={({ db, lang, t, game }) => {

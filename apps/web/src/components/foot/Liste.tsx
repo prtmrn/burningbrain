@@ -11,7 +11,7 @@ const count = ({ t, game }: Play<Game>): string => t(game.found.length === 1 ? '
 
 export function Liste() {
   return (
-    <SoloGame<Game> id="foot-liste" create={(db, _, rng) => createGame(db, rng)} isOver={(g) => g.done} score={count} pill={(p) => (p.game.until === null ? null : String(p.game.found.length))} recap={(p) => <Recap {...p} />}>
+    <SoloGame<Game> id="foot-liste" create={(db, _, rng) => createGame(db, rng)} isOver={(g) => g.done} points={(g) => g.found.length} score={count} pill={(p) => (p.game.until === null ? null : String(p.game.found.length))} recap={(p) => <Recap {...p} />}>
       {(p) => <Board {...p} />}
     </SoloGame>
   );

@@ -58,7 +58,7 @@ export const MESSAGES: Texts = {
   'multi.room': { fr: 'Salon {code}', en: 'Room {code}', es: 'Sala {code}' },
   'multi.online': { fr: 'En ligne', en: 'Online', es: 'En línea' },
   'multi.invite': { fr: 'Inviter des joueurs', en: 'Invite players', es: 'Invitar a jugadores' },
-  'multi.invite.text': { fr: 'Rejoins ma partie BoilingBrain, salon {code} : {url}', en: 'Join my BoilingBrain game, room {code}: {url}', es: 'Únete a mi partida de BoilingBrain, sala {code}: {url}' },
+  'multi.invite.text': { fr: 'Rejoins ma partie {site}, salon {code} : {url}', en: 'Join my {site} game, room {code}: {url}', es: 'Únete a mi partida de {site}, sala {code}: {url}' },
   'multi.lobby.settings': { fr: '{n} questions · {time}', en: '{n} questions · {time}', es: '{n} preguntas · {time}' },
   'multi.players': { fr: 'Joueurs ({n}/10)', en: 'Players ({n}/10)', es: 'Jugadores ({n}/10)' },
   'multi.you': { fr: ' (toi)', en: ' (you)', es: ' (tú)' },

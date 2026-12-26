@@ -27,6 +27,7 @@ export function RoundGame<R extends Round>({ id, clues, create, prompt, options,
       id={id}
       create={(db, _lang, rng) => start(create(db, rng), clues)}
       isOver={isOver}
+      points={total}
       score={({ t, game }) => t('foot.choix.score', { n: total(game), max: max(game) })}
       pill={({ game }) => `${game.index + 1}/${game.rounds.length}`}
       recap={(p) => (

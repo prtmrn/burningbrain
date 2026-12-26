@@ -1248,12 +1248,12 @@ button.link:disabled { visibility: hidden; }
 .start .game-row p { grid-area: 2 / 2 / auto / -1; margin: 0; font-size: 0.9rem; }
 .start .game-row-actions { gap: 0.4rem; }
 .start .game-row-actions .btn { flex: none; min-height: 2.6rem; box-sizing: border-box; padding: 0.3rem 0.75rem; font-size: 0.92rem; }
-@media (min-width: 1000px) {
-  .start .solo { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2rem; }
+@media (min-width: 1140px) {
+  .start .solo { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
   .start .solo .game-row:nth-last-child(2) { border-bottom: 0; }
 }
 @media (max-width: 380px) { .start .game-row h3 { font-size: 1.05rem; } .start .game-row-actions .btn { padding: 0.3rem 0.55rem; } }
-@media (min-width: 1000px) {
+@media (min-width: 1140px) {
   .start .solo .game-row h3 { font-size: 1.08rem; line-height: 1.15; }
   .start .solo .game-row-actions .btn { padding: 0.3rem 0.6rem; font-size: 0.88rem; }
 }

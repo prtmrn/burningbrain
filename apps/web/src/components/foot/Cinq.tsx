@@ -12,6 +12,7 @@ export function Cinq() {
       id="foot-cinq"
       create={(db, _lang, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g, db) => points(links(db, g.picks))}
       score={({ db, t, game }) => t('foot.choix.score', { n: points(links(db, game.picks)), max: best(db, game.offers).points })}
       pill={({ game }) => `${game.picks.length + 1}/${POSTS.length}`}
       recap={({ db, t, game }) => {

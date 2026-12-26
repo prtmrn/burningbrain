@@ -17,6 +17,7 @@ from fetch_wikidata import ask
 OUT = pathlib.Path(__file__).resolve().parents[1] / "foot" / "raw.json"
 CACHE = OUT.parent / "cache" / "complet"
 MIN_LANGS = 30
+WOMAN = "Q6581072"  # football masculin seulement : décision du 2026-12-26
 CATEGORIES = {
     "epl": "Premier League players", "liga": "La Liga players", "seriea": "Serie A players", "bundes": "Bundesliga players",
     "ligue1": "Ligue 1 players", "erediv": "Eredivisie players", "liganos": "Primeira Liga players", "superlig": "Süper Lig players",
@@ -26,9 +27,6 @@ CATEGORIES = {
     "can": "Africa Cup of Nations–winning players", "ucl": "UEFA Champions League–winning players", "uel": "UEFA Europa League–winning players",
     "ballon": "Ballon d'Or winners", "goldenboy": "Golden Boy winners", "pichichi": "Pichichi Trophy winners",
     "eplboot": "First Division/Premier League top scorers", "afoty": "African Footballer of the Year winners",
-    # Mêmes titres chez les femmes, réunis à ceux des hommes par build_footballers.py
-    "wc_f": "FIFA Women's World Cup–winning players", "euro_f": "UEFA Women's Championship–winning players",
-    "ucl_f": "UEFA Women's Champions League–winning players", "ballon_f": "Ballon d'Or Féminin winners",
 }
 
 
@@ -111,6 +109,10 @@ def main() -> None:
     known, about = entities("clubs", sides), facts("clubs", sides, "wdt:P31 wdt:P17")
     clubs = {q: {**e, "kind": about[q]["P31"], "country": about[q]["P17"]} for q, e in known.items()}
     countries = entities("pays", sorted({c for p in players.values() for c in p["nation"] + p["citizen"]} | {c for t in clubs.values() for c in t["country"]}))
+    gender = facts("genre", ids, "wdt:P21")
+    women = {q for q, c in clubs.items() if "women's" in c["labels"].get("en", "")}
+    players = {q: p for q, p in players.items() if WOMAN not in gender[q]["P21"] and not women & {t[0] for t in p["teams"]}}
+    print(len(players), "joueurs après retrait du football féminin", flush=True)
     cats = {k: [q for q in kept("cat-" + k, lambda: members(t)) if q in players] for k, t in CATEGORIES.items()}
     print({k: len(v) for k, v in cats.items()})
     OUT.parent.mkdir(exist_ok=True)

@@ -5,10 +5,10 @@
 // ce nombre, et l'entrée dans un salon avec son code.
 // ─────────────────────────────────────────────────────────────
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useState } from 'react';
 import { GameBar } from '../../components/GameBar';
 import { GameRow } from '../../components/GameRow';
+import { JoinCode } from '../../components/JoinCode';
 import { MAX_GROUP, MIN_GROUP, recommend } from '../../games';
 import { useT } from '../../i18n';
 
@@ -16,9 +16,7 @@ const KEY = 'boilingbrain:players';
 
 export default function MultiHub() {
   const [t] = useT();
-  const router = useRouter();
   const [players, setPlayers] = useState<number | null>(null);
-  const [code, setCode] = useState('');
 
   // Le nombre est retenu le temps de la visite : au retour d'une partie, on ne redemande pas.
   useEffect(() => {
@@ -36,10 +34,6 @@ export default function MultiHub() {
     } catch {
       /* ignoré */
     }
-  };
-  const join = (e: FormEvent): void => {
-    e.preventDefault();
-    if (code.trim().length === 5) router.push(`/multi/${code.trim()}`);
   };
 
   return (
@@ -70,11 +64,7 @@ export default function MultiHub() {
           ))}
         </ul>
 
-        <form className="hub-code" onSubmit={join}>
-          <label htmlFor="room-code">{t('hub.code')}</label>
-          <input id="room-code" type="text" value={code} maxLength={5} autoComplete="off" autoCapitalize="characters" onChange={(e) => setCode(e.target.value.toUpperCase())} data-testid="multi-code" />
-          <button type="submit" className="secondary" disabled={code.trim().length !== 5} data-testid="multi-join">{t('multi.join')}</button>
-        </form>
+        <JoinCode />
       </main>
     </>
   );

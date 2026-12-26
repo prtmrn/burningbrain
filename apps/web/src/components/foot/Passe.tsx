@@ -9,7 +9,8 @@ import type { Lang } from '../../i18n';
 import { useT } from '../../i18n';
 import { clubName, playerName, type Db } from '../../foot/db';
 import { MAX_PLAYERS, MIN_PLAYERS, MISSES, back, common, createDuel, createGame, example, giveUp, isDuelOver, isOver, isWon, pass, say, type Duel, type Game } from '../../foot/passe';
-import { Party } from '../Party';
+import { Party, leaders } from '../Party';
+import type { Table } from './Morpion';
 import { PlayerInput, SoloGame, WithDb, type Play } from './Shell';
 
 export function Passe() {
@@ -26,6 +27,7 @@ function Solo() {
       id="foot-passe"
       create={(db, _, rng) => createGame(db, rng)}
       isOver={isOver}
+      points={(g) => (isWon(g) ? Math.max(1, 100 - 10 * (g.chain.length - g.best.length) - 5 * g.misses.length) : 0)}
       score={({ t, game }) => (isWon(game) ? t('foot.passe.won', { n: game.chain.length - 1 }) : t('foot.passe.lost'))}
       recap={(p) => <Recap {...p} />}
     >
@@ -91,32 +93,33 @@ function Recap({ db, lang, t, game }: Play<Game>) {
 // ── À plusieurs ──
 
 function Group() {
-  const [t, lang] = useT();
   return (
     <WithDb id="foot-passe">
       {(db) => (
         // Identifiant à part : le solo garde déjà sa partie sous « foot-passe ».
         <Party<Duel> id="foot-passe-groupe" min={MIN_PLAYERS} max={MAX_PLAYERS} rules={4} create={(names, seen) => ({ game: createDuel(db, names), seen })} isOver={isDuelOver} step={(g) => (isDuelOver(g) ? 'end' : 'play')}>
-          {({ game, setGame, end }) =>
-            isDuelOver(game) ? (
-              <>
-                <p className="lead">{t('party.winner')}</p>
-                <h1 className="inf-name">{game.players[game.lives.findIndex((n) => n > 0)]}</h1>
-                <LastSay db={db} lang={lang} game={game} />
-                <Lives game={game} />
-                {end}
-              </>
-            ) : (
-              <Turn db={db} lang={lang} game={game} setGame={setGame} />
-            )
-          }
+          {(p) => <PasseTable db={db} {...p} />}
         </Party>
       )}
     </WithDb>
   );
 }
 
-function Turn({ db, lang, game, setGame }: { db: Db; lang: Lang; game: Duel; setGame(g: Duel): void }) {
+export function PasseTable({ db, game, setGame, end, watch, closed }: Table<Duel>) {
+  const [t, lang] = useT();
+  if (!isDuelOver(game) && !closed) return <Turn db={db} lang={lang} game={game} setGame={setGame} watch={watch} />;
+  return (
+    <>
+      <p className="lead">{t('party.winner')}</p>
+      <h1 className="inf-name">{leaders(game.players, game.lives)}</h1>
+      <LastSay db={db} lang={lang} game={game} />
+      <Lives game={game} />
+      {end}
+    </>
+  );
+}
+
+function Turn({ db, lang, game, setGame, watch }: { db: Db; lang: Lang; game: Duel; setGame(g: Duel): void; watch?: boolean | undefined }) {
   const [t] = useT();
   const [already, setAlready] = useState(false);
   const of = game.named.at(-1)!;
@@ -127,11 +130,11 @@ function Turn({ db, lang, game, setGame }: { db: Db; lang: Lang; game: Duel; set
   };
   return (
     <>
-      <p className="lead" data-testid="passe-turn">{t('party.turn', { name: game.players[game.turn]! })}</p>
+      <p className={`lead foot-turn seat${game.turn}`} data-testid="passe-turn">{t('party.turn', { name: game.players[game.turn]! })}</p>
       <h1 className="foot-passe-name">{t('foot.passe.mate', { name: playerName(db, of, lang) })}</h1>
-      <PlayerInput db={db} onPick={(x) => play(x.id)} prefer={(x) => !game.named.includes(x.id) && common(db.byId.get(of)!, x) !== null} />
+      {!watch && <PlayerInput db={db} onPick={(x) => play(x.id)} prefer={(x) => !game.named.includes(x.id) && common(db.byId.get(of)!, x) !== null} />}
       {already ? <p className="fam-status" role="status">{t('foot.already')}</p> : <LastSay db={db} lang={lang} game={game} />}
-      <p><button type="button" className="secondary foot-passe-skip" onClick={() => play(null)} data-testid="passe-skip">{t('foot.passe.skip')}</button></p>
+      <p><button type="button" disabled={watch} className="secondary foot-passe-skip" onClick={() => play(null)} data-testid="passe-skip">{t('foot.passe.skip')}</button></p>
       <Lives game={game} />
     </>
   );
@@ -159,7 +162,7 @@ function Lives({ game }: { game: Duel }) {
     <ul className="foot-list foot-passe-lives">
       {game.players.map((name, i) => {
         const n = game.lives[i]!;
-        return <li key={name} className={n ? undefined : 'bad'}><strong>{name}</strong> <span>{t(n === 0 ? 'foot.passe.out' : n === 1 ? 'foot.passe.lives.one' : 'foot.passe.lives', { n })}</span></li>;
+        return <li key={i} className={n ? `seat${i}` : 'bad'}><strong>{name}</strong> <span>{t(n === 0 ? 'foot.passe.out' : n === 1 ? 'foot.passe.lives.one' : 'foot.passe.lives', { n })}</span></li>;
       })}
     </ul>
   );
