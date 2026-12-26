@@ -61,7 +61,7 @@ export default function MultiHub() {
               key={game.id}
               testId={`reco-${game.id}`}
               title={t(`game.${game.id}`)}
-              desc={t(`game.${game.id}.desc`)}
+              desc={t(game.desc ?? `game.${game.id}.desc`)}
               note={<>{ideal && <><strong>{t('count.ideal', { n: players! })}</strong> · </>}{t(game.onePhone ? 'count.onePhone' : 'count.ownPhone')}</>}
             >
               <Link href={game.href(players)} className={`btn${players !== null && i === 0 ? '' : ' secondary'}`}>{t('count.play')}</Link>

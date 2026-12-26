@@ -12,3 +12,7 @@ build/
 **/.DS_Store
 *.tsbuildinfo
 **/node_modules/.vite/
+
+# Téléchargements intermédiaires des footballeurs (fetch_footballers.py)
+content/foot/cache/
+content/foot/raw.json

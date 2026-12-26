@@ -1,0 +1,26 @@
+/* foot/devine.css — Qui est-ce ?, La Carrière, Tu chauffes, Le Nom */
+.foot-devine-name { margin: 0.2rem 0; font-size: 1.6rem; color: var(--accent); overflow-wrap: anywhere; }
+
+.foot-qui-list { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; gap: 0.5rem; text-align: left; }
+.foot-qui-list > li { padding: 0.5rem 0.6rem 0.6rem; border-radius: var(--radius); background: var(--bg-raised); }
+.foot-qui-list dl { margin: 0.4rem 0 0; display: grid; grid-template-columns: repeat(4, 1fr) 1.5fr; gap: 0.3rem; }
+.foot-qui-list dl > div { min-width: 0; padding: 0.3rem 0.45rem; border: 1px solid var(--line-strong); border-radius: var(--radius); }
+.foot-qui-list dl > .yes { background: color-mix(in srgb, var(--accent) 30%, #0e0e10); border-color: var(--accent); }
+.foot-qui-list dl > .near { border: 1px dashed var(--accent); }
+.foot-qui-list dt { font-size: 0.75rem; color: var(--text-dim); }
+.foot-qui-list .yes dt { color: var(--text); }
+.foot-qui-list dd { margin: 0; font-size: 0.9rem; line-height: 1.25; font-weight: 600; overflow-wrap: anywhere; }
+@media (max-width: 560px) {
+  .foot-qui-list dl { grid-template-columns: repeat(3, 1fr); }
+  .foot-qui-list dl > :last-child { grid-column: span 2; }
+}
+
+.foot-carriere-recap small { display: block; color: var(--text-dim); font-size: 0.85rem; line-height: 1.3; }
+
+.foot-nom .fam-status { margin: 0.4rem 0; font-size: 0.95rem; }
+/* Fenêtre basse : la grille se tasse pour que le clavier reste à l'écran */
+@media (max-height: 700px) {
+  .foot-nom h1 { margin-bottom: 0.4rem; }
+  .foot-nom .foot-letters span { aspect-ratio: auto; height: 2.1rem; }
+  .foot-nom .foot-keys { margin-top: 0.3rem; }
+}

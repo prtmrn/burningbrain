@@ -118,6 +118,9 @@ function Home({ kv }: { kv: ReturnType<typeof createLocalStorageKV> }) {
             <Link href="/toutpile?libre=1" className="btn secondary" data-testid="play-toutpile-free">{t('home.classic')}</Link>
             {daily('toutpile', puzzlePlayed(toutpileStore, toutpileOver))}
           </GameRow>
+          <GameRow title={t('foot.title')} desc={t('home.foot.desc')}>
+            <Link href="/foot" className="btn secondary" data-testid="foot-link">{t('home.choose')}</Link>
+          </GameRow>
           <GameRow title={t('home.themes')} desc={t('home.themes.desc')}>
             <Link href="/themes" className="btn secondary" data-testid="choose-theme">{t('home.choose')}</Link>
           </GameRow>

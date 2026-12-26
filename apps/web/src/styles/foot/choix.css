@@ -1,0 +1,14 @@
+/* Quiz foot, L'Intrus, Le Vestiaire, Vrai ou faux, Le Cinq */
+.foot .env-recap small, .foot-cinq-links small { display: block; color: var(--text-dim); font-size: 0.9rem; font-weight: 500; }
+.foot-quiz h1 { min-height: 2.8em; display: grid; place-items: center; font-size: 1.25rem; }
+.foot-intrus .env-options button:last-child { grid-column: 1 / -1; }
+.foot-vraifaux-claim { min-height: 7.5rem; display: flex; flex-direction: column; justify-content: center; }
+.foot-vraifaux-claim h1 { margin: 0 0 0.3rem; font-size: 1.6rem; }
+.foot-vraifaux-claim p { margin: 0; font-size: 1.1rem; }
+.foot-vraifaux .env-options button { min-height: 4.5rem; font-size: 1.2rem; }
+.foot-vraifaux .fam-status { min-height: 1.4em; margin: 0.5rem 0; }
+.foot-cinq-team { list-style: none; margin: 0.8rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.3rem; }
+.foot-cinq-team li { min-height: 4rem; padding: 0.35rem 0.2rem; border: 1px dashed var(--line-strong); border-radius: var(--radius); color: var(--text-dim); font-size: 0.85rem; line-height: 1.2; overflow-wrap: anywhere; }
+.foot-cinq-team li.on { border: 1px solid transparent; background: var(--bg-raised); color: var(--text); font-weight: 700; }
+.foot-cinq-team small { display: block; margin-bottom: 0.2rem; color: var(--text-dim); font-size: 0.75rem; font-weight: 500; }
+.foot-cinq-links { margin-top: 0.5rem; }

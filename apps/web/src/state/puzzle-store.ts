@@ -20,7 +20,7 @@ export interface PuzzleStore<G> {
   save(s: PuzzleSave<G>): void;
 }
 
-function puzzleStore<G>(key: string): PuzzleStore<G> {
+export function puzzleStore<G>(key: string): PuzzleStore<G> {
   return {
     load() {
       try {

@@ -1,6 +1,12 @@
 import type { Metadata, Viewport } from 'next';
 import type { ReactNode } from 'react';
 import '../styles/tokens.css';
+import '../styles/foot/base.css';
+import '../styles/foot/contenu.css';
+import '../styles/foot/devine.css';
+import '../styles/foot/grilles.css';
+import '../styles/foot/listes.css';
+import '../styles/foot/choix.css';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://boilingbrain.vercel.app'),

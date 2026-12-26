@@ -1,0 +1,87 @@
+// i18n/foot/listes.ts — La Liste, Hors radar, Têtes d'affiche, Une-deux.
+import type { Texts } from '../messages';
+
+export const FOOT_LISTES: Texts = {
+  'foot.listes.off': { fr: 'hors sujet', en: "doesn't fit", es: 'no encaja' },
+
+  'game.foot-liste': { fr: 'La Liste', en: 'The List', es: 'La lista' },
+  'game.foot-liste.desc': { fr: 'Un sujet, 100 secondes, le plus de joueurs possible.', en: 'One topic, 100 seconds, as many players as you can.', es: 'Un tema, 100 segundos, todos los jugadores que puedas.' },
+  'foot.liste.how': {
+    fr: 'Tu as 100 secondes pour citer un maximum de joueurs sur un même sujet. Chaque bonne réponse ajoute 5 secondes, une erreur ne coûte rien.',
+    en: 'You have 100 seconds to name as many players as you can on one topic. Each right answer adds 5 seconds, a mistake costs nothing.',
+    es: 'Tienes 100 segundos para nombrar todos los jugadores que puedas sobre un tema. Cada acierto suma 5 segundos y los fallos no cuestan nada.',
+  },
+  'foot.liste.hint': { fr: 'Toute la carrière compte, même une seule saison.', en: 'Whole careers count, even a single season.', es: 'Cuenta toda la carrera, incluso una sola temporada.' },
+  'foot.liste.right': { fr: '+5 secondes', en: '+5 seconds', es: '+5 segundos' },
+  'foot.liste.wrong': { fr: "hors sujet, ça ne coûte rien", en: "doesn't fit, no harm done", es: 'no encaja, pero no cuesta nada' },
+  'foot.liste.score': { fr: '{n} joueurs trouvés', en: '{n} players found', es: '{n} jugadores encontrados' },
+  'foot.liste.score.one': { fr: '1 joueur trouvé', en: '1 player found', es: '1 jugador encontrado' },
+  'foot.liste.missed': { fr: 'Les plus connus que tu as oubliés :', en: 'The best known ones you missed:', es: 'Los más conocidos que se te escaparon:' },
+  'foot.liste.all': { fr: 'Tu les as tous trouvés.', en: 'You found every one of them.', es: 'Los encontraste todos.' },
+
+  'game.foot-radar': { fr: 'Hors radar', en: 'Off the Radar', es: 'Fuera del radar' },
+  'game.foot-radar.desc': { fr: 'Cinq réponses justes, les moins connues possible.', en: 'Five right answers, as little known as possible.', es: 'Cinco respuestas correctas, lo menos conocidas posible.' },
+  'foot.radar.how': {
+    fr: 'Donne 5 joueurs qui conviennent, les moins connus possible : 100 points pour le plus connu, 1 pour le moins connu, 100 pour un hors sujet. Le plus petit total gagne.',
+    en: 'Name 5 players who fit, as little known as you can: 100 points for the best known, 1 for the least known, 100 if they don\'t fit. The lowest total wins.',
+    es: 'Da 5 jugadores que encajen, lo menos conocidos posible: 100 puntos el más conocido, 1 el menos conocido, 100 si no encaja. Gana el total más bajo.',
+  },
+  'foot.radar.note': {
+    fr: "La notoriété vient de Wikipédia : le nombre de langues où le joueur a sa page. Ce n'est pas un sondage.",
+    en: "Fame comes from Wikipedia: how many languages have a page about the player. It isn't a survey.",
+    es: 'La fama sale de Wikipedia: en cuántos idiomas tiene página el jugador. No es una encuesta.',
+  },
+  'foot.radar.total': { fr: 'Total : {n}', en: 'Total: {n}', es: 'Total: {n}' },
+  'foot.radar.score': { fr: '{n} points sur 500, moins il y en a mieux c\'est', en: '{n} points out of 500, lower is better', es: '{n} puntos de 500, cuantos menos mejor' },
+  'foot.radar.gems': { fr: 'Quelques pépites :', en: 'A few hidden gems:', es: 'Algunas joyas ocultas:' },
+
+  'game.foot-affiche': { fr: "Têtes d'affiche", en: 'Headliners', es: 'Cabezas de cartel' },
+  'game.foot-affiche.desc': { fr: 'Les 5 joueurs les plus connus d\'un sujet, en 10 essais.', en: 'The 5 best known players on a topic, in 10 tries.', es: 'Los 5 jugadores más conocidos de un tema, en 10 intentos.' },
+  'foot.affiche.how': {
+    fr: 'Trouve les 5 plus connus en 10 essais. Un joueur juste mais moins connu te donne sa place.',
+    en: 'Find the 5 best known in 10 tries. A player who fits but is less known shows their place.',
+    es: 'Encuentra a los 5 más conocidos en 10 intentos. Si un jugador encaja pero es menos conocido, verás su puesto.',
+  },
+  'foot.affiche.rank': { fr: 'place n° {n}', en: 'place no. {n}', es: 'puesto n.º {n}' },
+  'foot.affiche.worth': { fr: '{n} points', en: '{n} points', es: '{n} puntos' },
+  'foot.affiche.worth.one': { fr: '1 point', en: '1 point', es: '1 punto' },
+  'foot.affiche.missed': { fr: 'pas trouvé', en: 'not found', es: 'sin encontrar' },
+  'foot.affiche.score': { fr: '{n} points sur {max}', en: '{n} points out of {max}', es: '{n} puntos de {max}' },
+  'foot.affiche.score.one': { fr: '1 point sur {max}', en: '1 point out of {max}', es: '1 punto de {max}' },
+  'foot.affiche.note': {
+    fr: 'Les plus connus : ceux qui ont une page Wikipédia dans le plus de langues.',
+    en: 'Best known: those with a Wikipedia page in the most languages.',
+    es: 'Los más conocidos: los que tienen página de Wikipedia en más idiomas.',
+  },
+
+  'game.foot-passe': { fr: 'Une-deux', en: 'One-Two', es: 'Pared' },
+  'game.foot-passe.desc': { fr: 'Relie deux joueurs de coéquipier en coéquipier.', en: 'Link two players, teammate by teammate.', es: 'Une a dos jugadores de compañero en compañero.' },
+  'foot.passe.goal': { fr: 'De {a} à {b}', en: 'From {a} to {b}', es: 'De {a} a {b}' },
+  'foot.passe.how': {
+    fr: 'Avance de coéquipier en coéquipier, en club seulement : les sélections ne comptent pas.',
+    en: "Move from teammate to teammate, clubs only: national teams don't count.",
+    es: 'Avanza de compañero en compañero, solo en clubes: las selecciones no cuentan.',
+  },
+  'foot.passe.mate': { fr: 'Un coéquipier en club de {name} ?', en: 'A club teammate of {name}?', es: '¿Un compañero de club de {name}?' },
+  'foot.passe.wrong': { fr: "{a} et {b} n'ont pas joué ensemble en club.", en: "{a} and {b} didn't play together at a club.", es: '{a} y {b} no jugaron juntos en un club.' },
+  'foot.passe.back': { fr: "Revenir d'un maillon", en: 'Undo last link', es: 'Quitar el último' },
+  'foot.passe.won': { fr: 'Relié en {n} passes', en: 'Linked in {n} passes', es: 'Unidos en {n} pases' },
+  'foot.passe.lost': { fr: 'Passe interceptée', en: 'Pass intercepted', es: 'Pase interceptado' },
+  'foot.passe.yours': { fr: 'Ta chaîne :', en: 'Your chain:', es: 'Tu cadena:' },
+  'foot.passe.best': { fr: 'Une des chaînes les plus courtes, {n} passes :', en: 'One of the shortest chains, {n} passes:', es: 'Una de las cadenas más cortas, {n} pases:' },
+  'foot.passe.matched': { fr: "Impossible de faire plus court. Notre chaîne, {n} passes :", en: "It can't be done in fewer. Our chain, {n} passes:", es: 'No se puede hacer en menos. Nuestra cadena, {n} pases:' },
+
+  'game.foot-passe-groupe': { fr: 'Une-deux', en: 'One-Two', es: 'Pared' },
+  'game.foot-passe-groupe.desc': { fr: 'Chacun son tour, un coéquipier du dernier joueur nommé.', en: 'Take turns naming a teammate of the last player named.', es: 'Por turnos, un compañero del último jugador nombrado.' },
+  'foot-passe-groupe.rule.1': { fr: 'À ton tour, cite un joueur qui a été coéquipier en club du dernier nommé. Les sélections ne comptent pas.', en: "On your turn, name a player who was a club teammate of the last one named. National teams don't count.", es: 'En tu turno, di un jugador que fue compañero de club del último nombrado. Las selecciones no cuentan.' },
+  'foot-passe-groupe.rule.2': { fr: 'Un joueur ne sert qu\'une fois. Un nom déjà donné ne coûte rien, cherches-en un autre.', en: 'Each player can only be used once. A name already given costs nothing, find another one.', es: 'Cada jugador solo sirve una vez. Repetir un nombre no cuesta nada, busca otro.' },
+  'foot-passe-groupe.rule.3': { fr: 'Une erreur ou un abandon coûte une vie sur trois, et un nouveau joueur célèbre relance la partie.', en: 'A mistake or a pass costs one of your three lives, and a new famous player restarts the chain.', es: 'Un fallo o rendirse cuesta una de tus tres vidas, y un nuevo jugador famoso relanza la partida.' },
+  'foot-passe-groupe.rule.4': { fr: 'Le dernier en vie gagne.', en: 'Last one alive wins.', es: 'Gana quien quede con vida.' },
+  'foot.passe.skip': { fr: 'Je ne sais pas (une vie)', en: "I don't know (one life)", es: 'No lo sé (una vida)' },
+  'foot.passe.link': { fr: '{a} et {b} : {club}.', en: '{a} and {b}: {club}.', es: '{a} y {b}: {club}.' },
+  'foot.passe.life': { fr: '{name} perd une vie.', en: '{name} loses a life.', es: '{name} pierde una vida.' },
+  'foot.passe.could': { fr: 'Par exemple : {a} ({club}).', en: 'For example: {a} ({club}).', es: 'Por ejemplo: {a} ({club}).' },
+  'foot.passe.lives': { fr: '{n} vies', en: '{n} lives', es: '{n} vidas' },
+  'foot.passe.lives.one': { fr: '1 vie', en: '1 life', es: '1 vida' },
+  'foot.passe.out': { fr: 'plus de vie', en: 'out', es: 'sin vidas' },
+};

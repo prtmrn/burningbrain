@@ -14,7 +14,7 @@ import { MAX_PLAYERS as TOUTPILE_MAX, MIN_PLAYERS as TOUTPILE_MIN } from './tout
 import { MAX_PLAYERS as ROOM_MAX } from './server/multi/phase';
 
 export interface GroupGame {
-  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe' | 'onde' | 'cameleon' | 'definition' | 'encheres' | 'loup' | 'frise' | 'toutpile';
+  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe' | 'onde' | 'cameleon' | 'definition' | 'encheres' | 'loup' | 'frise' | 'toutpile' | 'foot-morpion' | 'foot-passe' | 'foot-loto' | 'foot-cameleon';
   /** Nombres de joueurs acceptés. */
   min: number;
   max: number;
@@ -22,6 +22,8 @@ export interface GroupGame {
   best: readonly [number, number];
   onePhone: boolean;
   href(players: number | null): string;
+  /** Phrase de la version à plusieurs, quand `game.<id>.desc` décrit la version solo. */
+  desc?: string;
 }
 
 /** `joueurs` ouvre aussi la version de groupe des jeux qui se jouent seul. */
@@ -41,6 +43,10 @@ export const GROUP_GAMES: readonly GroupGame[] = [
   { id: 'multi-hot', min: 2, max: ROOM_MAX, best: [2, 8], onePhone: false, href: () => '/multi/salon' },
   { id: 'multi-brain', min: 2, max: ROOM_MAX, best: [2, 4], onePhone: false, href: () => '/multi/salon?mode=brain' },
   { id: 'familles', min: 2, max: 4, best: [2, 2], onePhone: true, href: () => '/familles' },
+  { id: 'foot-morpion', min: 2, max: 2, best: [2, 2], onePhone: true, href: onPhone('foot/morpion') },
+  { id: 'foot-passe', min: 2, max: 6, best: [2, 4], onePhone: true, href: onPhone('foot/passe'), desc: 'foot.group.passe' },
+  { id: 'foot-loto', min: 2, max: 4, best: [2, 4], onePhone: true, href: onPhone('foot/loto'), desc: 'foot.group.loto' },
+  { id: 'foot-cameleon', min: CAMELEON_MIN, max: CAMELEON_MAX, best: [4, 8], onePhone: true, href: onPhone('foot/cameleon') },
 ];
 
 export const MIN_GROUP = Math.min(...GROUP_GAMES.map((g) => g.min));

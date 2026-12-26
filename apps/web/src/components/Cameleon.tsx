@@ -3,21 +3,22 @@
 // Cameleon.tsx — Le Caméléon : grille commune, mot secret, vote, dernière chance.
 import { useState } from 'react';
 import { Party, Pass, PickPlayer, Ranking } from './Party';
-import { useT } from '../i18n';
+import { useT, type Lang } from '../i18n';
 import { draw } from '../party/draw';
-import { GRIDS } from '../cameleon/grids';
+import { GRIDS, type Grid } from '../cameleon/grids';
 import { MAX_PLAYERS, MIN_PLAYERS, accuse, chameleonWins, createGame, dealNext, guessWord, speakingOrder, type Game } from '../cameleon/game';
 
-export function Cameleon() {
+/** `grids` : autres grilles pour une variante du jeu, qui a alors son propre `id` (textes, sauvegarde). */
+export function Cameleon({ id = 'cameleon', grids = GRIDS }: { id?: string; grids?: Record<Lang, readonly Grid[]> }) {
   const [t, lang] = useT();
   return (
     <Party<Game>
-      id="cameleon"
+      id={id}
       min={MIN_PLAYERS}
       max={MAX_PLAYERS}
       rules={4}
       create={(names, seen, previous) => {
-        const d = draw(GRIDS[lang], (g) => g.title, seen, 1);
+        const d = draw(grids[lang], (g) => g.title, seen, 1);
         return { game: createGame(names, d.items[0]!, previous?.scores), seen: d.seen };
       }}
       isOver={(g) => g.phase === 'reveal'}

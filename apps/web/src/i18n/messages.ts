@@ -2,15 +2,26 @@
 // i18n/messages.ts — textes d'interface, français, anglais, espagnol.
 // Clé → { fr, en, es }. Une clé absente d'une langue retombe sur le français.
 // ─────────────────────────────────────────────────────────────
+import { FOOT_BASE } from './foot/base';
+import { FOOT_CONTENU } from './foot/contenu';
+import { FOOT_DEVINE } from './foot/devine';
+import { FOOT_GRILLES } from './foot/grilles';
+import { FOOT_LISTES } from './foot/listes';
+import { FOOT_CHOIX } from './foot/choix';
+
 export type Lang = 'fr' | 'en' | 'es';
 
 type Entry = { fr: string; en: string; es: string };
+export type Texts = Record<string, Entry>;
 
-export const MESSAGES: Record<string, Entry> = {
+export const MESSAGES: Texts = {
+  // Football : un fichier par famille de jeux
+  ...FOOT_BASE, ...FOOT_CONTENU, ...FOOT_DEVINE, ...FOOT_GRILLES, ...FOOT_LISTES, ...FOOT_CHOIX,
+
   // Accueil
   'home.tagline': { fr: 'Le quiz qui fait bouillir ton cerveau.', en: 'The quiz that makes your brain boil.', es: 'El quiz que hace hervir tu cerebro.' },
   'home.boiling.desc': { fr: "Une réponse par question : la plus rare gagne.", en: "One answer per question: the rarest wins.", es: "Una respuesta por pregunta: gana la más rara." },
-  'home.brain.desc': { fr: "Un maximum de réponses pour remplir ton cerveau.", en: "As many answers as you can to fill your brain.", es: "El máximo de respuestas para llenar tu cerebro." },
+  'home.brain.desc': { fr: "Un maximum de réponses pour le remplir.", en: "As many answers as you can to fill your brain.", es: "El máximo de respuestas para llenar tu cerebro." },
   'home.daily': { fr: "Partie du jour", en: "Daily game", es: "Partida del día" },
   'home.classic': { fr: "Classique", en: "Classic", es: "Clásica" },
   'home.themes': { fr: "Thèmes", en: "Themes", es: "Temas" },
@@ -364,7 +375,7 @@ export const MESSAGES: Record<string, Entry> = {
   'home.familles.desc': { fr: "16 mots à ranger en 4 groupes cachés.", en: "Sort 16 words into 4 hidden groups.", es: "Ordena 16 palabras en 4 grupos ocultos." },
   'fam.title': { fr: "Les Familles", en: "Families", es: "Las Familias" },
   'fam.day': { fr: "Jour {day}", en: "Day {day}", es: "Día {day}" },
-  'fam.free': { fr: "Grille libre", en: "Free grid", es: "Partida libre" },
+  'fam.free': { fr: "Partie libre", en: "Free play", es: "Partida libre" },
   'fam.lead': { fr: "Trouve les 4 groupes de 4 mots", en: "Find the 4 groups of 4 words", es: "Encuentra los 4 grupos de 4 palabras" },
   'fam.close': { fr: "Presque : 3 mots sur 4 vont ensemble.", en: "Close: 3 of the 4 words go together.", es: "Casi: 3 de las 4 palabras van juntas." },
   'fam.wrong': { fr: "Ce n'est pas un groupe.", en: "That's not a group.", es: "No es un grupo." },
@@ -562,7 +573,7 @@ export const MESSAGES: Record<string, Entry> = {
   'toutpile.exact': { fr: "Tout pile, 10 points.", en: "Spot on, 10 points.", es: "En el clavo, 10 puntos." },
   'toutpile.points': { fr: "{n} points.", en: "{n} points.", es: "{n} puntos." },
   'game.mystere': { fr: "Mot mystère", en: "Mystery Word", es: "Palabra misteriosa" },
-  'home.mystere.desc': { fr: "Trouve le mot caché grâce aux mots de sens proche.", en: "Find the hidden word through words close in meaning.", es: "Encuentra la palabra oculta con palabras de sentido cercano." },
+  'home.mystere.desc': { fr: "Un mot caché, à trouver par le sens.", en: "Find the hidden word through words close in meaning.", es: "Encuentra la palabra oculta con palabras de sentido cercano." },
   'mystere.lead': { fr: "Quel est le mot caché ?", en: "What is the hidden word?", es: "¿Cuál es la palabra oculta?" },
   'mystere.how': { fr: "Propose un mot : plus son sens est proche, plus c'est chaud.", en: "Try a word: the closer its meaning, the hotter it gets.", es: "Prueba una palabra: cuanto más cercano su sentido, más caliente." },
   'mystere.placeholder': { fr: "Un mot", en: "A word", es: "Una palabra" },

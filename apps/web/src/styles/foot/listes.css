@@ -1,0 +1,8 @@
+/* ═════════ Football : La Liste, Hors radar, Têtes d'affiche, Une-deux ═════════ */
+.foot-liste-found { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem; }
+.foot-liste-found li { padding: 0.35rem 0.7rem; border-radius: var(--radius); background: var(--bg-raised); font-weight: 600; }
+.foot-radar-note { font-size: 0.9rem; }
+.foot-affiche-slots li.bad { color: var(--text); }
+.foot-passe-name { font-size: clamp(1.2rem, 5vw, 1.6rem); }
+.foot-passe-skip { min-height: 2.75rem; }
+.foot-passe-lives { width: 100%; max-width: 460px; margin: 0.6rem auto; }

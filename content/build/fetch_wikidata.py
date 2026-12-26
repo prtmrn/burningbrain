@@ -7,6 +7,7 @@ appliqué ensuite par apply_additions.py.
 
 Usage : python3 content/build/fetch_wikidata.py [promptId…]   (sans argument : toutes)
 """
+import http.client
 import json
 import pathlib
 import re
@@ -289,6 +290,10 @@ def call(url: str, params: dict) -> dict:
             if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
             time.sleep(int(e.headers.get("Retry-After") or 5) + 1)
+        except (OSError, http.client.HTTPException):  # coupure en pleine réponse
+            if attempt == 2:
+                raise
+            time.sleep(5)
     return {}
 
 

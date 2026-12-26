@@ -1,0 +1,45 @@
+/* ═════════ Football : La Grille, Morpion, Loto, Terrain miné ═════════ */
+/* Le mot le plus long tient dans la case ; au pire il se coupe avec un trait d'union. */
+.foot-crit, .foot-cell { container-type: inline-size; min-width: 0; }
+.foot-fit { display: block; width: 100%; font-size: clamp(0.66rem, calc(100cqw / (var(--letters) * 0.62)), 1rem); line-height: 1.15; font-weight: 600; overflow-wrap: anywhere; }
+.foot-crit { display: flex; align-items: center; text-align: center; padding: 0.15rem; }
+.foot-cell { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.15rem; min-height: 4.2rem; padding: 0.2rem; background: var(--bg-raised); color: var(--text); border-color: var(--line-strong); }
+.foot-cell:hover:not(:disabled) { background: var(--bg-raised); border-color: var(--text); }
+.foot-cell:disabled { opacity: 1; cursor: default; }
+.foot-cell.open { outline: 2px solid var(--accent); outline-offset: -2px; }
+.foot-cell.taken { background: color-mix(in srgb, var(--accent) 34%, #0e0e10); }
+.foot-cell.taken.p1 { background: #33333b; }
+.foot-cell.line { outline: 3px solid var(--text); outline-offset: -3px; }
+.foot-cell small { max-width: 100%; font-size: 0.68rem; line-height: 1.1; font-weight: 500; overflow-wrap: anywhere; }
+
+.fam:has(.foot-duo, .foot-loto), .infiltre:has(.foot-duo, .foot-loto) { max-width: 920px; }
+.foot-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto repeat(3, clamp(4.2rem, 16vh, 6rem)); gap: 0.35rem; width: 100%; max-width: 560px; margin: 0 auto; }
+.foot-side { text-align: center; }
+.foot-side h2 { margin: 0 0 0.6rem; font-family: var(--font-body); font-size: 1.1rem; font-weight: 700; }
+.foot-side button { min-height: 2.75rem; }
+.foot-morpion h1:not(.inf-name) { margin: 0 0 0.6rem; font-size: 1.2rem; overflow-wrap: anywhere; }
+
+.foot-loto-card h1, .fam .foot-loto-card h1 { margin: 0.1rem 0; font-family: var(--font-body); font-size: 1.5rem; font-weight: 700; line-height: 1.15; }
+.foot-loto-card p { margin: 0.2rem 0; color: var(--text-dim); font-size: 0.95rem; }
+.foot-loto-card button { min-height: 2.75rem; margin: 0.3rem 0; padding: 0.3rem 2rem; }
+.foot-loto-card .fam-status { min-height: 2.6em; }
+.foot-loto-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: minmax(clamp(4.6rem, 13vh, 6rem), auto); gap: 0.35rem; width: 100%; max-width: 560px; margin: 0 auto 0.6rem; }
+
+.foot-mines-task { display: grid; gap: 0.1rem; margin: 0 0 0.3rem; }
+.foot-mines-task, .fam h1.foot-mines-task { font-family: var(--font-body); font-size: 1.2rem; line-height: 1.25; }
+.foot-mines-task + .fam-status { margin: 0.3rem 0 0.6rem; }
+.foot-mines-board button, .foot-mines-board button:disabled { min-height: 2.75rem; padding: 0.25rem 0.4rem; font-size: 0.92rem; line-height: 1.15; overflow-wrap: anywhere; }
+.foot-mines-missed { grid-template-columns: 1fr 1fr; }
+
+@media (min-width: 721px) {
+  .foot-duo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1.5rem; align-items: start; }
+  .foot-duo:has(.foot-side:empty) { display: block; }
+  .foot-loto { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 1.5rem; align-items: center; }
+  .foot-mines-board { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .foot-mines-board button, .foot-mines-board button:disabled { min-height: 3.3rem; }
+}
+@media (max-width: 720px) {
+  /* Pendant la saisie, le clavier prend la moitié de l'écran : la question remplace la grille. */
+  .foot-duo.asking .foot-grid { display: none; }
+  .foot-mines-board { grid-template-columns: 1fr 1fr; gap: 0.3rem; }
+}

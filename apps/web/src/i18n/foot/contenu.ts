@@ -1,0 +1,36 @@
+import type { Texts } from '../messages';
+
+export const FOOT_CONTENU: Texts = {
+  // Le Onze de départ
+  'game.foot-onze': { fr: 'Le Onze de départ', en: 'Starting XI', es: 'El once inicial' },
+  'game.foot-onze.desc': { fr: "Un match célèbre, une équipe : retrouve les onze titulaires.", en: 'A famous match, one team: work out the eleven starters.', es: 'Un partido célebre, un equipo: descubre a los once titulares.' },
+  'foot.onze.team': { fr: 'Trouve le onze : {team}', en: 'Find the line-up: {team}', es: 'Encuentra el once: {team}' },
+  'foot.onze.pens': { fr: 'tirs au but {score}', en: '{score} on penalties', es: '{score} en los penaltis' },
+  'foot.onze.how': { fr: 'Touche un poste, puis trouve le nom en 6 essais.', en: 'Tap a position, then find the name in 6 tries.', es: 'Toca un puesto y encuentra el nombre en 6 intentos.' },
+  'foot.onze.pitch': { fr: 'Le terrain', en: 'The pitch', es: 'El campo' },
+  'foot.onze.back': { fr: 'Retour au terrain', en: 'Back to the pitch', es: 'Volver al campo' },
+  'foot.onze.letters': { fr: '{n} lettres', en: '{n} letters', es: '{n} letras' },
+  'foot.onze.try': { fr: 'Essai {n} sur {max}', en: 'Try {n} of {max}', es: 'Intento {n} de {max}' },
+  'foot.onze.short': { fr: 'Il faut {n} lettres.', en: 'You need {n} letters.', es: 'Hacen falta {n} letras.' },
+  'foot.onze.found': { fr: 'Trouvé : {name}.', en: 'Got it: {name}.', es: '¡Acertaste! {name}.' },
+  'foot.onze.missed': { fr: "Raté, c'était {name}.", en: 'Missed: it was {name}.', es: 'Fallaste: era {name}.' },
+  'foot.onze.dashed': { fr: 'En pointillés : les noms que tu as manqués.', en: 'Dashed outline: the names you missed.', es: 'Con borde discontinuo: los nombres que te faltaron.' },
+  'foot.onze.score': { fr: '{n} sur 11', en: '{n} out of 11', es: '{n} de 11' },
+  'foot.onze.goalkeeper': { fr: 'Gardien', en: 'Goalkeeper', es: 'Portero' },
+  'foot.onze.defender': { fr: 'Défenseur', en: 'Defender', es: 'Defensa' },
+  'foot.onze.midfielder': { fr: 'Milieu', en: 'Midfielder', es: 'Centrocampista' },
+  'foot.onze.forward': { fr: 'Attaquant', en: 'Forward', es: 'Delantero' },
+  // Top 10
+  'game.foot-top10': { fr: 'Top 10', en: 'Top 10', es: 'Top 10' },
+  'game.foot-top10.desc': { fr: 'Une liste à compléter en entier, avec 5 erreurs permises.', en: 'Complete the whole list, with 5 mistakes allowed.', es: 'Completa la lista entera, con 5 errores permitidos.' },
+  'foot.top10.person': { fr: 'Un nom', en: 'A name', es: 'Un nombre' },
+  'foot.top10.nation': { fr: 'Un pays', en: 'A country', es: 'Un país' },
+  'foot.top10.club': { fr: 'Un club', en: 'A club', es: 'Un club' },
+  'foot.top10.list': { fr: 'Les réponses', en: 'The answers', es: 'Las respuestas' },
+  'foot.top10.hidden': { fr: 'à trouver', en: 'to find', es: 'por encontrar' },
+  'foot.top10.right': { fr: 'Oui : {name}.', en: 'Yes: {name}.', es: 'Sí: {name}.' },
+  'foot.top10.wrong': { fr: "Non, « {name} » n'est pas dans la liste.", en: 'No, “{name}” is not on the list.', es: 'No, «{name}» no está en la lista.' },
+  'foot.top10.unknown': { fr: "On ne connaît pas « {name} » : vérifie l'orthographe. Ça ne compte pas.", en: "We don't know “{name}”: check the spelling. It doesn't count.", es: 'No conocemos «{name}»: revisa la ortografía. No cuenta.' },
+  'foot.top10.score': { fr: '{n} sur {max}', en: '{n} out of {max}', es: '{n} de {max}' },
+  'foot.top10.missed': { fr: 'En pointillés : les réponses manquées.', en: 'Dashed outline: the answers you missed.', es: 'Con borde discontinuo: las respuestas que faltaron.' },
+};

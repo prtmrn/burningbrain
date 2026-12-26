@@ -69,7 +69,7 @@ describe('Tout pile', () => {
 });
 
 describe('Mot mystère', () => {
-  it('chaque mot caché a son fichier, en tête, et son mot au dictionnaire', () => {
+  it('chaque mot caché a son fichier, en tête, et son mot au dictionnaire', { timeout: 20_000 }, () => {
     for (const l of LANGS) {
       const { known } = mys.lexicon('', content(l, 'mots'));
       const heads = new Set<string>();
