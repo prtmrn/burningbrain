@@ -43,6 +43,10 @@ export const GROUP_GAMES: readonly GroupGame[] = [
   { id: 'multi-hot', min: 2, max: ROOM_MAX, best: [2, 8], onePhone: false, href: () => '/multi/salon' },
   { id: 'multi-brain', min: 2, max: ROOM_MAX, best: [2, 4], onePhone: false, href: () => '/multi/salon?mode=brain' },
   { id: 'familles', min: 2, max: 4, best: [2, 2], onePhone: true, href: () => '/familles' },
+];
+
+/** Ceux de FootyBrain, sur son accueil. */
+export const FOOT_GROUP: readonly GroupGame[] = [
   { id: 'foot-morpion', min: 2, max: 2, best: [2, 2], onePhone: true, href: onPhone('foot/morpion') },
   { id: 'foot-passe', min: 2, max: 6, best: [2, 4], onePhone: true, href: onPhone('foot/passe'), desc: 'foot.group.passe' },
   { id: 'foot-loto', min: 2, max: 4, best: [2, 4], onePhone: true, href: onPhone('foot/loto'), desc: 'foot.group.loto' },

@@ -945,6 +945,8 @@ html.pixel-world-on .thermometer { background: rgba(14, 14, 16, 0.7); border-rad
 .game-list + .menu-head { margin-top: 1.6rem; }
 .game-row { display: flex; align-items: center; justify-content: space-between; gap: 1.2rem; padding: 0.85rem 0; border-bottom: 1px solid var(--line); text-align: left; }
 .game-list .game-row:last-child { border-bottom: 0; }
+.game-art { flex: none; width: 3rem; height: 3rem; border-radius: 6px; }
+.game-row-text { flex: 1; min-width: 0; }
 .game-row h3 { margin: 0; font-family: var(--font-body); font-size: 1.2rem; font-weight: 700; }
 .game-row p { margin: 0.1rem 0 0; color: var(--text-dim); font-size: 0.95rem; line-height: 1.35; }
 .game-row .note { font-size: 0.85rem; }
@@ -952,7 +954,7 @@ html.pixel-world-on .thermometer { background: rgba(14, 14, 16, 0.7); border-rad
 .game-row .note strong { color: var(--accent); font-weight: 600; }
 .game-row-actions { display: flex; gap: 0.5rem; flex: none; }
 
-.start { max-width: 1160px; margin: 0 auto; padding: 0.5rem 1rem; box-sizing: border-box; }
+.start { max-width: 1240px; margin: 0 auto; padding: 0.5rem 1rem; box-sizing: border-box; }
 .start-hero { display: flex; flex-direction: column; align-items: center; text-align: center; }
 .start .brain-stage { height: 120px; width: 140px; margin: 0 auto 0.6rem; }
 .start .brain-svg { height: 100%; width: 100%; }
@@ -1240,9 +1242,10 @@ button.link:disabled { visibility: hidden; }
 }
 
 /* Accueil : nom et boutons sur une ligne, phrase dessous ; deux colonnes sur grand écran */
-.start .game-row, .start .game-row:has(.btn + .btn) { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0.15rem 0.6rem; padding: 0.6rem 0; }
+.start .game-row, .start .game-row:has(.btn + .btn) { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 0.15rem 0.7rem; padding: 0.6rem 0; }
 .start .game-row-text { display: contents; }
-.start .game-row p { grid-area: 2 / 1 / auto / -1; margin: 0; font-size: 0.9rem; }
+.start .game-row .game-art { grid-row: 1 / span 2; }
+.start .game-row p { grid-area: 2 / 2 / auto / -1; margin: 0; font-size: 0.9rem; }
 .start .game-row-actions { gap: 0.4rem; }
 .start .game-row-actions .btn { flex: none; min-height: 2.6rem; box-sizing: border-box; padding: 0.3rem 0.75rem; font-size: 0.92rem; }
 @media (min-width: 1000px) {
@@ -1251,7 +1254,7 @@ button.link:disabled { visibility: hidden; }
 }
 @media (max-width: 380px) { .start .game-row h3 { font-size: 1.05rem; } .start .game-row-actions .btn { padding: 0.3rem 0.55rem; } }
 @media (min-width: 1000px) {
-  .start .solo .game-row h3 { font-size: 1.08rem; white-space: nowrap; }
+  .start .solo .game-row h3 { font-size: 1.08rem; line-height: 1.15; }
   .start .solo .game-row-actions .btn { padding: 0.3rem 0.6rem; font-size: 0.88rem; }
 }
 /* Partie en cours sur un seul téléphone : changer de langue l'arrêterait */

@@ -3,7 +3,7 @@ import type { Texts } from '../messages';
 export const FOOT_CONTENU: Texts = {
   // Le Onze de départ
   'game.foot-onze': { fr: 'Le Onze de départ', en: 'Starting XI', es: 'El once inicial' },
-  'game.foot-onze.desc': { fr: "Un match célèbre, une équipe : retrouve les onze titulaires.", en: 'A famous match, one team: work out the eleven starters.', es: 'Un partido célebre, un equipo: descubre a los once titulares.' },
+  'game.foot-onze.desc': { fr: "Un match célèbre, onze noms à trouver.", en: "A famous match, eleven names to find.", es: "Un partido célebre, once nombres." },
   'foot.onze.team': { fr: 'Trouve le onze : {team}', en: 'Find the line-up: {team}', es: 'Encuentra el once: {team}' },
   'foot.onze.pens': { fr: 'tirs au but {score}', en: '{score} on penalties', es: '{score} en los penaltis' },
   'foot.onze.how': { fr: 'Touche un poste, puis trouve le nom en 6 essais.', en: 'Tap a position, then find the name in 6 tries.', es: 'Toca un puesto y encuentra el nombre en 6 intentos.' },
@@ -22,7 +22,7 @@ export const FOOT_CONTENU: Texts = {
   'foot.onze.forward': { fr: 'Attaquant', en: 'Forward', es: 'Delantero' },
   // Top 10
   'game.foot-top10': { fr: 'Top 10', en: 'Top 10', es: 'Top 10' },
-  'game.foot-top10.desc': { fr: 'Une liste à compléter en entier, avec 5 erreurs permises.', en: 'Complete the whole list, with 5 mistakes allowed.', es: 'Completa la lista entera, con 5 errores permitidos.' },
+  'game.foot-top10.desc': { fr: "Une liste à compléter, 5 erreurs permises.", en: "Complete the list, 5 mistakes allowed.", es: "Completa la lista, 5 errores permitidos." },
   'foot.top10.person': { fr: 'Un nom', en: 'A name', es: 'Un nombre' },
   'foot.top10.nation': { fr: 'Un pays', en: 'A country', es: 'Un país' },
   'foot.top10.club': { fr: 'Un club', en: 'A club', es: 'Un club' },

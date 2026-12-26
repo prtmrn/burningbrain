@@ -7,6 +7,8 @@ import '../styles/foot/devine.css';
 import '../styles/foot/grilles.css';
 import '../styles/foot/listes.css';
 import '../styles/foot/choix.css';
+import '../styles/sites.css';
+import { Site } from '../components/Site';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://boilingbrain.vercel.app'),
@@ -42,7 +44,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         />
         <script dangerouslySetInnerHTML={{ __html: PRE_HYDRATION }} />
       </head>
-      <body>{children}</body>
+      <body><Site>{children}</Site></body>
     </html>
   );
 }

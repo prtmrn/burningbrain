@@ -12,7 +12,7 @@ export const FOOT_DEVINE: Texts = {
   'foot.devine.pos.A': { fr: 'Attaquant', en: 'Forward', es: 'Delantero' },
 
   'game.foot-qui': { fr: 'Qui est-ce ?', en: 'Who is it?', es: '¿Quién es?' },
-  'game.foot-qui.desc': { fr: 'Un joueur caché, huit essais, des indices à chaque fois.', en: 'One hidden player, eight tries, clues every time.', es: 'Un jugador oculto, ocho intentos y pistas en cada uno.' },
+  'game.foot-qui.desc': { fr: "Un joueur caché, huit essais, des indices.", en: "One hidden player, eight tries, clues.", es: "Un jugador oculto, ocho intentos, pistas." },
   'foot.qui.lead': { fr: 'Quel joueur se cache ici ?', en: 'Which player is hiding here?', es: '¿Qué jugador se esconde aquí?' },
   'foot.qui.how': { fr: 'Propose un joueur : on te dit ce qu\'il partage avec le joueur caché.', en: 'Name a player: you\'ll see what they share with the hidden one.', es: 'Propón un jugador: verás qué comparte con el jugador oculto.' },
   'foot.qui.nation': { fr: 'Sélection', en: 'National team', es: 'Selección' },
@@ -30,7 +30,7 @@ export const FOOT_DEVINE: Texts = {
   'foot.qui.no': { fr: 'différent', en: 'different', es: 'distinto' },
 
   'game.foot-carriere': { fr: 'La Carrière', en: 'The Career', es: 'La Carrera' },
-  'game.foot-carriere.desc': { fr: 'Reconnais cinq joueurs à la liste de leurs clubs.', en: 'Recognise five players from the clubs they played for.', es: 'Reconoce a cinco jugadores por la lista de sus clubes.' },
+  'game.foot-carriere.desc': { fr: "Ses clubs un par un : qui est-ce ?", en: "One club at a time: who is it?", es: "Sus clubes uno a uno: ¿quién es?" },
   'foot.carriere.lead': { fr: 'Qui a eu cette carrière ?', en: 'Whose career is this?', es: '¿De quién es esta carrera?' },
   'foot.carriere.points': { fr: '{n} points', en: '{n} points', es: '{n} puntos' },
   'foot.carriere.points.one': { fr: '1 point', en: '1 point', es: '1 punto' },
@@ -45,7 +45,7 @@ export const FOOT_DEVINE: Texts = {
   'foot.carriere.score': { fr: '{n} sur {max}', en: '{n} out of {max}', es: '{n} de {max}' },
 
   'game.foot-chauffe': { fr: 'Tu chauffes', en: 'Getting Warmer', es: 'Caliente, caliente' },
-  'game.foot-chauffe.desc': { fr: 'Trouve le joueur secret en t\'approchant de lui, essai après essai.', en: 'Close in on the secret player, one try at a time.', es: 'Acércate al jugador secreto, intento a intento.' },
+  'game.foot-chauffe.desc': { fr: "Approche-toi du joueur secret.", en: "Close in on the secret player.", es: "Acércate al jugador secreto." },
   'foot.chauffe.lead': { fr: 'Qui est le joueur secret ?', en: 'Who is the secret player?', es: '¿Quién es el jugador secreto?' },
   'foot.chauffe.how': { fr: 'Clubs, sélection, poste, âge et titres en commun te rapprochent. Le numéro 1, c\'est lui.', en: 'Shared clubs, country, position, age and trophies bring you closer. Number 1 is the one.', es: 'Clubes, selección, posición, edad y títulos en común te acercan. El número 1 es él.' },
   'foot.chauffe.hot': { fr: 'Brûlant', en: 'Hot', es: 'Ardiendo' },
@@ -58,7 +58,7 @@ export const FOOT_DEVINE: Texts = {
   'foot.chauffe.near': { fr: 'Les plus proches de lui : {names}.', en: 'The closest to him: {names}.', es: 'Los más cercanos a él: {names}.' },
 
   'game.foot-nom': { fr: 'Le Nom', en: 'The Surname', es: 'El Apellido' },
-  'game.foot-nom.desc': { fr: 'Le nom d\'un joueur très connu, lettre par lettre, en six essais.', en: 'A famous player\'s surname, letter by letter, in six tries.', es: 'El apellido de un jugador muy conocido, letra a letra, en seis intentos.' },
+  'game.foot-nom.desc': { fr: "Un nom, lettre par lettre, six essais.", en: "A surname, letter by letter, six tries.", es: "Un apellido, letra a letra, seis intentos." },
   'foot.nom.lead': { fr: 'Un nom de joueur en {n} lettres', en: 'A player\'s name in {n} letters', es: 'Un nombre de jugador de {n} letras' },
   'foot.nom.how': { fr: 'Lettre pleine : bien placée. Cerclée : ailleurs dans le nom.', en: 'Filled letter: right spot. Outlined: elsewhere in the name.', es: 'Letra rellena: en su sitio. Con borde: en otro lugar del nombre.' },
   'foot.nom.short': { fr: 'Il faut {n} lettres.', en: 'You need {n} letters.', es: 'Hacen falta {n} letras.' },

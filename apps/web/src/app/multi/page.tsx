@@ -59,6 +59,7 @@ export default function MultiHub() {
           {recommend(players).map(({ game, ideal }, i) => (
             <GameRow
               key={game.id}
+              art={game.id}
               testId={`reco-${game.id}`}
               title={t(`game.${game.id}`)}
               desc={t(game.desc ?? `game.${game.id}.desc`)}

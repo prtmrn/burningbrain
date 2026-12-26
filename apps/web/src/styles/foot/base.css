@@ -21,12 +21,3 @@
 .foot-keys > div { display: flex; justify-content: center; gap: 0.25rem; }
 .foot-keys button { flex: 1; min-width: 0; min-height: 2.9rem; max-width: 3.2rem; padding: 0; font-size: 1.05rem; background: var(--bg-raised); color: var(--text); border-color: var(--line); }
 .foot-keys button.wide { flex: 1.6; max-width: 5rem; }
-
-/* Rubrique : une colonne par famille quand la fenêtre est large */
-.foot-hub { max-width: 1160px; }
-.foot-hub .lead { margin: 0 0 1rem; }
-.foot-families > section { margin-bottom: 1.6rem; }
-.foot-hub .game-list { border-top: 0; }
-@media (min-width: 960px) {
-  .foot-families { display: grid; grid-template-columns: 1fr 1fr; gap: 0 2.5rem; align-items: start; }
-}

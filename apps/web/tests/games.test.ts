@@ -1,6 +1,8 @@
 // /multi — jeux conseillés selon le nombre de joueurs.
 import { describe, expect, it } from 'vitest';
-import { GROUP_GAMES, MAX_GROUP, MIN_GROUP, recommend } from '../src/games';
+import { FOOT_GROUP, GROUP_GAMES, MAX_GROUP, MIN_GROUP, recommend } from '../src/games';
+import { ART } from '../src/components/GameArt';
+import { FOOT_SOLO } from '../src/foot/list';
 import { MESSAGES } from '../src/i18n/messages';
 import { fitNames } from '../src/state/infiltre-store';
 
@@ -27,11 +29,16 @@ describe('recommend', () => {
   });
 
   it('chaque jeu a son nom et sa description', () => {
-    for (const g of GROUP_GAMES) {
+    for (const g of [...GROUP_GAMES, ...FOOT_GROUP]) {
       expect(MESSAGES[`game.${g.id}`]).toBeDefined();
       expect(MESSAGES[`game.${g.id}.desc`]).toBeDefined();
     }
   });
+});
+
+it('chaque jeu a son illustration', () => {
+  const all = [...[...GROUP_GAMES, ...FOOT_GROUP].map((g) => g.id), ...Object.values(FOOT_SOLO).flat().map((id) => `foot-${id}`)];
+  for (const id of all) expect(ART[id], id).toBeDefined();
 });
 
 describe('fitNames', () => {

@@ -5,7 +5,7 @@ export const FOOT_LISTES: Texts = {
   'foot.listes.off': { fr: 'hors sujet', en: "doesn't fit", es: 'no encaja' },
 
   'game.foot-liste': { fr: 'La Liste', en: 'The List', es: 'La lista' },
-  'game.foot-liste.desc': { fr: 'Un sujet, 100 secondes, le plus de joueurs possible.', en: 'One topic, 100 seconds, as many players as you can.', es: 'Un tema, 100 segundos, todos los jugadores que puedas.' },
+  'game.foot-liste.desc': { fr: "100 secondes, un maximum de joueurs.", en: "100 seconds, as many players as you can.", es: "100 segundos, el máximo de jugadores." },
   'foot.liste.how': {
     fr: 'Tu as 100 secondes pour citer un maximum de joueurs sur un même sujet. Chaque bonne réponse ajoute 5 secondes, une erreur ne coûte rien.',
     en: 'You have 100 seconds to name as many players as you can on one topic. Each right answer adds 5 seconds, a mistake costs nothing.',
@@ -20,7 +20,7 @@ export const FOOT_LISTES: Texts = {
   'foot.liste.all': { fr: 'Tu les as tous trouvés.', en: 'You found every one of them.', es: 'Los encontraste todos.' },
 
   'game.foot-radar': { fr: 'Hors radar', en: 'Off the Radar', es: 'Fuera del radar' },
-  'game.foot-radar.desc': { fr: 'Cinq réponses justes, les moins connues possible.', en: 'Five right answers, as little known as possible.', es: 'Cinco respuestas correctas, lo menos conocidas posible.' },
+  'game.foot-radar.desc': { fr: "Cinq joueurs, les moins connus possible.", en: "Five players, as little known as possible.", es: "Cinco jugadores, los menos conocidos." },
   'foot.radar.how': {
     fr: 'Donne 5 joueurs qui conviennent, les moins connus possible : 100 points pour le plus connu, 1 pour le moins connu, 100 pour un hors sujet. Le plus petit total gagne.',
     en: 'Name 5 players who fit, as little known as you can: 100 points for the best known, 1 for the least known, 100 if they don\'t fit. The lowest total wins.',
@@ -36,7 +36,7 @@ export const FOOT_LISTES: Texts = {
   'foot.radar.gems': { fr: 'Quelques pépites :', en: 'A few hidden gems:', es: 'Algunas joyas ocultas:' },
 
   'game.foot-affiche': { fr: "Têtes d'affiche", en: 'Headliners', es: 'Cabezas de cartel' },
-  'game.foot-affiche.desc': { fr: 'Les 5 joueurs les plus connus d\'un sujet, en 10 essais.', en: 'The 5 best known players on a topic, in 10 tries.', es: 'Los 5 jugadores más conocidos de un tema, en 10 intentos.' },
+  'game.foot-affiche.desc': { fr: "Trouve les 5 plus connus d'un sujet.", en: "Find the 5 best known on a topic.", es: "Encuentra a los 5 más conocidos." },
   'foot.affiche.how': {
     fr: 'Trouve les 5 plus connus en 10 essais. Un joueur juste mais moins connu te donne sa place.',
     en: 'Find the 5 best known in 10 tries. A player who fits but is less known shows their place.',
@@ -55,7 +55,7 @@ export const FOOT_LISTES: Texts = {
   },
 
   'game.foot-passe': { fr: 'Une-deux', en: 'One-Two', es: 'Pared' },
-  'game.foot-passe.desc': { fr: 'Relie deux joueurs de coéquipier en coéquipier.', en: 'Link two players, teammate by teammate.', es: 'Une a dos jugadores de compañero en compañero.' },
+  'game.foot-passe.desc': { fr: "Relie deux joueurs par leurs coéquipiers.", en: "Link two players through teammates.", es: "Une a dos jugadores por compañeros." },
   'foot.passe.goal': { fr: 'De {a} à {b}', en: 'From {a} to {b}', es: 'De {a} a {b}' },
   'foot.passe.how': {
     fr: 'Avance de coéquipier en coéquipier, en club seulement : les sélections ne comptent pas.',

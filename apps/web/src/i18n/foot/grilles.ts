@@ -3,7 +3,7 @@ import type { Texts } from '../messages';
 
 export const FOOT_GRILLES: Texts = {
   'game.foot-grille': { fr: 'La Grille', en: 'The Grid', es: 'La Cuadrícula' },
-  'game.foot-grille.desc': { fr: 'Neuf cases, deux critères chacune, trois minutes.', en: 'Nine squares, two criteria each, three minutes.', es: 'Nueve casillas, dos criterios cada una, tres minutos.' },
+  'game.foot-grille.desc': { fr: "Neuf cases, deux critères, trois minutes.", en: "Nine squares, two criteria, three minutes.", es: "Nueve casillas, dos criterios, tres minutos." },
   'foot.grille.how': { fr: "Tu as trois minutes pour remplir neuf cases. Touche une case, puis nomme un joueur qui remplit ses deux critères. Un joueur ne sert qu'une fois, et une erreur ne coûte que du temps.", en: 'You have three minutes to fill nine squares. Tap a square, then name a player who meets both criteria. Each player can be used once, and a mistake only costs time.', es: 'Tienes tres minutos para llenar nueve casillas. Toca una casilla y nombra a un jugador que cumpla sus dos criterios. Cada jugador sirve una sola vez y un error solo cuesta tiempo.' },
   'foot.grille.pick': { fr: 'Touche une case, puis nomme un joueur.', en: 'Tap a square, then name a player.', es: 'Toca una casilla y nombra a un jugador.' },
   'foot.grille.no': { fr: '{name} ne va pas avec : {cats}.', en: "{name} doesn't match: {cats}.", es: '{name} no encaja con: {cats}.' },
@@ -14,7 +14,7 @@ export const FOOT_GRILLES: Texts = {
   'foot.grille.ideas': { fr: 'Ces joueurs convenaient :', en: 'These players would have worked:', es: 'Estos jugadores valían:' },
 
   'game.foot-morpion': { fr: 'Morpion foot', en: 'Football Tic-Tac-Toe', es: 'Tres en raya de fútbol' },
-  'game.foot-morpion.desc': { fr: 'À deux : nomme un joueur pour prendre une case, aligne trois cases.', en: 'For two: name a player to take a square, get three in a row.', es: 'Para dos: nombra a un jugador para tomar una casilla y alinea tres.' },
+  'game.foot-morpion.desc': { fr: "Nomme un joueur, prends la case.", en: "Name a player, take the square.", es: "Nombra a un jugador, toma la casilla." },
   'foot-morpion.rule.1': { fr: 'À ton tour, touche une case et nomme un joueur qui remplit ses deux critères. La case est à toi.', en: 'On your turn, tap a square and name a player who meets both criteria. The square is yours.', es: 'En tu turno, toca una casilla y nombra a un jugador que cumpla sus dos criterios. La casilla es tuya.' },
   'foot-morpion.rule.2': { fr: "Si le joueur ne convient pas, c'est au tour de l'autre. Un nom inconnu ou déjà donné ne coûte rien.", en: "If the player doesn't fit, your opponent plays. An unknown or repeated name costs nothing.", es: 'Si el jugador no encaja, le toca al otro. Un nombre desconocido o ya dicho no cuesta nada.' },
   'foot-morpion.rule.3': { fr: "Tu peux voler trois cases dans la partie : nomme un autre joueur valable pour une case adverse. Un vol raté ne fait perdre que ton tour.", en: "You can steal three squares per game: name another valid player for a square your opponent holds. A failed steal only costs your turn.", es: 'Puedes robar tres casillas por partida: nombra a otro jugador válido para una casilla del rival. Un robo fallido solo te cuesta el turno.' },
@@ -27,7 +27,7 @@ export const FOOT_GRILLES: Texts = {
   'foot.morpion.tie': { fr: 'Égalité', en: 'Draw', es: 'Empate' },
 
   'game.foot-loto': { fr: 'Loto foot', en: 'Football Bingo', es: 'Bingo de fútbol' },
-  'game.foot-loto.desc': { fr: 'Seize critères à remplir avec les joueurs qui passent.', en: 'Sixteen criteria to fill with the players that come up.', es: 'Dieciséis criterios que llenar con los jugadores que van saliendo.' },
+  'game.foot-loto.desc': { fr: "Seize critères à remplir, un par joueur.", en: "Sixteen criteria to fill, one per player.", es: "Dieciséis criterios, uno por jugador." },
   'foot-loto.rule.1': { fr: 'Un joueur connu apparaît. À ton tour, touche une seule case qui lui va.', en: 'A famous player appears. On your turn, tap one square that fits.', es: 'Aparece un jugador conocido. En tu turno, toca una sola casilla que le vaya.' },
   'foot-loto.rule.2': { fr: 'Bonne case : elle est à toi. Mauvaise case : le joueur est perdu.', en: 'Right square: it is yours. Wrong square: the player is lost.', es: 'Casilla correcta: es tuya. Casilla equivocada: el jugador se pierde.' },
   'foot-loto.rule.3': { fr: 'Tu peux aussi passer. Dans tous les cas, le joueur suivant est pour ton voisin.', en: 'You can also skip. Either way, the next player goes to your neighbour.', es: 'También puedes pasar. En todo caso, el siguiente jugador es para tu vecino.' },
@@ -42,7 +42,7 @@ export const FOOT_GRILLES: Texts = {
   'foot.loto.missed': { fr: 'Dans le paquet, il y avait :', en: 'The deck also had:', es: 'En el mazo estaban:' },
 
   'game.foot-mines': { fr: 'Terrain miné', en: 'Minefield', es: 'Campo minado' },
-  'game.foot-mines.desc': { fr: 'Vingt joueurs : garde les bons, évite les pièges.', en: 'Twenty players: keep the right ones, avoid the traps.', es: 'Veinte jugadores: quédate con los buenos y evita las trampas.' },
+  'game.foot-mines.desc': { fr: "Garde les bons, évite les pièges.", en: "Keep the right ones, avoid the traps.", es: "Quédate con los buenos, evita las trampas." },
   'foot.mines.find': { fr: 'Touche les {n} joueurs qui conviennent.', en: 'Tap the {n} players who match.', es: 'Toca a los {n} jugadores que encajan.' },
   'foot.mines.find.two': { fr: 'Touche les {n} joueurs qui remplissent les deux critères.', en: 'Tap the {n} players who meet both criteria.', es: 'Toca a los {n} jugadores que cumplen los dos criterios.' },
   'foot.mines.lives': { fr: 'Vies : {n}.', en: 'Lives: {n}.', es: 'Vidas: {n}.' },

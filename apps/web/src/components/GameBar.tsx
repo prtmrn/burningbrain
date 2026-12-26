@@ -16,14 +16,16 @@ export interface GameBarProps {
 }
 
 import { useT } from '../i18n';
+import { SITES, useSite } from '../hooks/useSite';
 
 export function GameBar({ icon, title, subtitle, right, soundOff, onToggleSound }: GameBarProps) {
   const [t] = useT();
   const router = useRouter();
+  const { home } = SITES[useSite()];
   return (
     <nav className="game-bar" data-testid="chrome" aria-label={t('bar.nav')}>
       <div className="game-bar-left">
-        <Link href="/" className="pixel-btn" aria-label={t('bar.home')} data-testid="nav-home">
+        <Link href={home} className="pixel-btn" aria-label={t('bar.home')} data-testid="nav-home">
           <PixelIcon name="home" />
         </Link>
         <button
@@ -31,7 +33,7 @@ export function GameBar({ icon, title, subtitle, right, soundOff, onToggleSound 
           className="pixel-btn"
           aria-label={t('bar.back')}
           data-testid="nav-back"
-          onClick={() => (window.history.length > 1 ? router.back() : router.push('/'))}
+          onClick={() => (window.history.length > 1 ? router.back() : router.push(home))}
         >
           <PixelIcon name="back" />
         </button>

@@ -9,7 +9,7 @@ export const FOOT_CHOIX: Texts = {
   'foot.choix.options': { fr: 'Réponses possibles', en: 'Possible answers', es: 'Respuestas posibles' },
 
   'game.foot-quiz': { fr: 'Quiz foot', en: 'Football Quiz', es: 'Quiz de fútbol' },
-  'game.foot-quiz.desc': { fr: 'Dix questions, quatre réponses, une seule bonne.', en: 'Ten questions, four answers, only one right.', es: 'Diez preguntas, cuatro respuestas, solo una buena.' },
+  'game.foot-quiz.desc': { fr: "Dix questions, une seule bonne réponse.", en: "Ten questions, only one right answer.", es: "Diez preguntas, una sola respuesta buena." },
   'foot.quiz.club': { fr: '{a} a joué dans un seul de ces clubs. Lequel ?', en: '{a} played for only one of these clubs. Which one?', es: '{a} jugó en uno solo de estos clubes. ¿En cuál?' },
   'foot.quiz.won.wc': { fr: 'Qui a gagné la Coupe du monde ?', en: 'Who won the World Cup?', es: '¿Quién ganó el Mundial?' },
   'foot.quiz.won.euro': { fr: "Qui a gagné l'Euro ?", en: 'Who won the Euros?', es: '¿Quién ganó la Eurocopa?' },
@@ -26,17 +26,17 @@ export const FOOT_CHOIX: Texts = {
   'foot.quiz.first': { fr: '{a} a joué dans ces quatre clubs. Lequel est arrivé en premier ?', en: '{a} played for all four clubs. Which came first?', es: '{a} jugó en estos cuatro clubes. ¿Cuál fue el primero?' },
 
   'game.foot-intrus': { fr: "L'Intrus", en: 'Odd One Out', es: 'El intruso' },
-  'game.foot-intrus.desc': { fr: 'Cinq joueurs, quatre ont un point commun. Trouve celui qui est de trop.', en: 'Five players, four share a link. Find the one who does not belong.', es: 'Cinco jugadores, cuatro tienen algo en común. Encuentra al que sobra.' },
+  'game.foot-intrus.desc': { fr: "Quatre ont un point commun, un non.", en: "Four share a link, one does not.", es: "Cuatro tienen algo en común, uno no." },
   'foot.intrus.lead': { fr: "Quatre ont un point commun. Qui est l'intrus ?", en: 'Four share a link. Who is the odd one out?', es: 'Cuatro tienen algo en común. ¿Quién sobra?' },
   'foot.intrus.link': { fr: 'Point commun des quatre autres : {x}.', en: 'What the other four share: {x}.', es: 'Lo que comparten los otros cuatro: {x}.' },
 
   'game.foot-vestiaire': { fr: 'Le Vestiaire', en: 'The Dressing Room', es: 'El vestuario' },
-  'game.foot-vestiaire.desc': { fr: 'Retrouve le club grâce à cinq joueurs passés par là, du moins connu au plus connu.', en: 'Name the club from five of its players, least famous first.', es: 'Adivina el club por cinco de sus jugadores, del menos al más conocido.' },
+  'game.foot-vestiaire.desc': { fr: "Cinq joueurs, un club : lequel ?", en: "Five players, one club: which one?", es: "Cinco jugadores, un club: ¿cuál?" },
   'foot.vestiaire.lead': { fr: 'Dans quel club ont-ils tous joué ?', en: 'Which club did they all play for?', es: '¿En qué club jugaron todos?' },
   'foot.vestiaire.reveal': { fr: 'Voir un joueur de plus', en: 'Show one more player', es: 'Ver otro jugador' },
 
   'game.foot-vraifaux': { fr: 'Vrai ou faux', en: 'True or False', es: 'Verdadero o falso' },
-  'game.foot-vraifaux.desc': { fr: 'Soixante secondes pour démêler le vrai du faux. Les séries rapportent plus.', en: 'Sixty seconds to tell true from false. Streaks score more.', es: 'Sesenta segundos para separar lo verdadero de lo falso. Las rachas valen más.' },
+  'game.foot-vraifaux.desc': { fr: "60 secondes, les séries rapportent plus.", en: "60 seconds, streaks score more.", es: "60 segundos, las rachas valen más." },
   'foot.vraifaux.lead': { fr: 'Vrai ou faux, en 60 secondes', en: 'True or false, in 60 seconds', es: 'Verdadero o falso, en 60 segundos' },
   'foot.vraifaux.how': { fr: "Une bonne réponse vaut 1 point, puis 2 dès la 3e d'affilée et 3 dès la 6e. Une erreur casse la série et coûte 5 secondes.", en: 'A right answer is worth 1 point, then 2 from the 3rd in a row and 3 from the 6th. A mistake ends the streak and costs 5 seconds.', es: 'Un acierto vale 1 punto, 2 desde el 3.º seguido y 3 desde el 6.º. Un error corta la racha y cuesta 5 segundos.' },
   'foot.vraifaux.c': { fr: 'A joué dans ce club : {x}', en: 'Played for this club: {x}', es: 'Jugó en este club: {x}' },
@@ -53,7 +53,7 @@ export const FOOT_CHOIX: Texts = {
   'foot.vraifaux.errors': { fr: 'Tes erreurs, corrigées', en: 'Your mistakes, corrected', es: 'Tus errores, corregidos' },
 
   'game.foot-cinq': { fr: 'Le Cinq', en: 'The Five', es: 'El cinco' },
-  'game.foot-cinq.desc': { fr: "Forme l'équipe de cinq dont les joueurs ont le plus de liens entre eux.", en: 'Build the five-player team with the most links between its members.', es: 'Forma el equipo de cinco con más vínculos entre sus jugadores.' },
+  'game.foot-cinq.desc': { fr: "Cinq joueurs, un maximum de liens.", en: "Five players, as many links as you can.", es: "Cinco jugadores, el máximo de vínculos." },
   'foot.cinq.pick.0': { fr: 'Choisis ton gardien', en: 'Pick your goalkeeper', es: 'Elige a tu portero' },
   'foot.cinq.pick.1': { fr: 'Choisis ton défenseur', en: 'Pick your defender', es: 'Elige a tu defensa' },
   'foot.cinq.pick.2': { fr: 'Choisis ton premier milieu', en: 'Pick your first midfielder', es: 'Elige a tu primer centrocampista' },
