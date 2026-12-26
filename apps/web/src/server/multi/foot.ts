@@ -1,10 +1,10 @@
 // ─────────────────────────────────────────────────────────────
 // server/multi/foot.ts — salons FootyBrain. Tout le monde reçoit la même graine,
 // donc la même partie, et y joue sur son appareil : le serveur garde les points.
-// Morpion, Loto et Une-deux se jouent chacun son tour : le serveur garde aussi la partie commune.
+// Les jeux à tours (Morpion, Bombe, Draft…) partagent une seule partie, que le serveur garde aussi.
 // shortcut: points et grille calculés chez le joueur (la base y est déjà), à juger ici si des salons publics arrivent
 // ─────────────────────────────────────────────────────────────
-import { FOOT_ROOM, FOOT_MINUTES, isShared, type RoomGame } from '../../foot/list';
+import { FOOT_ROOM, FOOT_MINUTES, canStart, isShared, type RoomGame } from '../../foot/list';
 import { getKv, hgetallJson, ROOM_TTL_S, type Kv } from './kv';
 import { COUNTDOWN_MS, phaseAt } from './phase';
 import { answersKey, forget, getMeta, getPlayers, openRoom, rand, saveMeta, type PlayerRec, type RoomMeta } from './room';
@@ -52,7 +52,7 @@ export async function setupFoot(code: string, playerId: string, game: unknown, m
 
 /** Appelé par `startRoom`, qui a déjà vérifié l'hôte. */
 export async function startFoot(kv: Kv, meta: RoomMeta, players: PlayerRec[]): Promise<Result> {
-  if (meta.foot!.game === 'morpion' && players.length !== 2) return { error: 'Le Morpion se joue à deux' };
+  if (!canStart(meta.foot!.game, players.length)) return { error: 'Nombre de joueurs impossible pour ce jeu' };
   await saveMeta(kv, { ...meta, startAt: Date.now() + COUNTDOWN_MS, foot: { ...meta.foot!, seed: Math.floor(rand() * 4294967296), board: null } });
   return { ok: true };
 }
@@ -94,8 +94,9 @@ export async function playBoard(code: string, playerId: string, { move, turn, ga
   const players = seats(meta, await getPlayers(kv, meta.code));
   if (!isShared(meta.foot.game, players.length) || !players[turn as number] || typeof game !== 'object' || game === null || JSON.stringify(game).length > MAX_BOARD) return INVALID;
   if (phaseAt(meta, Date.now()).kind !== 'answering') return { error: 'La partie est terminée' };
-  const last = meta.foot.board ?? { move: 0, turn: 0 };
-  if (move !== last.move + 1 || players[last.turn]!.id !== playerId) return { error: "Ce n'est pas ton tour" };
+  // Avant le premier coup, le serveur ne sait pas qui commence : le tirage est fait par les téléphones, le même pour tous.
+  const last = meta.foot.board;
+  if (move !== (last?.move ?? 0) + 1 || (last && players[last.turn]!.id !== playerId)) return { error: "Ce n'est pas ton tour" };
   await saveMeta(kv, { ...meta, endedAt: over === true ? Date.now() : null, foot: { ...meta.foot, board: { move, turn: turn as number, game } } });
   return { ok: true };
 }

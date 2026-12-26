@@ -4,7 +4,7 @@
 // foot/Shell.tsx — coque des jeux de foot : base chargée, partie du jour ou
 // libre, fin de partie, saisie d'un joueur, chronomètre, clavier.
 // ─────────────────────────────────────────────────────────────
-import { createContext, useContext, useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
+import { createContext, useContext, useEffect, useId, useMemo, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { fnv1a32, mulberry32, normalize } from '@hotbrain/engine';
 import { GameBar } from '../GameBar';
 import { ShareButton } from '../ShareButton';
@@ -201,6 +201,24 @@ export function Timer({ until, onEnd }: { until: number; onEnd(): void }) {
   }, [until]);
   const s = Math.max(0, Math.ceil(left / 1000));
   return <p className={`foot-timer${s <= 10 ? ' low' : ''}`} role="timer">{Math.floor(s / 60)}:{String(s % 60).padStart(2, '0')}</p>;
+}
+
+/**
+ * Fin d'un tour chronométré, comptée sur l'appareil de celui qui joue : pas d'horloges à accorder.
+ * Retenue le temps de la visite : recharger la page ne rend pas de temps.
+ */
+export function useDeadline(id: string, ms: number): number {
+  return useMemo(() => {
+    const until = Date.now() + ms;
+    try {
+      const old = JSON.parse(window.sessionStorage.getItem('footybrain:turn') ?? 'null') as { id: string; until: number } | null;
+      if (old?.id === id) return old.until;
+      window.sessionStorage.setItem('footybrain:turn', JSON.stringify({ id, until }));
+    } catch {
+      /* stockage indisponible : un rechargement rend le temps */
+    }
+    return until;
+  }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 /**

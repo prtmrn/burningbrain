@@ -31,15 +31,15 @@
 @keyframes word-in { from { transform: translateY(-60%) scaleY(0.2); opacity: 0; } }
 @keyframes row-in { from { transform: translateY(14px); opacity: 0; } }
 
-.foot-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; margin: 0.7rem 0 0.2rem; }
-.foot-tabs .choice { min-width: 0; min-height: 2.75rem; padding: 0.3rem 0.2rem; font-size: 0.98rem; }
+.foot-tabs { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.7rem 0 0.2rem; }
+.foot-tabs .choice { flex: 1 1 auto; min-width: 0; min-height: 2.75rem; padding: 0.3rem 0.7rem; font-size: 0.98rem; }
 .foot-source { margin: 0.6rem 0 0; font-size: 0.8rem; color: var(--text-dim); }
-/* Trois lignes de haut quelle que soit la famille : la page ne saute pas en passant de l'une à l'autre. */
-@media (min-width: 1140px) { .foot-tabs + .game-list { min-height: 15.4rem; align-content: start; } }
+/* Quatre lignes de haut quelle que soit la famille : la page ne saute pas en passant de l'une à l'autre. */
+@media (min-width: 1140px) { .foot-tabs + .game-list { min-height: 20.4rem; align-content: start; } }
 @media (min-width: 1140px) and (max-height: 640px) {
   .start-menu:has(.foot-tabs) .game-row { padding: 0.4rem 0; }
   .foot-tabs { margin: 0.5rem 0 0; }
-  .foot-tabs + .game-list { min-height: 14.2rem; }
+  .foot-tabs + .game-list { min-height: 18.8rem; }
   .foot-source { margin: 0; }
 }
 

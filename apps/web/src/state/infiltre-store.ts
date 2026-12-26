@@ -15,7 +15,7 @@ export interface InfiltreSave {
   scores: Record<string, number>;
 }
 
-const KEY = 'boilingbrain:infiltre:v1';
+const key = (id: string): string => `boilingbrain:${id}:v1`;
 export const DEFAULT_SAVE: InfiltreSave = { names: ['', '', '', ''], infiltres: 1, amnesique: true, seen: {}, game: null, scores: {} };
 
 /** Ajuste la liste au nombre annoncé sur l'accueil, sans jamais effacer un nom saisi. */
@@ -25,9 +25,9 @@ export function fitNames(names: string[], wanted: number, min = MIN_PLAYERS, max
   return [...kept, ...Array<string>(Math.max(0, wanted - kept.length)).fill('')];
 }
 
-export function loadInfiltre(): InfiltreSave {
+export function loadInfiltre(id = 'infiltre'): InfiltreSave {
   try {
-    const j = JSON.parse(window.localStorage.getItem(KEY) ?? 'null') as InfiltreSave | null;
+    const j = JSON.parse(window.localStorage.getItem(key(id)) ?? 'null') as InfiltreSave | null;
     if (j && Array.isArray(j.names) && j.names.length >= 3) return { ...DEFAULT_SAVE, ...j };
   } catch {
     /* stockage illisible : réglages par défaut */
@@ -35,9 +35,9 @@ export function loadInfiltre(): InfiltreSave {
   return DEFAULT_SAVE;
 }
 
-export function saveInfiltre(s: InfiltreSave): void {
+export function saveInfiltre(s: InfiltreSave, id = 'infiltre'): void {
   try {
-    window.localStorage.setItem(KEY, JSON.stringify(s));
+    window.localStorage.setItem(key(id), JSON.stringify(s));
   } catch {
     /* stockage plein ou privé : la partie continue en mémoire */
   }

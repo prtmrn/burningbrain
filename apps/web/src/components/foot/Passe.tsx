@@ -156,7 +156,7 @@ function LastSay({ db, lang, game }: { db: Db; lang: Lang; game: Duel }) {
   );
 }
 
-function Lives({ game }: { game: Duel }) {
+export function Lives({ game }: { game: Pick<Duel, 'players' | 'lives'> }) {
   const [t] = useT();
   return (
     <ul className="foot-list foot-passe-lives">

@@ -22,6 +22,7 @@ export const FOOT_BASE: Texts = {
   'foot.room.host': { fr: "L'hôte peut relancer une partie.", en: 'The host can start another game.', es: 'El anfitrión puede empezar otra partida.' },
   'foot.room.leave': { fr: 'Quitter', en: 'Leave', es: 'Salir' },
   'foot.room.turn': { fr: "Ce n'est pas ton tour.", en: "It's not your turn.", es: 'No es tu turno.' },
+  'foot.families': { fr: 'Familles de jeux', en: 'Game types', es: 'Tipos de juegos' },
   'foot.guess': { fr: 'Deviner', en: 'Guess', es: 'Adivinar' },
   'foot.grids': { fr: 'Grilles', en: 'Grids', es: 'Cuadrículas' },
   'foot.lists': { fr: 'Listes', en: 'Lists', es: 'Listas' },

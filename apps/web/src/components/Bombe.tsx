@@ -171,7 +171,7 @@ function Lit({ text, muted, onBoom }: { text: string; muted: boolean; onBoom(): 
 const ART = ['.......yy...', '......w..y..', '.....w......', '...bbbb.....', '..bbbbbb....', '.bbsbbbbb...', '.bsbbbbbb...', '.bbbbbbbb...', '.bbbbbbbb...', '..bbbbbb....', '...bbbb.....'];
 const INK: Record<string, string> = { b: '#4a4d5c', s: '#c9ccd8', w: '#c8b48a', y: '#ff7a2f' };
 
-function BombArt() {
+export function BombArt() {
   return (
     <svg className="bom-art" viewBox="0 0 12 11" shapeRendering="crispEdges" aria-hidden="true">
       {ART.flatMap((row, y) => [...row].map((c, x) => (INK[c] ? <rect key={`${x}-${y}`} x={x} y={y} width="1.02" height="1.02" fill={INK[c]} /> : null)))}

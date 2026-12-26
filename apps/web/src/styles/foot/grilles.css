@@ -9,7 +9,7 @@
 .foot-cell.open { outline: 2px solid var(--accent); outline-offset: -2px; }
 .foot-cell.taken { background: color-mix(in srgb, var(--accent) 34%, #0e0e10); }
 /* Jeux à plusieurs : une couleur par joueur, la même dans la grille, au tour de jeu et au score. */
-.seat0 { --seat: #2b6be4; } .seat1 { --seat: #cf3348; } .seat2 { --seat: #8a4be0; } .seat3 { --seat: #b45a10; } .seat4 { --seat: #0f8577; } .seat5 { --seat: #c23a94; }
+.seat0 { --seat: #2b6be4; } .seat1 { --seat: #cf3348; } .seat2 { --seat: #8a4be0; } .seat3 { --seat: #b45a10; } .seat4 { --seat: #0f8577; } .seat5 { --seat: #c23a94; } .seat6 { --seat: #5d6b7e; } .seat7 { --seat: #7a7a12; } .seat8 { --seat: #8c4a3a; } .seat9 { --seat: #3f8f2f; }
 .foot-cell.taken[class*='seat'] { background: var(--seat); border-color: var(--seat); }
 .foot-cell.taken[class*='seat'] small { color: #fff; }
 .foot-turn::before, .foot-seats li::before, .foot-passe-lives li[class^='seat'] strong::before { content: ''; display: inline-block; width: 0.75em; height: 0.75em; margin-right: 0.45em; border-radius: 3px; background: var(--seat); }

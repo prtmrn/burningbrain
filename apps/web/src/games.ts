@@ -14,7 +14,7 @@ import { MAX_PLAYERS as TOUTPILE_MAX, MIN_PLAYERS as TOUTPILE_MIN } from './tout
 import { MAX_PLAYERS as ROOM_MAX } from './server/multi/phase';
 
 export interface GroupGame {
-  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe' | 'onde' | 'cameleon' | 'definition' | 'encheres' | 'loup' | 'frise' | 'toutpile' | 'foot-morpion' | 'foot-passe' | 'foot-loto' | 'foot-cameleon';
+  id: 'infiltre' | 'multi-hot' | 'multi-brain' | 'familles' | 'bombe' | 'onde' | 'cameleon' | 'definition' | 'encheres' | 'loup' | 'frise' | 'toutpile' | 'foot-morpion' | 'foot-passe' | 'foot-loto' | 'foot-cameleon' | 'foot-bombe' | 'foot-encheres' | 'foot-infiltre' | 'foot-draft';
   /** Nombres de joueurs acceptés. */
   min: number;
   max: number;
@@ -50,6 +50,10 @@ export const FOOT_GROUP: readonly GroupGame[] = [
   { id: 'foot-morpion', min: 2, max: 2, best: [2, 2], onePhone: true, href: onPhone('foot/morpion') },
   { id: 'foot-passe', min: 2, max: 6, best: [2, 4], onePhone: true, href: onPhone('foot/passe'), desc: 'foot.group.passe' },
   { id: 'foot-loto', min: 2, max: 4, best: [2, 4], onePhone: true, href: onPhone('foot/loto'), desc: 'foot.group.loto' },
+  { id: 'foot-bombe', min: 2, max: 8, best: [2, 6], onePhone: true, href: onPhone('foot/bombe') },
+  { id: 'foot-encheres', min: 2, max: 8, best: [2, 5], onePhone: true, href: onPhone('foot/encheres') },
+  { id: 'foot-draft', min: 2, max: 4, best: [2, 3], onePhone: true, href: onPhone('foot/draft') },
+  { id: 'foot-infiltre', min: INFILTRE_MIN, max: INFILTRE_MAX, best: [5, 10], onePhone: true, href: onPhone('foot/infiltre') },
   { id: 'foot-cameleon', min: CAMELEON_MIN, max: CAMELEON_MAX, best: [4, 8], onePhone: true, href: onPhone('foot/cameleon') },
 ];
 

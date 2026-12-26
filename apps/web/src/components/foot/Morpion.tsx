@@ -38,7 +38,9 @@ export interface Table<G> {
   setGame(g: G): void;
   end: ReactNode;
   /** En ligne : c'est à un autre de jouer. */
-  watch?: boolean;
+  watch?: boolean | undefined;
+  /** En ligne : notre place. */
+  me?: number;
   /** En ligne : temps écoulé. */
   closed?: boolean;
 }

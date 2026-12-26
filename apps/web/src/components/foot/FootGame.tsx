@@ -25,6 +25,14 @@ const GAMES: Record<FootPage, ComponentType> = {
   vraifaux: dynamic(() => import('./VraiFaux').then((m) => m.VraiFaux)),
   quiz: dynamic(() => import('./Quiz').then((m) => m.Quiz)),
   morpion: dynamic(() => import('./Morpion').then((m) => m.Morpion)),
+  mercato: dynamic(() => import('./Mercato').then((m) => m.Mercato)),
+  familles: dynamic(() => import('./FootFamilles').then((m) => m.FootFamilles)),
+  ordre: dynamic(() => import('./Ordre').then((m) => m.Ordre)),
+  plusmoins: dynamic(() => import('./PlusMoins').then((m) => m.PlusMoins)),
+  bombe: dynamic(() => import('./FootBombe').then((m) => m.FootBombe)),
+  encheres: dynamic(() => import('./FootEncheres').then((m) => m.FootEncheres)),
+  infiltre: dynamic(() => import('./FootInfiltre').then((m) => m.FootInfiltre)),
+  draft: dynamic(() => import('./Draft').then((m) => m.Draft)),
   cameleon: dynamic(() => import('./FootCameleon').then((m) => m.FootCameleon)),
 };
 

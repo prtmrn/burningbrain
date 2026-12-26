@@ -32,7 +32,7 @@
 .foot-room-pick p { color: var(--text-dim); font-size: 0.95rem; }
 .foot-room-games { display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: 0.4rem; margin: 0.9rem 0; }
 .foot-room-games .choice, .foot-room-minutes .choice { min-width: 0; min-height: 2.75rem; padding: 0.3rem 0.4rem; font-size: 0.95rem; }
-.foot-room-minutes { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
+.foot-room-minutes { margin-top: 0.9rem; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.4rem; }
 .foot-room-minutes span { color: var(--text-dim); margin-right: 0.4rem; }
 .foot-lobby button.big { width: 100%; margin: 0.4rem 0 0; }
 .foot-room-create form:first-of-type { margin-bottom: 2rem; }

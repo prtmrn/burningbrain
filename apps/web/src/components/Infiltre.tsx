@@ -9,7 +9,7 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { GameBar } from './GameBar';
 import { PlayerNames, hasDuplicate } from './PlayerNames';
-import { useT } from '../i18n';
+import { useT, type Lang } from '../i18n';
 import { PAIRS } from '../infiltre/pairs';
 import {
   MAX_PLAYERS,
@@ -26,22 +26,24 @@ import {
   speakingOrder,
   wordOf,
   type Game,
+  type Pair,
 } from '../infiltre/game';
 import { fitNames, loadInfiltre, saveInfiltre, type InfiltreSave } from '../state/infiltre-store';
 
-export function Infiltre() {
+/** `id` et `pairs` : une variante du jeu, avec ses mots, ses règles et sa sauvegarde. */
+export function Infiltre({ id = 'infiltre', pairs = PAIRS }: { id?: string; pairs?: Record<Lang, readonly Pair[]> }) {
   const [t, lang] = useT();
   const [save, setSave] = useState<InfiltreSave | null>(null);
   useEffect(() => {
-    const loaded = loadInfiltre();
+    const loaded = loadInfiltre(id);
     const wanted = Number(new URLSearchParams(window.location.search).get('joueurs'));
     // Une partie en cours reprend ; une partie finie laisse place à la liste des joueurs.
     const resume = loaded.game !== null && loaded.game.phase !== 'end';
     setSave(resume ? loaded : { ...loaded, game: null, names: fitNames(loaded.names, wanted) });
-  }, []);
+  }, [id]);
   useEffect(() => {
-    if (save) saveInfiltre(save);
-  }, [save]);
+    if (save) saveInfiltre(save, id);
+  }, [id, save]);
 
   const game = save?.game ?? null;
   // Chaque étape commence en haut de l'écran, même après une longue liste.
@@ -57,7 +59,7 @@ export function Infiltre() {
   };
   const start = (): void => {
     const names = save.names.map((n, i) => n.trim() || t('inf.player', { n: i + 1 }));
-    const { pair, seen } = drawPair(PAIRS[lang], save.seen[lang] ?? []);
+    const { pair, seen } = drawPair(pairs[lang], save.seen[lang] ?? []);
     setSave({
       ...save,
       seen: { ...save.seen, [lang]: seen },
@@ -67,11 +69,12 @@ export function Infiltre() {
 
   return (
     <>
-      <GameBar icon="infiltre" title={t('inf.title')} {...(game && game.phase !== 'deal' && game.phase !== 'end' ? { subtitle: t('inf.round', { n: game.round }) } : {})} />
+      <GameBar icon={id} title={t(`game.${id}`)} {...(game && game.phase !== 'deal' && game.phase !== 'end' ? { subtitle: t('inf.round', { n: game.round }) } : {})} />
       <main className="summary panel-screen infiltre" data-testid={`inf-${game?.phase ?? 'setup'}`}>
-        {!game && <Setup save={save} onChange={setSave} onStart={start} />}
+        {!game && <Setup id={id} save={save} onChange={setSave} onStart={start} />}
         {game?.phase === 'deal' && (
           <SecretWord
+            id={id}
             key={game.dealIndex}
             game={game}
             player={game.dealIndex}
@@ -83,10 +86,10 @@ export function Infiltre() {
             onDone={() => setGame(dealNext(game))}
           />
         )}
-        {game?.phase === 'clues' && <Clues key={game.round} game={game} onVote={() => setGame({ ...game, phase: 'vote' })} />}
+        {game?.phase === 'clues' && <Clues id={id} key={game.round} game={game} onVote={() => setGame({ ...game, phase: 'vote' })} />}
         {game?.phase === 'vote' && <Vote game={game} onOut={(i) => setGame(eliminate(game, i))} onTie={() => setGame(nextRound(game))} />}
         {game?.phase === 'reveal' && <Reveal game={game} onGuess={(w) => setGame(guessWord(game, w))} onNext={() => setGame(nextRound(game))} />}
-        {game?.phase === 'end' && <End game={game} scores={save.scores} onReplay={start} onPlayers={() => setSave({ ...save, game: null, scores: {} })} />}
+        {game?.phase === 'end' && <End id={id} game={game} scores={save.scores} onReplay={start} onPlayers={() => setSave({ ...save, game: null, scores: {} })} />}
         {game && game.phase !== 'end' && (
           <p className="inf-quit">
             <button type="button" className="secondary" onClick={() => window.confirm(t('inf.quit.confirm')) && setGame(null)} data-testid="inf-quit">
@@ -99,7 +102,10 @@ export function Infiltre() {
   );
 }
 
-function Setup({ save, onChange, onStart }: { save: InfiltreSave; onChange(s: InfiltreSave): void; onStart(): void }) {
+/** Au foot, on dit « joueur » là où L'Infiltré dit « mot ». */
+const own = (id: string, key: string): string => `${id === 'infiltre' ? 'inf' : id}.${key}`;
+
+function Setup({ id, save, onChange, onStart }: { id: string; save: InfiltreSave; onChange(s: InfiltreSave): void; onStart(): void }) {
   const [t] = useT();
   const { names } = save;
   const setup = clampSetup(names.length, save.infiltres, save.amnesique);
@@ -113,13 +119,13 @@ function Setup({ save, onChange, onStart }: { save: InfiltreSave; onChange(s: In
         if (!duplicate) onStart();
       }}
     >
-      <h1>{t('inf.title')}</h1>
-      <p>{t('inf.lead')}</p>
+      <h1>{t(`game.${id}`)}</h1>
+      <p>{t(`${id === 'infiltre' ? 'inf' : id}.lead`)}</p>
       <details className="inf-rules">
         <summary>{t('inf.rules')}</summary>
         <ol>
           {[1, 2, 3, 4].map((n) => (
-            <li key={n}>{t(`inf.rule.${n}`)}</li>
+            <li key={n}>{t(`${id === 'infiltre' ? 'inf' : id}.rule.${n}`)}</li>
           ))}
         </ol>
       </details>
@@ -145,13 +151,13 @@ function Setup({ save, onChange, onStart }: { save: InfiltreSave; onChange(s: In
       )}
 
       {duplicate && <p className="feedback rejected" role="alert">{t('inf.duplicate')}</p>}
-      <button type="submit" className="big" disabled={duplicate} data-testid="inf-start">{t('inf.start')}</button>
+      <button type="submit" className="big" disabled={duplicate} data-testid="inf-start">{t(own(id, 'start'))}</button>
     </form>
   );
 }
 
 /** Passage du téléphone, puis le mot, caché dès que le joueur a fini. */
-function SecretWord({ game, player, doneLabel, onDone }: { game: Game; player: number; doneLabel: string; onDone(): void }) {
+function SecretWord({ id, game, player, doneLabel, onDone }: { id: string; game: Game; player: number; doneLabel: string; onDone(): void }) {
   const [t] = useT();
   const [shown, setShown] = useState(false);
   const name = game.players[player]!.name;
@@ -162,29 +168,29 @@ function SecretWord({ game, player, doneLabel, onDone }: { game: Game; player: n
         <p className="lead">{t('inf.pass')}</p>
         <h1 className="inf-name">{name}</h1>
         <p>{t('inf.pass.alone')}</p>
-        <button type="button" className="big" onClick={() => setShown(true)} data-testid="inf-show">{t('inf.show')}</button>
+        <button type="button" className="big" onClick={() => setShown(true)} data-testid="inf-show">{t(own(id, 'show'))}</button>
       </>
     );
   }
   return (
     <>
-      <p className="lead">{word === null ? t('inf.yourRole') : t('inf.yourWord')}</p>
+      <p className="lead">{word === null ? t('inf.yourRole') : t(own(id, 'yourWord'))}</p>
       <p className="inf-word" data-testid="inf-word">{word ?? t('inf.role.amnesique')}</p>
-      <p>{word === null ? t('inf.amnesique.hint') : t('inf.word.hint')}</p>
+      <p>{word === null ? t('inf.amnesique.hint') : t(own(id, 'word.hint'))}</p>
       <button type="button" className="big" onClick={onDone} data-testid="inf-hide">{doneLabel}</button>
     </>
   );
 }
 
-function Clues({ game, onVote }: { game: Game; onVote(): void }) {
+function Clues({ id, game, onVote }: { id: string; game: Game; onVote(): void }) {
   const [t] = useT();
   const [peek, setPeek] = useState<number | null>(null);
-  if (peek !== null) return <SecretWord game={game} player={peek} doneLabel={t('inf.hide')} onDone={() => setPeek(null)} />;
+  if (peek !== null) return <SecretWord id={id} game={game} player={peek} doneLabel={t('inf.hide')} onDone={() => setPeek(null)} />;
   const order = speakingOrder(game);
   return (
     <>
       <h1>{t('inf.clues.title')}</h1>
-      <p>{t('inf.clues.body')}</p>
+      <p>{t(own(id, 'clues.body'))}</p>
       <ol className="inf-order">
         {order.map((i) => (
           <li key={i}>{game.players[i]!.name}</li>
@@ -192,7 +198,7 @@ function Clues({ game, onVote }: { game: Game; onVote(): void }) {
       </ol>
       <button type="button" className="big" onClick={onVote} data-testid="inf-to-vote">{t('inf.toVote')}</button>
       <details className="inf-rules">
-        <summary>{t('inf.forgot')}</summary>
+        <summary>{t(own(id, 'forgot'))}</summary>
         <div className="inf-choices">
           {order.map((i) => (
             <button key={i} type="button" className="secondary" onClick={() => setPeek(i)}>{game.players[i]!.name}</button>
@@ -259,14 +265,14 @@ function Reveal({ game, onGuess, onNext }: { game: Game; onGuess(w: string): voi
   );
 }
 
-function End({ game, scores, onReplay, onPlayers }: { game: Game; scores: Record<string, number>; onReplay(): void; onPlayers(): void }) {
+function End({ id, game, scores, onReplay, onPlayers }: { id: string; game: Game; scores: Record<string, number>; onReplay(): void; onPlayers(): void }) {
   const [t] = useT();
   return (
     <>
       <h1 data-testid="inf-winner">{t(`inf.win.${game.winner}`)}</h1>
       <dl className="inf-words">
-        <div><dt>{t('inf.word.civil')}</dt><dd>{game.civilWord}</dd></div>
-        <div><dt>{t('inf.word.infiltre')}</dt><dd>{game.infiltreWord}</dd></div>
+        <div><dt>{t(own(id, 'word.civil'))}</dt><dd>{game.civilWord}</dd></div>
+        <div><dt>{t(own(id, 'word.infiltre'))}</dt><dd>{game.infiltreWord}</dd></div>
       </dl>
       <table className="ranking">
         <tbody>

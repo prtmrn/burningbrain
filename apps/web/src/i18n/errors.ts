@@ -13,7 +13,7 @@ const BY_FR: Record<string, string> = {
   'La partie est terminée': 'multi.v.ended',
   'Joueur inconnu': 'multi.v.unknown',
   "Ce n'est pas ton tour": 'foot.room.turn',
-  'Le Morpion se joue à deux': 'foot.room.two',
+  'Nombre de joueurs impossible pour ce jeu': 'foot.room.count',
   'Thème inconnu': 'multi.err.theme',
   'Réglages invalides': 'multi.err.settings',
   'Requête invalide': 'multi.err.request',

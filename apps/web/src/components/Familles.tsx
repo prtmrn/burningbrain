@@ -4,7 +4,7 @@
 // Familles.tsx — Les Familles : la grille du jour (/familles) ou une grille
 // au hasard (/familles?libre=1). La partie en cours survit au rechargement.
 // ─────────────────────────────────────────────────────────────
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { fisherYatesShuffle } from '@hotbrain/engine';
 import { GameBar } from './GameBar';
 import { ShareButton } from './ShareButton';
@@ -12,7 +12,7 @@ import { resetLabel } from './GamePlay';
 import { usePuzzle } from '../hooks/usePuzzle';
 import { useT } from '../i18n';
 import { POOL } from '../familles/pool';
-import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, hint, hinted, isOver, isWon, newGame, remaining, submit, type Family, type Outcome } from '../familles/game';
+import { MAX_MISTAKES, buildPuzzle, dailyPuzzle, hint, hinted, isOver, isWon, newGame, remaining, submit, type Family, type Game, type Outcome } from '../familles/game';
 import { famillesStore } from '../state/puzzle-store';
 
 export function Familles() {
@@ -22,15 +22,52 @@ export function Familles() {
     free: () => newGame(buildPuzzle(POOL[lang], Math.random)),
     isOver,
   });
-  const [picked, setPicked] = useState<string[]>([]);
-  const [last, setLast] = useState<{ outcome: Outcome; n: number } | null>(null);
-  useEffect(() => {
-    setPicked([]);
-    setLast(null);
-  }, [lang]);
   if (!puzzle) return null;
   const { game, free, day, setGame } = puzzle;
+  const over = isOver(game);
+  const score = t('fam.score', { found: game.found.length, missed: game.missed.length });
+  return (
+    <>
+      <GameBar icon="familles" title={t('fam.title')} subtitle={free ? t('fam.free') : t('fam.day', { day })} />
+      <main className="fam" data-testid={over ? 'fam-end' : 'fam-play'}>
+        <h1>{over ? t(isWon(game) ? 'fam.won' : 'fam.lost') : t('fam.lead')}</h1>
+        {!over ? <FamillesBoard key={lang} game={game} setGame={setGame} label={t('fam.lead')} /> : (
+          <>
+            <FamillesResult game={game} />
+            <p className="fam-status" role="status">
+              {score}
+              {!free && <> {resetLabel(Date.now(), lang)}</>}
+            </p>
+            <div className="fam-actions">
+              {!free && <ShareButton text={`${t('fam.title')} · ${t('fam.day', { day })}\n${score}\n${window.location.origin}/familles`} />}
+              <button type="button" className={free ? '' : 'secondary'} onClick={puzzle.next} data-testid="fam-next">{t('fam.next')}</button>
+            </div>
+          </>
+        )}
+      </main>
+    </>
+  );
+}
 
+const Found = ({ game }: { game: Game }) => game.found.map((l) => <Band key={l} family={game.puzzle.groups[l - 1]!} />);
+
+/** Groupes trouvés, puis ceux qui manquaient. */
+export function FamillesResult({ game }: { game: Game }) {
+  const [t] = useT();
+  return (
+    <>
+      <Found game={game} />
+      {!isWon(game) && <p className="fam-status">{t('fam.missing')}</p>}
+      {game.puzzle.groups.filter((f) => !game.found.includes(f.level)).map((f) => <Band key={f.level} family={f} missed />)}
+    </>
+  );
+}
+
+/** Partie en cours : groupes trouvés, cases, erreurs, actions. */
+export function FamillesBoard({ game, setGame, label }: { game: Game; setGame(g: Game): void; label: string }) {
+  const [t, lang] = useT();
+  const [picked, setPicked] = useState<string[]>([]);
+  const [last, setLast] = useState<{ outcome: Outcome; n: number } | null>(null);
   const toggle = (w: string): void => {
     setLast(null);
     setPicked(picked.includes(w) ? picked.filter((p) => p !== w) : picked.length < 4 ? [...picked, w] : picked);
@@ -39,75 +76,33 @@ export function Familles() {
     const r = submit(game, picked);
     setGame(r.game);
     setLast({ outcome: r.outcome, n: (last?.n ?? 0) + 1 });
-    if (r.outcome === 'found' || isOver(r.game)) setPicked([]);
+    if (r.outcome === 'found') setPicked([]);
   };
-  const next = (): void => {
-    puzzle.next();
-    setPicked([]);
-    setLast(null);
-  };
-
-  const over = isOver(game);
-  const won = isWon(game);
-  const found = game.found.map((l) => game.puzzle.groups[l - 1]!);
   const left = MAX_MISTAKES - game.missed.length;
   const message = last && last.outcome !== 'found' ? t(`fam.${last.outcome}`) : '';
-
   return (
     <>
-      <GameBar icon="familles" title={t('fam.title')} subtitle={free ? t('fam.free') : t('fam.day', { day })} />
-      <main className="fam" data-testid={over ? 'fam-end' : 'fam-play'}>
-        <h1>{over ? t(won ? 'fam.won' : 'fam.lost') : t('fam.lead')}</h1>
-        {found.map((f) => (
-          <Band key={f.level} family={f} />
+      <Found game={game} />
+      <div key={message ? last!.n : 0} className={`fam-grid${message ? ' shake' : ''}`} lang={lang} role="group" aria-label={label}>
+        {remaining(game).map((w) => (
+          <button key={w} type="button" className={`tile${picked.includes(w) ? ' on' : ''}${sizeOf(w)}`} aria-pressed={picked.includes(w)} disabled={picked.length === 4 && !picked.includes(w)} onClick={() => toggle(w)}>
+            {w}
+          </button>
         ))}
-        {over && !won && (
-          <>
-            <p className="fam-status">{t('fam.missing')}</p>
-            {game.puzzle.groups.filter((f) => !game.found.includes(f.level)).map((f) => (
-              <Band key={f.level} family={f} missed />
-            ))}
-          </>
-        )}
-        {!over && (
-          <>
-            <div key={last && last.outcome !== 'found' ? last.n : 0} className={`fam-grid${message ? ' shake' : ''}`} lang={lang} role="group" aria-label={t('fam.lead')}>
-              {remaining(game).map((w) => (
-                <button key={w} type="button" className={`tile${picked.includes(w) ? ' on' : ''}${sizeOf(w)}`} aria-pressed={picked.includes(w)} disabled={picked.length === 4 && !picked.includes(w)} onClick={() => toggle(w)}>
-                  {w}
-                </button>
-              ))}
-            </div>
-            {hinted(game).map((f) => (
-              <p key={f.level} className="fam-hint" data-testid="fam-hint">{t('fam.hinted', { title: f.title })}</p>
-            ))}
-            <p className="fam-status" role="status" data-testid="fam-status">
-              {message && <strong>{message} </strong>}
-              {t(left === 1 ? 'fam.left.one' : 'fam.left', { n: left })}
-            </p>
-            <div className="fam-actions">
-              <button type="button" className="secondary" onClick={() => setGame({ ...game, puzzle: { ...game.puzzle, words: fisherYatesShuffle(game.puzzle.words, Math.random) } })}>{t('fam.shuffle')}</button>
-              <button type="button" className="secondary" disabled={picked.length === 0} onClick={() => { setPicked([]); setLast(null); }}>{t('fam.clear')}</button>
-              <button type="button" disabled={picked.length !== 4} onClick={check} data-testid="fam-submit">{t('fam.submit')}</button>
-            </div>
-            <button type="button" className="link" disabled={hint(game) === game} onClick={() => { setLast(null); setGame(hint(game)); }} data-testid="fam-hint-button">{t('fam.hint')}</button>
-          </>
-        )}
-        {over && (
-          <>
-            <p className="fam-status" role="status">
-              {t('fam.score', { found: found.length, missed: game.missed.length })}
-              {!free && <> {resetLabel(Date.now(), lang)}</>}
-            </p>
-            <div className="fam-actions">
-              {!free && (
-                <ShareButton text={`${t('fam.title')} · ${t('fam.day', { day })}\n${t('fam.score', { found: found.length, missed: game.missed.length })}\n${window.location.origin}/familles`} />
-              )}
-              <button type="button" className={free ? '' : 'secondary'} onClick={next} data-testid="fam-next">{t('fam.next')}</button>
-            </div>
-          </>
-        )}
-      </main>
+      </div>
+      {hinted(game).map((f) => (
+        <p key={f.level} className="fam-hint" data-testid="fam-hint">{t('fam.hinted', { title: f.title })}</p>
+      ))}
+      <p className="fam-status" role="status" data-testid="fam-status">
+        {message && <strong>{message} </strong>}
+        {t(left === 1 ? 'fam.left.one' : 'fam.left', { n: left })}
+      </p>
+      <div className="fam-actions">
+        <button type="button" className="secondary" onClick={() => setGame({ ...game, puzzle: { ...game.puzzle, words: fisherYatesShuffle(game.puzzle.words, Math.random) } })}>{t('fam.shuffle')}</button>
+        <button type="button" className="secondary" disabled={picked.length === 0} onClick={() => { setPicked([]); setLast(null); }}>{t('fam.clear')}</button>
+        <button type="button" disabled={picked.length !== 4} onClick={check} data-testid="fam-submit">{t('fam.submit')}</button>
+      </div>
+      <button type="button" className="link" disabled={hint(game) === game} onClick={() => { setLast(null); setGame(hint(game)); }} data-testid="fam-hint-button">{t('fam.hint')}</button>
     </>
   );
 }

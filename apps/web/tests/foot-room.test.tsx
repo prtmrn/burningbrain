@@ -59,6 +59,15 @@ describe('serveur', () => {
     expect([again.phase.kind, again.foot.game, again.ranking.every((r: any) => r.score === 0)]).toEqual(['lobby', 'quiz', true]);
   });
 
+  it('partie commune : celui que le tirage désigne commence, même si ce n’est pas l’hôte', async () => {
+    const { code, host, guest } = await room('bombe');
+    const g = { turn: 1 };
+    expect(await post(code, guest, { do: 'board', move: 2, turn: 1, game: g })).toHaveProperty('error');
+    expect(await post(code, guest, { do: 'board', move: 1, turn: 1, game: g })).toEqual({ ok: true });
+    expect(await post(code, host, { do: 'board', move: 2, turn: 0, game: g })).toHaveProperty('error');
+    expect(await post(code, guest, { do: 'board', move: 2, turn: 0, game: g })).toEqual({ ok: true });
+  });
+
   it('partie commune : chacun son tour, un coup à la fois', async () => {
     const { code, host, guest } = await room('loto');
     const s = await state(code, guest);
@@ -66,7 +75,6 @@ describe('serveur', () => {
     let game = loto.createGame(db, ['Ana', 'Bob'], mulberry32(s.foot.seed));
     const move = (n: number) => ({ do: 'board', move: n, turn: game.turn, game, over: loto.isOver(game) });
     game = loto.play(db, game, null);
-    expect(await post(code, guest, move(1))).toHaveProperty('error');
     expect(await post(code, host, move(1))).toEqual({ ok: true });
     expect(await post(code, host, move(2))).toHaveProperty('error');
     expect(await post(code, guest, move(1))).toHaveProperty('error');

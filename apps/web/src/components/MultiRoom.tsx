@@ -23,7 +23,7 @@ import { loadMulti, saveMulti, type MultiMe } from '../state/multi-store';
 import { MAX_TEMPERATURE, TIER_ICONS } from '../content';
 import { useT, useLang, type Lang } from '../i18n';
 import { errorText } from '../i18n/errors';
-import type { RoomGame } from '../foot/list';
+import { isShared, type RoomGame } from '../foot/list';
 import { SITES, useSite } from '../hooks/useSite';
 
 const FootRoom = dynamic(() => import('./foot/FootRoom'));
@@ -100,7 +100,7 @@ function nextPollMs(s: RoomState): number {
   const p = s.phase;
   const end = p.kind === 'countdown' ? p.startsAt : p.kind === 'preview' || p.kind === 'answering' ? p.endsAt : Infinity;
   // Foot, chacun sa partie : seul le classement bouge, on lit moins souvent.
-  const every = p.kind === 'answering' && s.foot && !s.foot.board && s.foot.game !== 'morpion' ? 2500 : POLL_MS[p.kind];
+  const every = p.kind === 'answering' && s.foot && !isShared(s.foot.game, s.players.length) ? 2500 : POLL_MS[p.kind];
   return Math.max(250, Math.min(every, end - s.now + 50));
 }
 

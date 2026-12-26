@@ -7,6 +7,7 @@ import '../styles/foot/devine.css';
 import '../styles/foot/grilles.css';
 import '../styles/foot/listes.css';
 import '../styles/foot/choix.css';
+import '../styles/foot/suite.css';
 import '../styles/sites.css';
 import { Site } from '../components/Site';
 

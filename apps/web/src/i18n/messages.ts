@@ -8,6 +8,7 @@ import { FOOT_DEVINE } from './foot/devine';
 import { FOOT_GRILLES } from './foot/grilles';
 import { FOOT_LISTES } from './foot/listes';
 import { FOOT_CHOIX } from './foot/choix';
+import { FOOT_SUITE } from './foot/suite';
 
 export type Lang = 'fr' | 'en' | 'es';
 
@@ -16,7 +17,7 @@ export type Texts = Record<string, Entry>;
 
 export const MESSAGES: Texts = {
   // Football : un fichier par famille de jeux
-  ...FOOT_BASE, ...FOOT_CONTENU, ...FOOT_DEVINE, ...FOOT_GRILLES, ...FOOT_LISTES, ...FOOT_CHOIX,
+  ...FOOT_BASE, ...FOOT_CONTENU, ...FOOT_DEVINE, ...FOOT_GRILLES, ...FOOT_LISTES, ...FOOT_CHOIX, ...FOOT_SUITE,
 
   // Accueil
   'home.tagline': { fr: 'Le quiz qui fait bouillir ton cerveau.', en: 'The quiz that makes your brain boil.', es: 'El quiz que hace hervir tu cerebro.' },
